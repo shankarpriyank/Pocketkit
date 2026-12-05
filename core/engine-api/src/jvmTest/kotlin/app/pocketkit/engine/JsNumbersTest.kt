@@ -28,6 +28,18 @@ class JsNumbersTest {
         assertEquals("12345.678", jsToString(12345.678))
     }
 
+    /** Android's Double.toString isn't always shortest; these caught it on the emulator. */
+    @Test fun toStringIsShortestOnEveryPlatform() {
+        assertEquals("1e+23", jsToString(1e23))
+        assertEquals("9.999999999999997e+22", jsToString(9.999999999999998e22))
+        assertEquals("1e+22", jsToString(1e22))
+        assertEquals("2e-7", jsToString(2e-7))
+        assertEquals("123456789012345680", jsToString(123456789012345678.0))
+        assertEquals("0.30000000000000004", jsToString(0.30000000000000004))
+        assertEquals("4.35", jsToString(4.35))
+        assertEquals("100000000000000000000", jsToString(1e20))
+    }
+
     @Test fun toFixedRoundsTheExactValue() {
         assertEquals("1.00", jsToFixed(1.005, 2))
         assertEquals("1.01", jsToFixed(1.0051, 2))

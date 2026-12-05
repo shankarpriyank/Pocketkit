@@ -57,6 +57,9 @@ Tests (engines, registry, storage):
 ./gradlew jvmTest
 ```
 
+The same parity tests on Android, plus device tests of every tool and entry point, are described
+in `docs/verification.md`.
+
 ## Porting a tool
 
 Read `docs/porting-guide.md`. In short: extract the reference functions into `parity/harness/<impl>/`,

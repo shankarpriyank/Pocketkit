@@ -31,6 +31,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.platform.LocalClipboardManager
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
@@ -81,8 +82,12 @@ fun ToolScreen(
     inputId: String?,
     onBack: (() -> Unit)?,
     onOpenTool: (String) -> Unit,
+    owner: androidx.lifecycle.ViewModelStoreOwner? = null,
+    drafts: ToolDrafts? = null,
+    draftKey: String = tool.id,
 ) {
-    val vm = viewModel(key = "tool:${tool.id}:${inputId ?: ""}") { ToolViewModel(graph, tool, inputId) }
+    val storeOwner = owner ?: checkNotNull(androidx.lifecycle.viewmodel.compose.LocalViewModelStoreOwner.current)
+    val vm = viewModel(viewModelStoreOwner = storeOwner, key = "tool:${tool.id}:${inputId ?: ""}") { ToolViewModel(graph, tool, inputId, drafts, draftKey) }
     val state by vm.state.collectAsState()
     val store by graph.state.collectAsState()
     val colors = Pk.category(tool.category)
@@ -120,7 +125,15 @@ fun ToolScreen(
         }
     }
 
-    Column(Modifier.fillMaxSize().background(Pk.colors.paper)) {
+    val statusTag = when (val st = state.status) {
+        is RunStatus.Done -> "status:done"
+        is RunStatus.Failed -> "status:failed:" + st.error.message
+        is RunStatus.Working -> "status:working"
+        RunStatus.Idle -> "status:idle"
+    }
+    Column(Modifier.fillMaxSize().background(Pk.colors.paper).testTag("tool:${tool.id}")) {
+        // Test hook: the run state, read by the on-device tool sweep.
+        Box(Modifier.size(0.dp).testTag(statusTag))
         ToolTopBar(tool.name, tool.category, onBack) {
             FavouriteStar(tool.name, isFavourite, { vm.toggleFavourite() })
             PkIconButton(PkIcons.MoreVertical, "More options", { showDetails = true })
@@ -130,6 +143,7 @@ fun ToolScreen(
                 Modifier.fillMaxSize().verticalScroll(rememberScrollState()).imePadding().padding(start = 20.dp, end = 20.dp, top = 4.dp, bottom = 24.dp),
                 verticalArrangement = Arrangement.spacedBy(18.dp),
             ) {
+                if (state.busy) DelayedBusyBar(colors)
                 when (spec.layout) {
                     ToolLayout.Generator -> GeneratorBody(vm, state, colors)
                     ToolLayout.Text -> TextBody(vm, state, colors, onOpenFile = picker::launch)
@@ -238,12 +252,16 @@ private fun ColumnScope.TextBody(vm: ToolViewModel, state: ToolUiState, colors: 
 private fun TextInputBlock(vm: ToolViewModel, state: ToolUiState, input: InputSpec.Text?, onOpenFile: () -> Unit, note: String?) {
     val clipboard = LocalClipboardManager.current
     Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-        TextArea(
-            value = state.text,
-            onValueChange = vm::setText,
-            placeholder = input?.placeholder ?: "Type or paste text",
-            mono = input?.mono ?: false,
-        )
+        if (state.text.length > LARGE_TEXT_CHARS) {
+            LargeTextPreview(state.text, mono = input?.mono ?: false)
+        } else {
+            TextArea(
+                value = state.text,
+                onValueChange = vm::setText,
+                placeholder = input?.placeholder ?: "Type or paste text",
+                mono = input?.mono ?: false,
+            )
+        }
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             SmallButton("Paste", PkIcons.Clipboard, { clipboard.getText()?.text?.let { vm.setText(it); vm.setEditingInput(false) } })
             if (state.text.isNotEmpty()) SmallButton("Clear", PkIcons.Trash, { vm.setText(""); vm.setEditingInput(true) })
@@ -353,6 +371,48 @@ private fun ColumnScope.ImageBody(vm: ToolViewModel, state: ToolUiState, colors:
         ResultView(result, colors)
     }
     OptionsCard(visible.drop(splitAt), state.options, vm::setOption, colors, title = null)
+}
+
+/** "Updating…" for live tools, but only when a recalculation takes long enough to notice. */
+@Composable
+private fun DelayedBusyBar(colors: CategoryColors) {
+    var visible by remember { mutableStateOf(false) }
+    LaunchedEffect(Unit) {
+        kotlinx.coroutines.delay(400)
+        visible = true
+    }
+    if (visible) {
+        Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+            PkProgressBar(0.35f, colors.tone, height = 4.dp)
+            Text("Updating…", style = Pk.type.caption, color = Pk.colors.ink3)
+        }
+    }
+}
+
+/** Above this, the input shows as a read-only preview: editing megabytes in a text box freezes a phone. */
+private const val LARGE_TEXT_CHARS = 150_000
+
+@Composable
+private fun LargeTextPreview(text: String, mono: Boolean) {
+    val lines = remember(text) { text.count { it == '\n' } + 1 }
+    val preview = remember(text) { text.take(2_000) }
+    PkCard(spacing = 10.dp, radius = 18.dp) {
+        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            Icon(PkIcons.FileText, contentDescription = null, tint = Pk.colors.ink2, modifier = Modifier.size(20.dp))
+            Text(
+                "Large text · ${formatBytes(text.encodeToByteArray().size.toLong())} · ${lines} lines",
+                style = Pk.type.bodyStrong, color = Pk.colors.ink,
+            )
+        }
+        Text(
+            preview + "…",
+            style = if (mono) Pk.type.mono14 else Pk.type.body15,
+            color = Pk.colors.ink2,
+            maxLines = 8,
+            overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis,
+        )
+        Text("Showing the start. The tool works on all of it.", style = Pk.type.caption, color = Pk.colors.ink3)
+    }
 }
 
 // ---------------------------------------------------------------- bottom actions

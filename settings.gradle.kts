@@ -33,3 +33,4 @@ include(":shared:ui")
 
 // The Android app: entry points, manifest, services, widget.
 include(":androidApp")
+include(":parity:android")

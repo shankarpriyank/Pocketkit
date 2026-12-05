@@ -32,6 +32,8 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
 
 sealed interface RunStatus {
@@ -63,13 +65,25 @@ data class ToolUiState(
     val saveProblem: SaveProblem? = null,
     /** Shows a transient confirmation such as "Copied". */
     val toast: String? = null,
+    /** A live recalculation is running (shown only if it takes more than a moment). */
+    val busy: Boolean = false,
 )
 
 /** Runs one tool. Every tool goes through this, which is what makes them all behave alike. */
+/** Where a tool keeps its typed text and chosen options so they survive the app being killed. */
+interface ToolDrafts {
+    fun load(key: String): ToolDraft?
+    fun save(key: String, draft: ToolDraft)
+}
+
+data class ToolDraft(val text: String, val options: Map<String, String>)
+
 class ToolViewModel(
     private val graph: AppGraph,
     val tool: ToolInfo,
     inputId: String?,
+    private val drafts: ToolDrafts? = null,
+    private val draftKey: String = tool.id,
 ) : ViewModel() {
     private val engine = requireNotNull(graph.engineFor(tool)) { "No engine for ${tool.impl}" }
     val spec: ToolSpec = engine.spec(tool.preset)
@@ -83,6 +97,8 @@ class ToolViewModel(
     val state: StateFlow<ToolUiState> = _state.asStateFlow()
 
     private var runJob: Job? = null
+    /** Engines can't be interrupted mid-run, so runs take turns: a newer request waits, older waiting ones are dropped. */
+    private val runLock = Mutex()
     private var output: LocalFile? = null
     private var longJob: ToolLongJob? = null
 
@@ -98,14 +114,40 @@ class ToolViewModel(
                 setEditingInput(false)
             }
             is PendingInput.Uris -> addFiles(pending.uris)
-            null -> if (isLive && (spec.input is InputSpec.None)) schedule(immediate = true)
+            null -> {
+                val draft = drafts?.load(draftKey)
+                if (draft != null) {
+                    restoreOptions(draft.options)
+                    if (draft.text.isNotEmpty()) setText(draft.text) else if (isLive && spec.input is InputSpec.None) schedule(immediate = true)
+                } else if (isLive && (spec.input is InputSpec.None)) {
+                    schedule(immediate = true)
+                }
+            }
         }
     }
 
     // ---- input ----
 
+    private fun restoreOptions(saved: Map<String, String>) {
+        if (saved.isEmpty()) return
+        val user: Map<String, Any?> = saved.mapValues { (k, v) ->
+            when (spec.options.firstOrNull { it.key == k }) {
+                is app.pocketkit.engine.OptionSpec.Toggle -> v.toBoolean()
+                is app.pocketkit.engine.OptionSpec.Slider -> v.toDoubleOrNull()
+                else -> v
+            }
+        }
+        _state.update { it.copy(userOptions = user, options = Options.merge(spec, tool.preset, user)) }
+    }
+
+    private fun persistDraft() {
+        val s = _state.value
+        drafts?.save(draftKey, ToolDraft(s.text, s.userOptions.mapNotNull { (k, v) -> v?.let { k to it.toString() } }.toMap()))
+    }
+
     fun setText(value: String) {
         _state.update { it.copy(text = value, saved = null) }
+        persistDraft()
         output = null
         if (isLive) schedule()
         else _state.update { it.copy(status = RunStatus.Idle) }
@@ -116,6 +158,7 @@ class ToolViewModel(
             val user = it.userOptions + (key to value)
             it.copy(userOptions = user, options = Options.merge(spec, tool.preset, user), saved = null)
         }
+        persistDraft()
         output = null
         if (isLive) schedule()
     }
@@ -138,6 +181,8 @@ class ToolViewModel(
                             val text = graph.files.readText(file, (spec.input as InputSpec.Text).maxChars)
                             _state.update { it.copy(importing = false) }
                             setText(text)
+                            // A whole file was loaded: show what the tool made of it first.
+                            setEditingInput(false)
                         } catch (e: ToolException) {
                             _state.update { it.copy(importing = false, status = RunStatus.Failed(e.error)) }
                         }
@@ -218,8 +263,11 @@ class ToolViewModel(
         runJob = viewModelScope.launch { execute() }
     }
 
-    private suspend fun execute() {
+    private suspend fun execute() = runLock.withLock { executeLocked() }
+
+    private suspend fun executeLocked() {
         val s = _state.value
+        if (isLive) _state.update { it.copy(busy = true) }
         val input = when (spec.input) {
             InputSpec.None -> ToolInput.None
             is InputSpec.Text -> ToolInput.Text(s.text)
@@ -245,6 +293,8 @@ class ToolViewModel(
             _state.update { it.copy(status = RunStatus.Failed(e.error), lastResult = if (isLive) null else it.lastResult) }
         } catch (e: Throwable) {
             _state.update { it.copy(status = RunStatus.Failed(ToolError.Unsupported(e.message ?: "Something went wrong"))) }
+        } finally {
+            if (isLive) _state.update { it.copy(busy = false) }
         }
     }
 

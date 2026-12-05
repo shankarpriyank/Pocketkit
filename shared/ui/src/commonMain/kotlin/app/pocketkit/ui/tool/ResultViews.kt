@@ -166,39 +166,58 @@ fun TextResultCard(value: String, format: TextFormat, colors: CategoryColors, ti
 }
 
 private const val MAX_SHOWN = 60_000
-private const val MAX_CODE_LINES = 2_000
+private const val MAX_CODE_LINES = 1_500
+private const val MAX_CODE_CHARS = 80_000
 
-/** Formatted code with line numbers, on the quiet surface, scrolling sideways for long lines. */
+/**
+ * Formatted code with line numbers, on the quiet surface, scrolling sideways for long lines.
+ * Drawn as two text blocks (numbers and code), not one row per line, so big files stay smooth.
+ */
 @Composable
 fun CodeView(code: String, format: TextFormat, colors: CategoryColors) {
-    val lines = remember(code) { code.split('\n') }
-    val shown = lines.take(MAX_CODE_LINES)
-    val gutter = shown.size.toString().length
     val palette = codePalette()
+    val shown = remember(code) {
+        var lines = code.split('\n')
+        val totalLines = lines.size
+        lines = lines.take(MAX_CODE_LINES)
+        var text = lines.joinToString("\n")
+        if (text.length > MAX_CODE_CHARS) {
+            text = text.take(MAX_CODE_CHARS).substringBeforeLast('\n')
+            lines = text.split('\n')
+        }
+        Triple(text, lines.size, totalLines)
+    }
+    val (text, lineCount, totalLines) = shown
+    val styled = remember(text, palette, format) {
+        if (format == TextFormat.Json) {
+            buildAnnotatedString {
+                text.split('\n').forEachIndexed { i, line ->
+                    if (i > 0) append('\n')
+                    append(highlightJson(line, palette))
+                }
+            }
+        } else {
+            AnnotatedString(text)
+        }
+    }
+    val numbers = remember(lineCount) {
+        val width = lineCount.toString().length
+        (1..lineCount).joinToString("\n") { it.toString().padStart(width) }
+    }
+    val style = Pk.type.mono14.copy(fontSize = 13.sp, lineHeight = 22.sp)
     Column(
         Modifier.fillMaxWidth().clip(RoundedCornerShape(18.dp)).background(Pk.colors.surface2).padding(horizontal = 12.dp, vertical = 14.dp),
     ) {
-        SelectionContainer {
-            Row(Modifier.horizontalScroll(rememberScrollState())) {
-                Column {
-                    shown.forEachIndexed { i, _ ->
-                        Text((i + 1).toString().padStart(gutter), style = Pk.type.mono14.copy(fontSize = 13.sp, lineHeight = 22.sp), color = Pk.colors.ink3)
-                    }
-                }
-                Box(Modifier.width(14.dp))
-                Column {
-                    shown.forEach { line ->
-                        Text(
-                            if (format == TextFormat.Json) highlightJson(line, palette) else AnnotatedString(line),
-                            style = Pk.type.mono14.copy(fontSize = 13.sp, lineHeight = 22.sp),
-                            color = Pk.colors.ink,
-                            softWrap = false,
-                        )
-                    }
-                }
+        Row(Modifier.horizontalScroll(rememberScrollState())) {
+            Text(numbers, style = style, color = Pk.colors.ink3)
+            Box(Modifier.width(14.dp))
+            SelectionContainer {
+                Text(styled, style = style, color = Pk.colors.ink, softWrap = false)
             }
         }
-        if (lines.size > MAX_CODE_LINES) Text("Showing ${MAX_CODE_LINES} of ${lines.size} lines. Copy, Save or Share get all of it.", style = Pk.type.caption, color = Pk.colors.ink3, modifier = Modifier.padding(top = 8.dp))
+        if (lineCount < totalLines) {
+            Text("Showing $lineCount of $totalLines lines. Copy, Save or Share get all of it.", style = Pk.type.caption, color = Pk.colors.ink3, modifier = Modifier.padding(top = 8.dp))
+        }
     }
 }
 
@@ -278,8 +297,14 @@ fun HtmlResult(html: String, colors: CategoryColors) {
     }
 }
 
+private const val MAX_ITEM_CHARS = 4_000
+
+private fun shortForScreen(value: String): String =
+    if (value.length <= MAX_ITEM_CHARS) value else value.take(MAX_ITEM_CHARS) + "…"
+
 @Composable
 fun SectionView(section: ReportSection, colors: CategoryColors) {
+    val section = section.copy(items = section.items.map { it.copy(value = shortForScreen(it.value)) })
     when (section.style) {
         SectionStyle.Metrics -> MetricsGrid(section, colors)
         SectionStyle.Bars -> PkCard(padding = androidx.compose.foundation.layout.PaddingValues(16.dp), spacing = 10.dp) {

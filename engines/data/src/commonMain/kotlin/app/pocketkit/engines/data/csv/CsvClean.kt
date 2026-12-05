@@ -412,7 +412,8 @@ internal object Substitution {
 /**
  * Rewrites a JavaScript pattern for Kotlin's regex engine where the two differ on common syntax:
  * `.` and `$` (JS has no "before a final newline" rule), `\s` (JS counts Unicode spaces), `\b`,
- * `[^]`, `[]`, and `[` or `&&` inside a character class.
+ * `[^]`, `[]`, and `[` or `&&` inside a character class. `\w` and `\d` are spelled out as ASCII,
+ * because Android's regex engine (ICU) matches Unicode letters and digits for them; JavaScript doesn't.
  */
 internal object RegexTranslator {
     private const val JS_SPACE = "\\t\\n\\u000B\\f\\r \\u00A0\\u1680\\u2000-\\u200A\\u2028\\u2029\\u202F\\u205F\\u3000\\uFEFF"
@@ -450,12 +451,20 @@ internal object RegexTranslator {
                     when (e) {
                         's' -> sb.append(JS_SPACE)
                         'b' -> sb.append("\\x08")
+                        'w' -> sb.append("A-Za-z0-9_")
+                        'd' -> sb.append("0-9")
+                        'W' -> sb.append("[^A-Za-z0-9_]")
+                        'D' -> sb.append("[^0-9]")
                         else -> sb.append(c).append(e)
                     }
                 } else {
                     when (e) {
                         's' -> sb.append("[").append(JS_SPACE).append("]")
                         'S' -> sb.append("[^").append(JS_SPACE).append("]")
+                        'w' -> sb.append(WORD)
+                        'W' -> sb.append("[^A-Za-z0-9_]")
+                        'd' -> sb.append("[0-9]")
+                        'D' -> sb.append("[^0-9]")
                         'b' -> sb.append("(?:(?<=$WORD)(?!$WORD)|(?<!$WORD)(?=$WORD))")
                         'B' -> sb.append("(?:(?<=$WORD)(?=$WORD)|(?<!$WORD)(?!$WORD))")
                         else -> sb.append(c).append(e)

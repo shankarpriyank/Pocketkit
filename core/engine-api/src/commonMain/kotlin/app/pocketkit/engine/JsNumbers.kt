@@ -109,7 +109,52 @@ object JsNumbers {
 
     /** Shortest round-trip digits of a positive finite double, and the decimal point position: value = 0.d1d2... × 10^pointPos. */
     internal fun shortestDigits(x: Double): Pair<String, Int> {
-        val s = x.toString() // Kotlin prints the shortest round-trip form on JVM and Native.
+        val (digits, pointPos) = platformDigits(x)
+        // Android's Double.toString isn't always shortest (1e23 prints as 9.999999999999999E22).
+        // When it gives 16 or 17 digits, find the shortest digits that read back as the same double,
+        // rounding the exact value, which is what JavaScript's Number#toString does.
+        if (digits.length >= 16) return searchShortest(x) ?: (digits to pointPos)
+        return digits to pointPos
+    }
+
+    private fun searchShortest(x: Double): Pair<String, Int>? {
+        val (intPart, fracPart) = exactDecimal(x)
+        val intDigits = intPart.trimStart('0')
+        val all: String
+        val firstPos: Int // decimal point position for "0.d1d2..." form
+        if (intDigits.isNotEmpty()) {
+            all = intDigits + fracPart
+            firstPos = intDigits.length
+        } else {
+            val zeros = fracPart.indexOfFirst { it != '0' }
+            if (zeros < 0) return null
+            all = fracPart.substring(zeros)
+            firstPos = -zeros
+        }
+        for (p in 1..17) {
+            var head = all.take(p).padEnd(p, '0')
+            var pos = firstPos
+            if ((all.getOrNull(p) ?: '0') >= '5') {
+                val bumped = incrementDigits(head)
+                if (bumped.length > p) {
+                    head = bumped.take(p)
+                    pos += 1
+                } else {
+                    head = bumped
+                }
+            }
+            val candidate = "0.${head}E$pos".toDouble()
+            if (candidate == x) {
+                val trimmed = head.trimEnd('0')
+                return (trimmed.ifEmpty { "0" }) to pos
+            }
+        }
+        return null
+    }
+
+    /** Digits and point position from the platform's Double.toString, normalised. */
+    private fun platformDigits(x: Double): Pair<String, Int> {
+        val s = x.toString()
         val mantissa: String
         val exponent: Int
         val eIndex = s.indexOfFirst { it == 'E' || it == 'e' }

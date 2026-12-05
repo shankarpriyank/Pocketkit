@@ -24,6 +24,18 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.DisposableEffect
+import androidx.compose.runtime.rememberUpdatedState
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.LifecycleEventObserver
+import androidx.lifecycle.SavedStateHandle
+import androidx.lifecycle.ViewModel
+import androidx.lifecycle.createSavedStateHandle
+import app.pocketkit.ui.tool.ToolDraft
+import app.pocketkit.ui.tool.ToolDrafts
+import androidx.lifecycle.ViewModelStore
+import androidx.lifecycle.ViewModelStoreOwner
+import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -102,50 +114,183 @@ fun PocketkitApp(graph: AppGraph) {
                 WelcomeScreen(graph.directory.totalCount) { scope.launch { graph.store.updateSettings { it.copy(welcomeDone = true) } } }
                 return@Box
             }
-            BoxWithConstraints(Modifier.fillMaxSize()) {
-                if (maxWidth >= 840.dp) TwoPaneApp(graph) else PhoneApp(graph)
-            }
+            AdaptiveApp(graph)
         }
     }
 }
 
-// ---------------------------------------------------------------- phones
+// ---------------------------------------------------------------- the adaptive shell
 
+/**
+ * Keeps each open tool's state in its own store, so it survives rotation, folding and the switch
+ * between the phone and two-pane layouts; the store is released when the tool is really closed.
+ */
+class ToolSessions(private val saved: SavedStateHandle) : ViewModel(), ToolDrafts {
+    private val stores = mutableMapOf<String, ViewModelStore>()
+
+    // Drafts go into Android's saved state, which has a size limit; very long text isn't kept.
+    override fun load(key: String): ToolDraft? {
+        val text = saved.get<String>("text:$key")
+        val options = saved.get<String>("opts:$key")
+        if (text == null && options == null) return null
+        return ToolDraft(text.orEmpty(), decodeOptions(options.orEmpty()))
+    }
+
+    override fun save(key: String, draft: ToolDraft) {
+        saved["text:$key"] = if (draft.text.length <= MAX_DRAFT_CHARS) draft.text else ""
+        saved["opts:$key"] = encodeOptions(draft.options)
+    }
+
+    private fun forget(key: String) {
+        saved.remove<String>("text:$key")
+        saved.remove<String>("opts:$key")
+    }
+    private val handingOver = mutableSetOf<String>()
+
+    /** The tool in the right-hand pane on wide screens. */
+    var paneTool by mutableStateOf<PaneTool?>(null)
+
+    fun owner(key: String): ViewModelStoreOwner {
+        val store = stores.getOrPut(key) { ViewModelStore() }
+        return object : ViewModelStoreOwner {
+            override val viewModelStore: ViewModelStore = store
+        }
+    }
+
+    fun handOver(key: String) {
+        handingOver += key
+    }
+
+    fun release(key: String) {
+        if (handingOver.remove(key)) return
+        stores.remove(key)?.clear()
+        forget(key)
+    }
+
+    companion object {
+        private const val MAX_DRAFT_CHARS = 50_000
+
+        private fun encodeOptions(options: Map<String, String>): String =
+            options.entries.joinToString("\u001F") { (k, v) -> k + "\u001E" + v }
+
+        private fun decodeOptions(raw: String): Map<String, String> =
+            if (raw.isEmpty()) emptyMap() else raw.split('\u001F').mapNotNull { pair ->
+                val i = pair.indexOf('\u001E')
+                if (i < 0) null else pair.substring(0, i) to pair.substring(i + 1)
+            }.toMap()
+    }
+
+    override fun onCleared() {
+        stores.values.forEach { it.clear() }
+        stores.clear()
+    }
+}
+
+data class PaneTool(val id: String, val inputId: String?) {
+    val key: String get() = toolKey(id, inputId)
+}
+
+fun toolKey(id: String, inputId: String?): String = id + "|" + (inputId ?: "")
+
+/**
+ * One navigation host for every width. Phones get bottom navigation and full-screen tools;
+ * from 840 dp (tablets, unfolded foldables, phones in landscape) a rail appears and tools open in a
+ * side pane. The host never leaves the tree, so changing width keeps your place and your work.
+ */
 @Composable
-private fun PhoneApp(graph: AppGraph) {
+private fun AdaptiveApp(graph: AppGraph) {
     val nav = rememberNavController()
+    val sessions = viewModel { ToolSessions(createSavedStateHandle()) }
     val entry by nav.currentBackStackEntryAsState()
     val destination = entry?.destination
     val tab = when {
         destination?.hasRoute(HomeRoute::class) == true -> Tab.Home
-        destination?.hasRoute(BrowseRoute::class) == true -> Tab.Browse
-        destination?.hasRoute(CategoryRoute::class) == true -> Tab.Browse
+        destination?.hasRoute(BrowseRoute::class) == true || destination?.hasRoute(CategoryRoute::class) == true -> Tab.Browse
         destination?.hasRoute(FavouritesRoute::class) == true -> Tab.Favourites
         destination?.hasRoute(RecentRoute::class) == true -> Tab.Recent
         else -> null
     }
-    HandleOpenRequests(graph) { request ->
-        when (request) {
-            is OpenRequest.Tool -> nav.navigate(ToolRoute(request.toolId, request.inputId))
-            is OpenRequest.OpenWith -> nav.navigate(OpenWithRoute(request.inputId))
-            is OpenRequest.Search -> nav.navigate(SearchRoute(request.query))
-            OpenRequest.Home -> nav.popBackStack(HomeRoute, inclusive = false)
-        }
-    }
-    Column(Modifier.fillMaxSize()) {
-        Box(Modifier.weight(1f)) {
-            NavHost(
-                navController = nav,
-                startDestination = HomeRoute,
-                enterTransition = { fadeIn() + slideInHorizontally { it / 12 } },
-                exitTransition = { fadeOut() },
-                popEnterTransition = { fadeIn() },
-                popExitTransition = { fadeOut() + slideOutHorizontally { it / 12 } },
-            ) {
-                pocketkitGraph(graph, nav, onOpenTool = { tool, input -> nav.navigate(ToolRoute(tool.id, input)) }, toolPane = true)
+    val inSettings = destination?.let { d -> d.hasRoute(SettingsRoute::class) || d.hasRoute(SaveLocationsRoute::class) || d.hasRoute(AboutRoute::class) || d.hasRoute(TileChooserRoute::class) } == true
+
+    BoxWithConstraints(Modifier.fillMaxSize()) {
+        val wide = maxWidth >= 840.dp
+        val currentWide by rememberUpdatedState(wide)
+
+        fun openTool(id: String, inputId: String?) {
+            if (currentWide) {
+                sessions.paneTool?.let { old -> if (old.key != toolKey(id, inputId)) sessions.release(old.key) }
+                sessions.paneTool = PaneTool(id, inputId)
+            } else {
+                nav.navigate(ToolRoute(id, inputId))
             }
         }
-        if (tab != null) BottomNav(tab) { selected -> nav.goToTab(selected) }
+
+        // Hand the open tool across when the layout changes, keeping its state.
+        LaunchedEffect(wide) {
+            if (wide) {
+                val top = nav.currentBackStackEntry
+                if (top?.destination?.hasRoute(ToolRoute::class) == true) {
+                    val route = top.toRoute<ToolRoute>()
+                    val moving = PaneTool(route.id, route.inputId)
+                    sessions.handOver(moving.key)
+                    sessions.paneTool = moving
+                    nav.popBackStack()
+                }
+            } else {
+                sessions.paneTool?.let { moving ->
+                    sessions.paneTool = null
+                    nav.navigate(ToolRoute(moving.id, moving.inputId))
+                }
+            }
+        }
+
+        HandleOpenRequests(graph) { request ->
+            when (request) {
+                is OpenRequest.Tool -> openTool(request.toolId, request.inputId)
+                is OpenRequest.OpenWith -> nav.navigate(OpenWithRoute(request.inputId))
+                is OpenRequest.Search -> nav.navigate(SearchRoute(request.query))
+                OpenRequest.Home -> nav.goToTab(Tab.Home)
+            }
+        }
+
+        Row(Modifier.fillMaxSize()) {
+            if (wide) NavRail(tab, { nav.goToTab(it) }, { nav.navigate(SettingsRoute) { launchSingleTop = true } }, inSettings)
+            Column(if (wide) Modifier.width(400.dp).fillMaxHeight().border(width = 0.5.dp, color = Pk.colors.line) else Modifier.weight(1f).fillMaxHeight()) {
+                Box(Modifier.weight(1f)) {
+                    NavHost(
+                        navController = nav,
+                        startDestination = HomeRoute,
+                        enterTransition = { fadeIn() + slideInHorizontally { it / 12 } },
+                        exitTransition = { fadeOut() },
+                        popEnterTransition = { fadeIn() },
+                        popExitTransition = { fadeOut() + slideOutHorizontally { it / 12 } },
+                    ) {
+                        pocketkitGraph(graph, nav, sessions, onOpenTool = { tool, input -> openTool(tool.id, input) })
+                    }
+                }
+                if (!wide && tab != null) BottomNav(tab) { selected -> nav.goToTab(selected) }
+            }
+            if (wide) {
+                Box(Modifier.weight(1f).fillMaxHeight()) {
+                    val current = sessions.paneTool
+                    val tool = current?.let { graph.directory[it.id] }
+                    if (current == null || tool == null) {
+                        EmptyPane(graph)
+                    } else {
+                        androidx.compose.runtime.key(current.key) {
+                            ToolScreen(
+                                graph, tool, current.inputId,
+                                onBack = { sessions.release(current.key); sessions.paneTool = null },
+                                onOpenTool = { id -> openTool(id, null) },
+                                owner = sessions.owner(current.key),
+                                drafts = sessions,
+                                draftKey = current.key,
+                            )
+                        }
+                    }
+                }
+            }
+        }
     }
 }
 
@@ -167,8 +312,8 @@ private fun NavHostController.goToTab(tab: Tab) {
 private fun NavGraphBuilder.pocketkitGraph(
     graph: AppGraph,
     nav: NavHostController,
+    sessions: ToolSessions,
     onOpenTool: (ToolInfo, String?) -> Unit,
-    toolPane: Boolean,
 ) {
     val openCategory: (Category) -> Unit = { nav.navigate(CategoryRoute(it.id)) }
     composable<HomeRoute> {
@@ -209,15 +354,20 @@ private fun NavGraphBuilder.pocketkitGraph(
     composable<SaveLocationsRoute> { SaveLocationsScreen(graph) { nav.popBackStack() } }
     composable<AboutRoute> { AboutScreen(graph) { nav.popBackStack() } }
     composable<TileChooserRoute> { TileChooserScreen(graph) { nav.popBackStack() } }
-    if (toolPane) {
-        composable<ToolRoute>(enterTransition = { slideInHorizontally { it / 8 } + fadeIn() }, popExitTransition = { slideOutHorizontally { it / 8 } + fadeOut() }) { back ->
-            val route = back.toRoute<ToolRoute>()
-            val tool = graph.directory[route.id]
-            if (tool == null) {
-                MissingTool { nav.popBackStack() }
-            } else {
-                ToolScreen(graph, tool, route.inputId, onBack = { nav.popBackStack() }, onOpenTool = { id -> graph.directory[id]?.let { onOpenTool(it, null) } })
-            }
+    composable<ToolRoute>(enterTransition = { slideInHorizontally { it / 8 } + fadeIn() }, popExitTransition = { slideOutHorizontally { it / 8 } + fadeOut() }) { back ->
+        val route = back.toRoute<ToolRoute>()
+        val key = toolKey(route.id, route.inputId)
+        // Release the tool's state only when its screen is really closed, not on a layout change.
+        DisposableEffect(back) {
+            val observer = LifecycleEventObserver { _, event -> if (event == Lifecycle.Event.ON_DESTROY) sessions.release(key) }
+            back.lifecycle.addObserver(observer)
+            onDispose { back.lifecycle.removeObserver(observer) }
+        }
+        val tool = graph.directory[route.id]
+        if (tool == null) {
+            MissingTool { nav.popBackStack() }
+        } else {
+            ToolScreen(graph, tool, route.inputId, onBack = { nav.popBackStack() }, onOpenTool = { id -> graph.directory[id]?.let { onOpenTool(it, null) } }, owner = sessions.owner(key), drafts = sessions, draftKey = key)
         }
     }
 }
@@ -238,55 +388,6 @@ private fun HandleOpenRequests(graph: AppGraph, handle: (OpenRequest) -> Unit) {
         val r = request ?: return@LaunchedEffect
         graph.consumeOpenRequest()
         handle(r)
-    }
-}
-
-// ---------------------------------------------------------------- tablets and foldables
-
-private data class PaneTool(val id: String, val inputId: String?, val nonce: Int)
-
-@Composable
-private fun TwoPaneApp(graph: AppGraph) {
-    val nav = rememberNavController()
-    val entry by nav.currentBackStackEntryAsState()
-    val destination = entry?.destination
-    var paneTool by remember { mutableStateOf<PaneTool?>(null) }
-    var nonce by remember { mutableStateOf(0) }
-    val open: (ToolInfo, String?) -> Unit = { tool, input -> paneTool = PaneTool(tool.id, input, nonce++) }
-    val tab = when {
-        destination?.hasRoute(HomeRoute::class) == true -> Tab.Home
-        destination?.hasRoute(BrowseRoute::class) == true || destination?.hasRoute(CategoryRoute::class) == true -> Tab.Browse
-        destination?.hasRoute(FavouritesRoute::class) == true -> Tab.Favourites
-        destination?.hasRoute(RecentRoute::class) == true -> Tab.Recent
-        else -> null
-    }
-    val inSettings = destination?.let { d -> d.hasRoute(SettingsRoute::class) || d.hasRoute(SaveLocationsRoute::class) || d.hasRoute(AboutRoute::class) || d.hasRoute(TileChooserRoute::class) } == true
-    HandleOpenRequests(graph) { request ->
-        when (request) {
-            is OpenRequest.Tool -> paneTool = PaneTool(request.toolId, request.inputId, nonce++)
-            is OpenRequest.OpenWith -> nav.navigate(OpenWithRoute(request.inputId))
-            is OpenRequest.Search -> nav.navigate(SearchRoute(request.query))
-            OpenRequest.Home -> nav.goToTab(Tab.Home)
-        }
-    }
-    Row(Modifier.fillMaxSize()) {
-        NavRail(tab, { nav.goToTab(it) }, { nav.navigate(SettingsRoute) { launchSingleTop = true } }, inSettings)
-        Box(Modifier.width(400.dp).fillMaxHeight().border(width = 0.5.dp, color = Pk.colors.line)) {
-            NavHost(nav, startDestination = HomeRoute, enterTransition = { EnterTransition.None }, exitTransition = { ExitTransition.None }) {
-                pocketkitGraph(graph, nav, onOpenTool = open, toolPane = false)
-            }
-        }
-        Box(Modifier.weight(1f).fillMaxHeight()) {
-            val current = paneTool
-            val tool = current?.let { graph.directory[it.id] }
-            if (tool == null) {
-                EmptyPane(graph)
-            } else {
-                androidx.compose.runtime.key(current.nonce) {
-                    ToolScreen(graph, tool, current.inputId, onBack = { paneTool = null }, onOpenTool = { id -> graph.directory[id]?.let { open(it, null) } })
-                }
-            }
-        }
     }
 }
 

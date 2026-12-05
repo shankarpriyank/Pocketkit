@@ -88,6 +88,12 @@ fun ToolDetailsSheet(graph: AppGraph, tool: ToolInfo, onDismiss: () -> Unit, onO
     }
 }
 
+private val knownTypes = mapOf(
+    "text/plain" to "Text", "text/markdown" to "MD", "text/csv" to "CSV", "text/tab-separated-values" to "TSV",
+    "application/json" to "JSON", "application/xml" to "XML", "text/xml" to "XML", "application/yaml" to "YAML",
+    "application/x-yaml" to "YAML", "application/sql" to "SQL", "text/html" to "HTML", "application/pdf" to "PDF",
+)
+
 /** Short labels of what a tool opens: JPG, PNG, PDF, CSV, JSON, Text... */
 fun opensLabels(tool: ToolInfo, input: InputSpec?): List<String> {
     val fromSpec = when (input) {
@@ -96,6 +102,7 @@ fun opensLabels(tool: ToolInfo, input: InputSpec?): List<String> {
         else -> emptyList()
     }.mapNotNull { a ->
         when {
+            a in knownTypes -> knownTypes[a]
             a.startsWith(".") -> a.substring(1).uppercase()
             a == "image/*" -> "Images"
             a == "video/*" -> "Video"
