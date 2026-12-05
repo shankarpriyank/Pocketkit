@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- The privacy promise: no network access at all. Remove it even if a library asks for it. -->
+    <uses-permission android:name="android.permission.INTERNET" tools:node="remove" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" tools:node="remove" />
+
+    <!-- Only notifications, for long jobs. -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PROCESSING" />
+
+    <application
+        android:name=".PocketkitApplication"
+        android:allowBackup="false"
+        android:enableOnBackInvokedCallback="true"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Pocketkit"
+        android:localeConfig="@xml/locales_config"
+        tools:targetApi="34">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:windowSoftInputMode="adjustResize"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden|uiMode|density">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+            <!-- Share to Pocketkit. -->
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <action android:name="android.intent.action.SEND_MULTIPLE" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="image/*" />
+                <data android:mimeType="video/*" />
+                <data android:mimeType="audio/*" />
+                <data android:mimeType="text/*" />
+                <data android:mimeType="application/pdf" />
+                <data android:mimeType="application/json" />
+                <data android:mimeType="application/zip" />
+                <data android:mimeType="application/xml" />
+            </intent-filter>
+
+            <!-- "Open with" Pocketkit. -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="content" />
+                <data android:scheme="file" />
+                <data android:mimeType="image/*" />
+                <data android:mimeType="video/*" />
+                <data android:mimeType="audio/*" />
+                <data android:mimeType="text/plain" />
+                <data android:mimeType="text/csv" />
+                <data android:mimeType="text/comma-separated-values" />
+                <data android:mimeType="text/markdown" />
+                <data android:mimeType="text/xml" />
+                <data android:mimeType="application/pdf" />
+                <data android:mimeType="application/json" />
+                <data android:mimeType="application/zip" />
+                <data android:mimeType="application/xml" />
+                <data android:mimeType="application/x-yaml" />
+            </intent-filter>
+
+            <!-- App shortcuts, the tile and widgets open tools with this action. -->
+            <intent-filter>
+                <action android:name="app.pocketkit.OPEN_TOOL" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+
+            <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts" />
+        </activity>
+
+        <!-- Text selection menu: one entry per text tool; Settings turns on up to three. -->
+        <activity
+            android:name=".TextActionActivity"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:taskAffinity=""
+            android:windowSoftInputMode="adjustResize"
+            android:theme="@style/Theme.Pocketkit.Sheet" />
+        <activity-alias android:name=".text.ChangeCase" android:targetActivity=".TextActionActivity" android:label="@string/text_change_case" android:exported="true" android:enabled="true">
+            <intent-filter><action android:name="android.intent.action.PROCESS_TEXT" /><category android:name="android.intent.category.DEFAULT" /><data android:mimeType="text/plain" /></intent-filter>
+            <meta-data android:name="app.pocketkit.tool" android:value="case-converter" />
+        </activity-alias>
+        <activity-alias android:name=".text.CountWords" android:targetActivity=".TextActionActivity" android:label="@string/text_count_words" android:exported="true" android:enabled="true">
+            <intent-filter><action android:name="android.intent.action.PROCESS_TEXT" /><category android:name="android.intent.category.DEFAULT" /><data android:mimeType="text/plain" /></intent-filter>
+            <meta-data android:name="app.pocketkit.tool" android:value="word-counter" />
+        </activity-alias>
+        <activity-alias android:name=".text.Base64" android:targetActivity=".TextActionActivity" android:label="@string/text_base64" android:exported="true" android:enabled="true">
+            <intent-filter><action android:name="android.intent.action.PROCESS_TEXT" /><category android:name="android.intent.category.DEFAULT" /><data android:mimeType="text/plain" /></intent-filter>
+            <meta-data android:name="app.pocketkit.tool" android:value="base64" />
+        </activity-alias>
+        <activity-alias android:name=".text.UrlEncode" android:targetActivity=".TextActionActivity" android:label="@string/text_url_encode" android:exported="true" android:enabled="false">
+            <intent-filter><action android:name="android.intent.action.PROCESS_TEXT" /><category android:name="android.intent.category.DEFAULT" /><data android:mimeType="text/plain" /></intent-filter>
+            <meta-data android:name="app.pocketkit.tool" android:value="url-encoder" />
+        </activity-alias>
+        <activity-alias android:name=".text.HtmlEscape" android:targetActivity=".TextActionActivity" android:label="@string/text_html_escape" android:exported="true" android:enabled="false">
+            <intent-filter><action android:name="android.intent.action.PROCESS_TEXT" /><category android:name="android.intent.category.DEFAULT" /><data android:mimeType="text/plain" /></intent-filter>
+            <meta-data android:name="app.pocketkit.tool" android:value="html-entities" />
+        </activity-alias>
+        <activity-alias android:name=".text.CleanSpaces" android:targetActivity=".TextActionActivity" android:label="@string/text_clean_spaces" android:exported="true" android:enabled="false">
+            <intent-filter><action android:name="android.intent.action.PROCESS_TEXT" /><category android:name="android.intent.category.DEFAULT" /><data android:mimeType="text/plain" /></intent-filter>
+            <meta-data android:name="app.pocketkit.tool" android:value="remove-extra-spaces" />
+        </activity-alias>
+        <activity-alias android:name=".text.SortLines" android:targetActivity=".TextActionActivity" android:label="@string/text_sort_lines" android:exported="true" android:enabled="false">
+            <intent-filter><action android:name="android.intent.action.PROCESS_TEXT" /><category android:name="android.intent.category.DEFAULT" /><data android:mimeType="text/plain" /></intent-filter>
+            <meta-data android:name="app.pocketkit.tool" android:value="sort-lines" />
+        </activity-alias>
+        <activity-alias android:name=".text.FormatJson" android:targetActivity=".TextActionActivity" android:label="@string/text_format_json" android:exported="true" android:enabled="false">
+            <intent-filter><action android:name="android.intent.action.PROCESS_TEXT" /><category android:name="android.intent.category.DEFAULT" /><data android:mimeType="text/plain" /></intent-filter>
+            <meta-data android:name="app.pocketkit.tool" android:value="json-formatter" />
+        </activity-alias>
+
+        <!-- Home-screen widget and its setup screen. -->
+        <receiver android:name=".widget.ToolsWidgetReceiver" android:exported="true" android:label="@string/widget_tools">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/tools_widget_info" />
+        </receiver>
+        <activity
+            android:name=".widget.WidgetConfigActivity"
+            android:exported="true"
+            android:excludeFromRecents="true">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_CONFIGURE" /></intent-filter>
+        </activity>
+
+        <!-- Quick Settings tile. -->
+        <service
+            android:name=".tile.PocketkitTileService"
+            android:exported="true"
+            android:icon="@drawable/ic_tile_utilities"
+            android:label="@string/tile_label"
+            android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+            <intent-filter><action android:name="android.service.quicksettings.action.QS_TILE" /></intent-filter>
+            <meta-data android:name="android.service.quicksettings.ACTIVE_TILE" android:value="false" />
+        </service>
+
+        <!-- Long jobs keep going in the background with a progress notification. -->
+        <service
+            android:name=".jobs.LongJobService"
+            android:exported="false"
+            android:foregroundServiceType="dataSync|mediaProcessing" />
+
+        <!-- Share goes through FileProvider; only the job cache is exposed, and only on request. -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.files"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/file_paths" />
+        </provider>
+    </application>
+</manifest>

@@ -1,0 +1,1302 @@
+{
+ "description": "generatePassphrase and passphraseEntropy",
+ "count": 81,
+ "cases": [
+  {
+   "options": {
+    "words": 0,
+    "separator": "-",
+    "capitalize": true,
+    "includeNumber": true
+   },
+   "style": "random",
+   "stream": "920fdfeced44a5c52c35d0d79d3cb1bb",
+   "passphrase": "Spider1-Saddle",
+   "entropyBits": 24.06265753405417,
+   "label": "Weak",
+   "level": 0,
+   "crackTime": "instantly",
+   "detail": "24 bits of entropy · ~instantly to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 0,
+    "separator": "-",
+    "capitalize": true,
+    "includeNumber": false
+   },
+   "style": "random",
+   "stream": "b8cd9ab5f2e9f24b",
+   "passphrase": "Wheat-Flash",
+   "entropyBits": 19.74072943916681,
+   "label": "Weak",
+   "level": 0,
+   "crackTime": "instantly",
+   "detail": "20 bits of entropy · ~instantly to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 0,
+    "separator": "-",
+    "capitalize": false,
+    "includeNumber": true
+   },
+   "style": "random",
+   "stream": "d84da1f5f0ff483018f86ff717d9a98c",
+   "passphrase": "clarity9-elder",
+   "entropyBits": 24.06265753405417,
+   "label": "Weak",
+   "level": 0,
+   "crackTime": "instantly",
+   "detail": "24 bits of entropy · ~instantly to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 0,
+    "separator": "-",
+    "capitalize": false,
+    "includeNumber": false
+   },
+   "style": "random",
+   "stream": "aa02b5434e66cb49",
+   "passphrase": "ankle-tulip",
+   "entropyBits": 19.74072943916681,
+   "label": "Weak",
+   "level": 0,
+   "crackTime": "instantly",
+   "detail": "20 bits of entropy · ~instantly to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 1,
+    "separator": "-",
+    "capitalize": true,
+    "includeNumber": true
+   },
+   "style": "random",
+   "stream": "aa7d5afbb1012218771779dff8fcc450",
+   "passphrase": "Event-Blade6",
+   "entropyBits": 24.06265753405417,
+   "label": "Weak",
+   "level": 0,
+   "crackTime": "instantly",
+   "detail": "24 bits of entropy · ~instantly to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 1,
+    "separator": "-",
+    "capitalize": true,
+    "includeNumber": false
+   },
+   "style": "random",
+   "stream": "3574bbe9fc6f3ee7",
+   "passphrase": "Ninja-Mighty",
+   "entropyBits": 19.74072943916681,
+   "label": "Weak",
+   "level": 0,
+   "crackTime": "instantly",
+   "detail": "20 bits of entropy · ~instantly to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 1,
+    "separator": "-",
+    "capitalize": false,
+    "includeNumber": true
+   },
+   "style": "random",
+   "stream": "0e9dccf871eb3f102e025d1219bd79b3",
+   "passphrase": "quick9-label",
+   "entropyBits": 24.06265753405417,
+   "label": "Weak",
+   "level": 0,
+   "crackTime": "instantly",
+   "detail": "24 bits of entropy · ~instantly to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 1,
+    "separator": "-",
+    "capitalize": false,
+    "includeNumber": false
+   },
+   "style": "random",
+   "stream": "539ea4768b3c0199",
+   "passphrase": "kite-buddy",
+   "entropyBits": 19.74072943916681,
+   "label": "Weak",
+   "level": 0,
+   "crackTime": "instantly",
+   "detail": "20 bits of entropy · ~instantly to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 2,
+    "separator": "-",
+    "capitalize": true,
+    "includeNumber": true
+   },
+   "style": "random",
+   "stream": "b09a847ba4f3fd74a99e1e8c6046c536",
+   "passphrase": "Sparrow-Museum2",
+   "entropyBits": 24.06265753405417,
+   "label": "Weak",
+   "level": 0,
+   "crackTime": "instantly",
+   "detail": "24 bits of entropy · ~instantly to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 2,
+    "separator": "-",
+    "capitalize": true,
+    "includeNumber": false
+   },
+   "style": "random",
+   "stream": "e4f3744a432f1e8f",
+   "passphrase": "Lion-Creek",
+   "entropyBits": 19.74072943916681,
+   "label": "Weak",
+   "level": 0,
+   "crackTime": "instantly",
+   "detail": "20 bits of entropy · ~instantly to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 2,
+    "separator": "-",
+    "capitalize": false,
+    "includeNumber": true
+   },
+   "style": "random",
+   "stream": "df80cbc1192810e5b72e63ce41b637e2",
+   "passphrase": "erode-gecko3",
+   "entropyBits": 24.06265753405417,
+   "label": "Weak",
+   "level": 0,
+   "crackTime": "instantly",
+   "detail": "24 bits of entropy · ~instantly to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 2,
+    "separator": "-",
+    "capitalize": false,
+    "includeNumber": false
+   },
+   "style": "random",
+   "stream": "7cec20e5927f27fe",
+   "passphrase": "fresh-block",
+   "entropyBits": 19.74072943916681,
+   "label": "Weak",
+   "level": 0,
+   "crackTime": "instantly",
+   "detail": "20 bits of entropy · ~instantly to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 3,
+    "separator": "-",
+    "capitalize": true,
+    "includeNumber": true
+   },
+   "style": "random",
+   "stream": "498abae8822a4cce6650afbf7e2eb9dec9753b31",
+   "passphrase": "Dinner1-Grid-Snail",
+   "entropyBits": 34.51798475435873,
+   "label": "Weak",
+   "level": 0,
+   "crackTime": "1 seconds",
+   "detail": "35 bits of entropy · ~1 seconds to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 3,
+    "separator": "-",
+    "capitalize": true,
+    "includeNumber": false
+   },
+   "style": "random",
+   "stream": "de17db21532928e679385675",
+   "passphrase": "Plum-Kite-Umbrella",
+   "entropyBits": 29.611094158750213,
+   "label": "Weak",
+   "level": 0,
+   "crackTime": "instantly",
+   "detail": "30 bits of entropy · ~instantly to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 3,
+    "separator": "-",
+    "capitalize": false,
+    "includeNumber": true
+   },
+   "style": "random",
+   "stream": "915516ddf33c03d5f617051d8568cae5cbb9b3ce",
+   "passphrase": "torch-spiral-matrix3",
+   "entropyBits": 34.51798475435873,
+   "label": "Weak",
+   "level": 0,
+   "crackTime": "1 seconds",
+   "detail": "35 bits of entropy · ~1 seconds to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 3,
+    "separator": "-",
+    "capitalize": false,
+    "includeNumber": false
+   },
+   "style": "random",
+   "stream": "68a97c88e9bb76bb44dd3bd2",
+   "passphrase": "needle-ridge-lawn",
+   "entropyBits": 29.611094158750213,
+   "label": "Weak",
+   "level": 0,
+   "crackTime": "instantly",
+   "detail": "30 bits of entropy · ~instantly to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 4,
+    "separator": "-",
+    "capitalize": true,
+    "includeNumber": true
+   },
+   "style": "random",
+   "stream": "0c6157f169f2603b07b193ae8465ee153065e1bad72d9c62",
+   "passphrase": "Permit9-Cactus-Ginger-Relic",
+   "entropyBits": 44.80338697322098,
+   "label": "Fair",
+   "level": 1,
+   "crackTime": "26 minutes",
+   "detail": "45 bits of entropy · ~26 minutes to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 4,
+    "separator": "-",
+    "capitalize": true,
+    "includeNumber": false
+   },
+   "style": "random",
+   "stream": "db8a777fbaf0a027f6a91ed93fe386ad",
+   "passphrase": "Scenic-Depot-Noble-Lemon",
+   "entropyBits": 39.48145887833362,
+   "label": "Weak",
+   "level": 0,
+   "crackTime": "38 seconds",
+   "detail": "39 bits of entropy · ~38 seconds to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 4,
+    "separator": "-",
+    "capitalize": false,
+    "includeNumber": true
+   },
+   "style": "random",
+   "stream": "407717f6309c77a03732b97aff0c21fbf1e13b77e2a7a868",
+   "passphrase": "lobster-vacuum0-sculpt-lilac",
+   "entropyBits": 44.80338697322098,
+   "label": "Fair",
+   "level": 1,
+   "crackTime": "26 minutes",
+   "detail": "45 bits of entropy · ~26 minutes to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 4,
+    "separator": "-",
+    "capitalize": false,
+    "includeNumber": false
+   },
+   "style": "random",
+   "stream": "5dc4b281849f02d876a7ee34829e0e7b",
+   "passphrase": "drama-tractor-hobby-straw",
+   "entropyBits": 39.48145887833362,
+   "label": "Weak",
+   "level": 0,
+   "crackTime": "38 seconds",
+   "detail": "39 bits of entropy · ~38 seconds to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 6,
+    "separator": "-",
+    "capitalize": true,
+    "includeNumber": true
+   },
+   "style": "random",
+   "stream": "8f3e23c0c495ededafd83b9dc3ea4f2612e974cafea15312fdf3985c821bf133",
+   "passphrase": "Ultra-Canyon-Fence-Stream-Prize-Lantern4",
+   "entropyBits": 65.12907891310894,
+   "label": "Strong",
+   "level": 2,
+   "crackTime": "64 years",
+   "detail": "65 bits of entropy · ~64 years to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 6,
+    "separator": "-",
+    "capitalize": true,
+    "includeNumber": false
+   },
+   "style": "random",
+   "stream": "03e5a6bd825aac088afbf021bc249ea7c12363c6d50cd77b",
+   "passphrase": "Memory-Quail-Fancy-Mentor-Vessel-Husky",
+   "entropyBits": 59.222188317500425,
+   "label": "Fair",
+   "level": 1,
+   "crackTime": "1 years",
+   "detail": "59 bits of entropy · ~1 years to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 6,
+    "separator": "-",
+    "capitalize": false,
+    "includeNumber": true
+   },
+   "style": "random",
+   "stream": "74cc5763b32bbc3e6ee7fdcb54cf124fed454c5ba75a8ba36a40ab65e62c3dbe",
+   "passphrase": "paddle-kite-wedge-ranch-parcel0-joy",
+   "entropyBits": 65.12907891310894,
+   "label": "Strong",
+   "level": 2,
+   "crackTime": "64 years",
+   "detail": "65 bits of entropy · ~64 years to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 6,
+    "separator": "-",
+    "capitalize": false,
+    "includeNumber": false
+   },
+   "style": "random",
+   "stream": "75fa37d66bb97071657c514f00da48d707daa65e8505d371",
+   "passphrase": "unit-burst-buffalo-quilt-spark-oak",
+   "entropyBits": 59.222188317500425,
+   "label": "Fair",
+   "level": 1,
+   "crackTime": "1 years",
+   "detail": "59 bits of entropy · ~1 years to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 8,
+    "separator": "-",
+    "capitalize": true,
+    "includeNumber": true
+   },
+   "style": "random",
+   "stream": "16a4b74eac332779aacdeaa9fb85dd5aa627b4959d96ea93e6b2b24da39e048b213b2cecfb71659e",
+   "passphrase": "Forest-Exile3-Slope-Drum-Wander-Kayak-Venture-Relay",
+   "entropyBits": 85.2848458515546,
+   "label": "Very strong",
+   "level": 3,
+   "crackTime": "75 million years",
+   "detail": "85 bits of entropy · ~75 million years to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 8,
+    "separator": "-",
+    "capitalize": true,
+    "includeNumber": false
+   },
+   "style": "random",
+   "stream": "8c2a42bcd68c9490c6058571944b5fc41451aed02d30081f398de8802a40b777",
+   "passphrase": "Jigsaw-Couch-Fruit-Adapt-Glide-Winter-Recipe-Hook",
+   "entropyBits": 78.96291775666724,
+   "label": "Strong",
+   "level": 2,
+   "crackTime": "933 thousand years",
+   "detail": "79 bits of entropy · ~933 thousand years to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 8,
+    "separator": "-",
+    "capitalize": false,
+    "includeNumber": true
+   },
+   "style": "random",
+   "stream": "96bf2e62b945e7b394b48deba9f0dcbf718a4bb018d2007af5d498c35046d67e9242100bf49303f1",
+   "passphrase": "bacon-flour-citrus0-harvest-flour-fossil-civic-eagle",
+   "entropyBits": 85.2848458515546,
+   "label": "Very strong",
+   "level": 3,
+   "crackTime": "75 million years",
+   "detail": "85 bits of entropy · ~75 million years to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 8,
+    "separator": "-",
+    "capitalize": false,
+    "includeNumber": false
+   },
+   "style": "random",
+   "stream": "86373af2d67d575ca7187654a65dc3d33c508752550e977e55314a11494cbbf0",
+   "passphrase": "climb-leaf-fudge-equal-border-token-cedar-fiber",
+   "entropyBits": 78.96291775666724,
+   "label": "Strong",
+   "level": 2,
+   "crackTime": "933 thousand years",
+   "detail": "79 bits of entropy · ~933 thousand years to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 12,
+    "separator": "-",
+    "capitalize": true,
+    "includeNumber": true
+   },
+   "style": "random",
+   "stream": "84447d0807aa301bcc6d58501ae2ff273b3682adbe0754b60c330e6c323bfb4a63d449bd14fa5da27ad4bb1bd0daec4ca1436fe045a99280",
+   "passphrase": "Toast-Kettle-Omega-Tablet-Buddy-Zone7-Sonic-Fancy-Haven-Tuxedo-Jester-Jelly",
+   "entropyBits": 125.35126723060937,
+   "label": "Very strong",
+   "level": 3,
+   "crackTime": "far longer than the age of the universe",
+   "detail": "125 bits of entropy · ~far longer than the age of the universe to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 12,
+    "separator": "-",
+    "capitalize": true,
+    "includeNumber": false
+   },
+   "style": "random",
+   "stream": "5429fda38675ee71a7cda8499d5b8ba572cc8bc625159ee1b0e1e5857ed22e4227d68c416b756cbfaa5ca8a5cf1452de",
+   "passphrase": "Vapor-Quick-Molar-Kiwi-Ruler-Bread-Pedal-Claim-Harbor-Ship-Drink-Motor",
+   "entropyBits": 118.44437663500085,
+   "label": "Very strong",
+   "level": 3,
+   "crackTime": "far longer than the age of the universe",
+   "detail": "118 bits of entropy · ~far longer than the age of the universe to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 12,
+    "separator": "-",
+    "capitalize": false,
+    "includeNumber": true
+   },
+   "style": "random",
+   "stream": "da64535edf69be19e5f851bd8db255ce815e1d04f90e3e82b38d408a809261d4617b88a39b220e365786c3df8043601d3b60d7f33d986882",
+   "passphrase": "gadget-noodle-mango-saddle-stove-baker-roof-island7-glacier-alien-vinyl-alarm",
+   "entropyBits": 125.35126723060937,
+   "label": "Very strong",
+   "level": 3,
+   "crackTime": "far longer than the age of the universe",
+   "detail": "125 bits of entropy · ~far longer than the age of the universe to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 12,
+    "separator": "-",
+    "capitalize": false,
+    "includeNumber": false
+   },
+   "style": "random",
+   "stream": "88245964636478c4488fd99528d3735816dc18ce394b7121e6cf68402f944c4ae96e423b3aa9e0c6857233bfeb95b22e",
+   "passphrase": "bulb-creek-verse-soccer-bless-umbrella-quick-pecan-patio-month-apron-frame",
+   "entropyBits": 118.44437663500085,
+   "label": "Very strong",
+   "level": 3,
+   "crackTime": "far longer than the age of the universe",
+   "detail": "118 bits of entropy · ~far longer than the age of the universe to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 20,
+    "separator": "-",
+    "capitalize": true,
+    "includeNumber": true
+   },
+   "style": "random",
+   "stream": "16149f227d4caac4329ea5cbdbd142e0ce50a4c34f21b4c1c87d873e36d8258c19968a8751d214cfa6760258dff9cf8d4b7a8d3acafc8711042f782f716f6f1f3a1e5d5cd84745ba2867c53ed5ec9077f5b99b312bcf7a6e",
+   "passphrase": "Zone-Mango-Hook-Sample-Decor-Sauce-Armor-Heart-Class-Quiver7-Moss-Tundra-Pilot-Steam-Museum-Autumn-Ivy-Season-Tribe-Young",
+   "entropyBits": 205.05115058144284,
+   "label": "Excellent",
+   "level": 4,
+   "crackTime": "far longer than the age of the universe",
+   "detail": "205 bits of entropy · ~far longer than the age of the universe to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 20,
+    "separator": "-",
+    "capitalize": true,
+    "includeNumber": false
+   },
+   "style": "random",
+   "stream": "17eaca4bcb2a93ffc8f4c44820d98974652b91867b31852f9b67fdfcaaca79476a5bfb101a4132427a73f7d7142ab9caee1b36da1531408fade3762a7be57a77d082333ec7fa207c28f82cd126509e21",
+   "passphrase": "Pocket-Buddy-Glow-Funnel-River-Kite-Hope-Cork-Fancy-Kingdom-Pencil-Paddle-Matrix-Epic-Blue-Nickel-Wheat-Sauce-Crumb-Attic",
+   "entropyBits": 197.4072943916681,
+   "label": "Excellent",
+   "level": 4,
+   "crackTime": "far longer than the age of the universe",
+   "detail": "197 bits of entropy · ~far longer than the age of the universe to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 20,
+    "separator": "-",
+    "capitalize": false,
+    "includeNumber": true
+   },
+   "style": "random",
+   "stream": "630552b15cea8573051e67e546059a83b69a6c9ff74e73e6071304556f20712e2e829c3eaa78ff83ad350f3d545adcca2b6a5cbae71a0b6c20d377bf4eeb4c9efcb0d97c0f08c65778c430f1a877faab490112288c38568e",
+   "passphrase": "hunter-omega-boss-forest-wander-bean-deer-brick-mustard-orbit-tent-horizon-midnight-cheek-north-bless-rookie-fable4-cloud-fabric",
+   "entropyBits": 205.05115058144284,
+   "label": "Excellent",
+   "level": 4,
+   "crackTime": "far longer than the age of the universe",
+   "detail": "205 bits of entropy · ~far longer than the age of the universe to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 20,
+    "separator": "-",
+    "capitalize": false,
+    "includeNumber": false
+   },
+   "style": "random",
+   "stream": "27e09dab74b489105d1aead4a589d911cf14523ba024ed7aaf0ac87379d7970b0ab8b2ca68aa21cb8f426d8a5f5dbf8146ba79dda5277fe8e61d0f5ad30a7490ba86440fca551cad9195ef82d63834dd",
+   "passphrase": "erode-raccoon-villa-rose-elbow-volcano-myth-patio-fox-lily-whale-fence-buzz-drama-edge-brass-peach-acorn-ticket-matrix",
+   "entropyBits": 197.4072943916681,
+   "label": "Excellent",
+   "level": 4,
+   "crackTime": "far longer than the age of the universe",
+   "detail": "197 bits of entropy · ~far longer than the age of the universe to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 21,
+    "separator": "-",
+    "capitalize": true,
+    "includeNumber": true
+   },
+   "style": "random",
+   "stream": "177f485502d41e49e4109fb94e06c5534fcd749af4d44147b086d2b2c6d9b25d8336fca36d76b5cc86a5681c6343a8ac5012d6b6e2dd7f7df305205339151bee4cd9ad1f157445d9e6b46bafafa4426ce4ef3114810d0d7f",
+   "passphrase": "Warm-Waffle-Tuxedo-Expert-Barn-Beach-Giraffe-Moss-Linen-Cotton-Moss-Yodel-Brush-Tablet-Grape-Scale-Banana7-Mango-Bugle-Shelter",
+   "entropyBits": 205.05115058144284,
+   "label": "Excellent",
+   "level": 4,
+   "crackTime": "far longer than the age of the universe",
+   "detail": "205 bits of entropy · ~far longer than the age of the universe to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 21,
+    "separator": "-",
+    "capitalize": true,
+    "includeNumber": false
+   },
+   "style": "random",
+   "stream": "6b5ec6ddfce09a707a722d5208371983ba352289d7826ae1af7853555bc408256a32bfd99021cfb3bfb3dbf0726e3e6e3f913b7c592c4d15f187e90997f7e9b4b642e11ad253e3937b2d9bcf862492cc",
+   "passphrase": "Fiesta-Elm-Unicorn-Robot-Simple-Crane-Gravity-Rumba-Pencil-Audit-Cheek-Oxygen-Ginger-Fountain-Melody-Gravity-Tank-Boost-Victor-Couch",
+   "entropyBits": 197.4072943916681,
+   "label": "Excellent",
+   "level": 4,
+   "crackTime": "far longer than the age of the universe",
+   "detail": "197 bits of entropy · ~far longer than the age of the universe to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 21,
+    "separator": "-",
+    "capitalize": false,
+    "includeNumber": true
+   },
+   "style": "random",
+   "stream": "f164d7d07a70125b45a6b161b845710de0702c5eb7ffd954210c450dbe79d99250900013c486a08c157e4f451297d91597d9ce2cd23e33f58554bd6f155a80eede2c59686164bf2dbf5d4b609cf75710152af9313173bf44",
+   "passphrase": "leopard-enjoy3-yacht-topaz-wonder-deer-grand-twin-ocean-design-shark-valve-motor-coach-boss-flint-tulip-panel-argue-curve",
+   "entropyBits": 205.05115058144284,
+   "label": "Excellent",
+   "level": 4,
+   "crackTime": "far longer than the age of the universe",
+   "detail": "205 bits of entropy · ~far longer than the age of the universe to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 21,
+    "separator": "-",
+    "capitalize": false,
+    "includeNumber": false
+   },
+   "style": "random",
+   "stream": "1f80ed8d6bd1cbdd8a1701d19f0a807c122e13525a3b92d7dd0fe543650dea731a6bf16f923a497c2d282987620d0a4360504a7ca74ca0ca916f922ebcd4b44e9acd24f80f4c60f4f4fabc41b89364a3",
+   "passphrase": "build-surf-basin-razor-salsa-muffin-indigo-twig-champ-tropic-jaguar-aside-thunder-photo-falcon-nature-bucket-cougar-envoy-harp",
+   "entropyBits": 197.4072943916681,
+   "label": "Excellent",
+   "level": 4,
+   "crackTime": "far longer than the age of the universe",
+   "detail": "197 bits of entropy · ~far longer than the age of the universe to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 50,
+    "separator": "-",
+    "capitalize": true,
+    "includeNumber": true
+   },
+   "style": "random",
+   "stream": "b70e8c6e9db8d20d7075874251a609083f87035c38799ee7ee0a672bf92d042c67febccb90cc99ce6f844089e12e2f6494f8d55618b59387a36c8b1a32d56a8fa172272e62041fb057517cff752dcd72b37856c766e0eec5",
+   "passphrase": "Shelter-Winter-Diesel-Patio-Palm-Reason-Urban-Clover-Canal-Audit-Stamp-Dance-Window-Soccer-Taco-Tropic-Fiber-Unicorn-Dress-Snack6",
+   "entropyBits": 205.05115058144284,
+   "label": "Excellent",
+   "level": 4,
+   "crackTime": "far longer than the age of the universe",
+   "detail": "205 bits of entropy · ~far longer than the age of the universe to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 50,
+    "separator": "-",
+    "capitalize": true,
+    "includeNumber": false
+   },
+   "style": "random",
+   "stream": "7cd6254f0cf84d08c13272f1a78fbf22223a4f0f1dd8f6018d4b762ee9d353c2e36c2a3b51a4ac6c00256491190b4ae4d817a83cb5379cb68426b3deba4983b6b33f1a2740f285072db15038e4930eab",
+   "passphrase": "Adapt-Chief-Jersey-Forge-Tornado-Portal-Yacht-Flour-Pony-Laser-Gazelle-Baker-Wasabi-Frost-Blossom-Straw-Magic-Cheer-Token-Zipper",
+   "entropyBits": 197.4072943916681,
+   "label": "Excellent",
+   "level": 4,
+   "crackTime": "far longer than the age of the universe",
+   "detail": "197 bits of entropy · ~far longer than the age of the universe to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 50,
+    "separator": "-",
+    "capitalize": false,
+    "includeNumber": true
+   },
+   "style": "random",
+   "stream": "9c9055f74072c66be4d6cd066b902dda7ecc9f0f89bbde669982937c58e86085c0fa1a209899213ef4a3c7d76ec875acf74df7378819f3f1dc9b64e254b30f26368690dbd683ffc37b0088d9bf5cdc289950a217c8dbd4f8",
+   "passphrase": "tractor-taxi-magnet-disco-emerald-igloo-table-country-beard-topaz-brave-leaf-cypress-savanna4-fleet-nature-lucky-rover-bench-chip",
+   "entropyBits": 205.05115058144284,
+   "label": "Excellent",
+   "level": 4,
+   "crackTime": "far longer than the age of the universe",
+   "detail": "205 bits of entropy · ~far longer than the age of the universe to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 50,
+    "separator": "-",
+    "capitalize": false,
+    "includeNumber": false
+   },
+   "style": "random",
+   "stream": "23fab774ee914e6e3276de3a26e0cfb4629ffb2637ca364054f1f61940a3a1064768a4703c3b6deb6ae77b22afbc92b9c33e13c8c73735e950f934ce216ee5b5fc432e31fdb5be81c52d4223f09fb8cb",
+   "passphrase": "chest-oasis-vest-manor-cinema-erode-nutmeg-pedal-icon-hurdle-clay-pistachio-quartz-shelter-medal-brief-smoke-mango-snack-daisy",
+   "entropyBits": 197.4072943916681,
+   "label": "Excellent",
+   "level": 4,
+   "crackTime": "far longer than the age of the universe",
+   "detail": "197 bits of entropy · ~far longer than the age of the universe to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 6,
+    "separator": "-",
+    "capitalize": true,
+    "includeNumber": true
+   },
+   "style": "random",
+   "stream": "4a76bd083cb7aff6424882beb3383de4c10ef590cbddbe3c063b72159156d06a",
+   "passphrase": "Nation-Omega-Humor5-Entry-Goat-Jungle",
+   "entropyBits": 65.12907891310894,
+   "label": "Strong",
+   "level": 2,
+   "crackTime": "64 years",
+   "detail": "65 bits of entropy · ~64 years to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 6,
+    "separator": "-",
+    "capitalize": true,
+    "includeNumber": false
+   },
+   "style": "random",
+   "stream": "0acccfa50254bfc068fdebb584e9a14cc519c6f7e1d6c20c",
+   "passphrase": "Grid-Image-Great-Cosmic-Final-Nest",
+   "entropyBits": 59.222188317500425,
+   "label": "Fair",
+   "level": 1,
+   "crackTime": "1 years",
+   "detail": "59 bits of entropy · ~1 years to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 6,
+    "separator": "",
+    "capitalize": true,
+    "includeNumber": true
+   },
+   "style": "random",
+   "stream": "262198f43b25488b4db5f9931aec6f48278045893c98d558466fc933ccb3fd6a",
+   "passphrase": "HobbyPonyButtonMelonRoyal2Glide",
+   "entropyBits": 65.12907891310894,
+   "label": "Strong",
+   "level": 2,
+   "crackTime": "64 years",
+   "detail": "65 bits of entropy · ~64 years to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 6,
+    "separator": "",
+    "capitalize": true,
+    "includeNumber": false
+   },
+   "style": "random",
+   "stream": "eff1221d577d2e17873fda49cb016dbb087ff83493469e8e",
+   "passphrase": "PecanRaftMetalPlankMarbleGust",
+   "entropyBits": 59.222188317500425,
+   "label": "Fair",
+   "level": 1,
+   "crackTime": "1 years",
+   "detail": "59 bits of entropy · ~1 years to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 6,
+    "separator": " ",
+    "capitalize": true,
+    "includeNumber": true
+   },
+   "style": "random",
+   "stream": "519987288f47a6408c6399378ffef1274e90d8c6b555e799ce17974ec4026993",
+   "passphrase": "Elegant Kettle Logic0 Harbor Opal Velvet",
+   "entropyBits": 65.12907891310894,
+   "label": "Strong",
+   "level": 2,
+   "crackTime": "64 years",
+   "detail": "65 bits of entropy · ~64 years to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 6,
+    "separator": " ",
+    "capitalize": true,
+    "includeNumber": false
+   },
+   "style": "random",
+   "stream": "860ec741aaee09ec2994f1378722b5cf7694113f88a34262",
+   "passphrase": "South Clay Flame Grace Mustard Quilt",
+   "entropyBits": 59.222188317500425,
+   "label": "Fair",
+   "level": 1,
+   "crackTime": "1 years",
+   "detail": "59 bits of entropy · ~1 years to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 6,
+    "separator": ".",
+    "capitalize": true,
+    "includeNumber": true
+   },
+   "style": "random",
+   "stream": "9ee318321cee84b820c7b871bee2e8e6337e303fb089a83113c8d6610834f7dd",
+   "passphrase": "Journal.Morning.Bride.Kernel.Aspen.Wasabi8",
+   "entropyBits": 65.12907891310894,
+   "label": "Strong",
+   "level": 2,
+   "crackTime": "64 years",
+   "detail": "65 bits of entropy · ~64 years to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 6,
+    "separator": ".",
+    "capitalize": true,
+    "includeNumber": false
+   },
+   "style": "random",
+   "stream": "e726e5ef90afb9a2941e80b841079f28d123df6472b78f1c",
+   "passphrase": "Hotel.Bride.Rookie.Rocket.Crayon.Carrot",
+   "entropyBits": 59.222188317500425,
+   "label": "Fair",
+   "level": 1,
+   "crackTime": "1 years",
+   "detail": "59 bits of entropy · ~1 years to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 6,
+    "separator": "_",
+    "capitalize": true,
+    "includeNumber": true
+   },
+   "style": "random",
+   "stream": "51cf00d1da91e5cc77b652f0c194c0c90f7b7ec61f5d2bc2a42a0837e708d34a",
+   "passphrase": "Ether_Locket_Mint9_Method_Dust_Cheek",
+   "entropyBits": 65.12907891310894,
+   "label": "Strong",
+   "level": 2,
+   "crackTime": "64 years",
+   "detail": "65 bits of entropy · ~64 years to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 6,
+    "separator": "_",
+    "capitalize": true,
+    "includeNumber": false
+   },
+   "style": "random",
+   "stream": "1feb503e6d020f9dfb6ea96278d25680d6e7c465ec8d0063",
+   "passphrase": "Zenith_Weather_Brass_Chorus_Road_Banana",
+   "entropyBits": 59.222188317500425,
+   "label": "Fair",
+   "level": 1,
+   "crackTime": "1 years",
+   "detail": "59 bits of entropy · ~1 years to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 6,
+    "separator": "_-_",
+    "capitalize": true,
+    "includeNumber": true
+   },
+   "style": "random",
+   "stream": "a970618dd5bb12d645f946f3e04075a07d874fe5be07102c4ccef34697e88137",
+   "passphrase": "Laser_-_Chart_-_Saddle_-_Umber_-_Lotus7_-_Vine",
+   "entropyBits": 65.12907891310894,
+   "label": "Strong",
+   "level": 2,
+   "crackTime": "64 years",
+   "detail": "65 bits of entropy · ~64 years to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 6,
+    "separator": "_-_",
+    "capitalize": true,
+    "includeNumber": false
+   },
+   "style": "random",
+   "stream": "75cf9bf33b09e27e6c3a481ad1ad0be7ef0b48b59e990a72",
+   "passphrase": "Scout_-_Scenic_-_Yogurt_-_Nest_-_Mint_-_Beam",
+   "entropyBits": 59.222188317500425,
+   "label": "Fair",
+   "level": 1,
+   "crackTime": "1 years",
+   "detail": "59 bits of entropy · ~1 years to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 6,
+    "separator": "  ",
+    "capitalize": true,
+    "includeNumber": true
+   },
+   "style": "random",
+   "stream": "bdfa0959fecb0ebd773a3fbe8e822c3014fc702515bcc39c20f381d8da8a860f",
+   "passphrase": "Cotton  Brook  Llama0  Light  School  Husky",
+   "entropyBits": 65.12907891310894,
+   "label": "Strong",
+   "level": 2,
+   "crackTime": "64 years",
+   "detail": "65 bits of entropy · ~64 years to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 6,
+    "separator": "  ",
+    "capitalize": true,
+    "includeNumber": false
+   },
+   "style": "random",
+   "stream": "bc0cd5f1fc556bf17b8411c632e06aad5c56492c7d745696",
+   "passphrase": "Rustic  Wrist  Yodel  Coach  Hawk  River",
+   "entropyBits": 59.222188317500425,
+   "label": "Fair",
+   "level": 1,
+   "crackTime": "1 years",
+   "detail": "59 bits of entropy · ~1 years to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 6,
+    "separator": "€",
+    "capitalize": true,
+    "includeNumber": true
+   },
+   "style": "random",
+   "stream": "7802b06a159d4a4c165f9972aed7b7b22c5098c218d4600f0cb804c3f5e5c1e1",
+   "passphrase": "Medal€Snack€Lantern7€Beam€Kitten€Energy",
+   "entropyBits": 65.12907891310894,
+   "label": "Strong",
+   "level": 2,
+   "crackTime": "64 years",
+   "detail": "65 bits of entropy · ~64 years to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 6,
+    "separator": "€",
+    "capitalize": true,
+    "includeNumber": false
+   },
+   "style": "random",
+   "stream": "c9fc1ac3397b7bb251ebf19cd15e377533cee2d1371b9593",
+   "passphrase": "Umbrella€Rocket€Carpet€Teapot€Surf€Dust",
+   "entropyBits": 59.222188317500425,
+   "label": "Fair",
+   "level": 1,
+   "crackTime": "1 years",
+   "detail": "59 bits of entropy · ~1 years to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 6,
+    "separator": "😀",
+    "capitalize": true,
+    "includeNumber": true
+   },
+   "style": "random",
+   "stream": "b0255f39ec754526b6387f645654c73c0277ef6b084f1c9d514657de3c020414",
+   "passphrase": "Giraffe😀Ranch6😀Emerald😀Attic😀Temple😀Candle",
+   "entropyBits": 65.12907891310894,
+   "label": "Strong",
+   "level": 2,
+   "crackTime": "64 years",
+   "detail": "65 bits of entropy · ~64 years to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 6,
+    "separator": "😀",
+    "capitalize": true,
+    "includeNumber": false
+   },
+   "style": "random",
+   "stream": "59c49f0f35aae5f52fdafd73b5db184b1f51da83928be940",
+   "passphrase": "Beast😀Ninja😀Diary😀Quest😀Clamp😀Cube",
+   "entropyBits": 59.222188317500425,
+   "label": "Fair",
+   "level": 1,
+   "crackTime": "1 years",
+   "detail": "59 bits of entropy · ~1 years to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 6,
+    "separator": "ü",
+    "capitalize": true,
+    "includeNumber": true
+   },
+   "style": "random",
+   "stream": "1bd5a22e2037b23befed9e27fb22434840540a4e91d346e9b5ef0e1468429b6a",
+   "passphrase": "GalaxyüFabric6üIconüShipüMedalüPolar",
+   "entropyBits": 65.12907891310894,
+   "label": "Strong",
+   "level": 2,
+   "crackTime": "64 years",
+   "detail": "65 bits of entropy · ~64 years to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 6,
+    "separator": "ü",
+    "capitalize": true,
+    "includeNumber": false
+   },
+   "style": "random",
+   "stream": "c2669784f848a8ed2caed3d0446b152682ee0eb96dc31b19",
+   "passphrase": "FlashüWasabiüJigsawüYogurtüBalmyüFeast",
+   "entropyBits": 59.222188317500425,
+   "label": "Fair",
+   "level": 1,
+   "crackTime": "1 years",
+   "detail": "59 bits of entropy · ~1 years to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 6,
+    "separator": "\t",
+    "capitalize": true,
+    "includeNumber": true
+   },
+   "style": "random",
+   "stream": "a93901c35fe4cd35c270c94d88763216c59d30b24db5ad19b8a373c75fbc163c",
+   "passphrase": "Bundle\tTrek\tDancer\tMedal\tTwig5\tVital",
+   "entropyBits": 65.12907891310894,
+   "label": "Strong",
+   "level": 2,
+   "crackTime": "64 years",
+   "detail": "65 bits of entropy · ~64 years to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 6,
+    "separator": "\t",
+    "capitalize": true,
+    "includeNumber": false
+   },
+   "style": "random",
+   "stream": "f5bb8eaa332068660f2d7a378753fbec1be3fb4c669884ce",
+   "passphrase": "Satin\tVisa\tBounce\tTonic\tYodel\tHamster",
+   "entropyBits": 59.222188317500425,
+   "label": "Fair",
+   "level": 1,
+   "crackTime": "1 years",
+   "detail": "59 bits of entropy · ~1 years to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 2.5,
+    "separator": "-",
+    "capitalize": true,
+    "includeNumber": true
+   },
+   "style": "random",
+   "stream": "0abbc41a4d891d80171c84e1ed326760",
+   "passphrase": "Elephant-Cliff1",
+   "entropyBits": 29.319767988733236,
+   "label": "Weak",
+   "level": 0,
+   "crackTime": "instantly",
+   "detail": "29 bits of entropy · ~instantly to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 6.7,
+    "separator": "-",
+    "capitalize": true,
+    "includeNumber": true
+   },
+   "style": "random",
+   "stream": "a0ad7c074d78cb2481a21118d324f8c8b591215eaf5da19260b33a47f432aa65",
+   "passphrase": "Delta-Twig-Salmon0-Lodge-Satin-Elbow",
+   "entropyBits": 72.19753281166659,
+   "label": "Strong",
+   "level": 2,
+   "crackTime": "9 thousand years",
+   "detail": "72 bits of entropy · ~9 thousand years to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 11.999,
+    "separator": "-",
+    "capitalize": true,
+    "includeNumber": true
+   },
+   "style": "random",
+   "stream": "8c94a536aae2e4d6bb5b28a7d63b4ff410c805720bfe10c203a76724acff69f032fa4ce20a54059d4e3243c843bb99529fdcbb4d",
+   "passphrase": "Rustic-Glad-Moose-Kernel-Pixel-Rabbit-Worm3-Wrist-Rally-Bucket-Bugle",
+   "entropyBits": 125.34127663629341,
+   "label": "Very strong",
+   "level": 3,
+   "crackTime": "far longer than the age of the universe",
+   "detail": "125 bits of entropy · ~far longer than the age of the universe to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 3,
+    "separator": "-",
+    "capitalize": true,
+    "includeNumber": true
+   },
+   "style": "rejecting",
+   "stream": "ffffffffa011089f62959431ffffffff992146355c4f8d20ffffffffefe49998",
+   "passphrase": "Ruby-Sofa-Fiber7",
+   "entropyBits": 34.51798475435873,
+   "label": "Weak",
+   "level": 0,
+   "crackTime": "1 seconds",
+   "detail": "35 bits of entropy · ~1 seconds to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 6,
+    "separator": "-",
+    "capitalize": true,
+    "includeNumber": true
+   },
+   "style": "rejecting",
+   "stream": "ffffffff66819eddb9230b96ffffffff598764914bcf9debffffffff3f787bb1d44bcfc2ffffffff4b73b710d729153a",
+   "passphrase": "Couch-Glacier-Domain-Rumba-Metal-Dawn5",
+   "entropyBits": 65.12907891310894,
+   "label": "Strong",
+   "level": 2,
+   "crackTime": "64 years",
+   "detail": "65 bits of entropy · ~64 years to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 12,
+    "separator": "-",
+    "capitalize": true,
+    "includeNumber": true
+   },
+   "style": "rejecting",
+   "stream": "ffffffffc444f79146514e12ffffffff2413c526bd47a7dcffffffff3b17a92560a2c281ffffffff1843ff9ed92105d3ffffffff5b51b9774dbb53b3ffffffff276a0739cf58bd87ffffffffc95fa2c6d0ae9be5",
+   "passphrase": "Mighty-Float-Tractor-Cradle-Chant-Delta6-Cable-Prism-Chest-Weather-Myth-Empire",
+   "entropyBits": 125.35126723060937,
+   "label": "Very strong",
+   "level": 3,
+   "crackTime": "far longer than the age of the universe",
+   "detail": "125 bits of entropy · ~far longer than the age of the universe to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 3,
+    "separator": "-",
+    "capitalize": true,
+    "includeNumber": true
+   },
+   "style": "nearlimit",
+   "stream": "feffffffd34fe3d300f0ffffc6f5854900ffffff459c47bb",
+   "passphrase": "Bench3-Tribe-Vivid",
+   "entropyBits": 34.51798475435873,
+   "label": "Weak",
+   "level": 0,
+   "crackTime": "1 seconds",
+   "detail": "35 bits of entropy · ~1 seconds to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 6,
+    "separator": "-",
+    "capitalize": true,
+    "includeNumber": true
+   },
+   "style": "nearlimit",
+   "stream": "feffffff594416a000f0ffffc06f8c7f00ffffffe9aa1484f0ffffffe86a2182ffffffff2483547bfeffffff19b569f800f0ffff",
+   "passphrase": "Denim-Tribe0-Rainbow-Recipe-Prairie-Mighty",
+   "entropyBits": 65.12907891310894,
+   "label": "Strong",
+   "level": 2,
+   "crackTime": "64 years",
+   "detail": "65 bits of entropy · ~64 years to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 12,
+    "separator": "-",
+    "capitalize": true,
+    "includeNumber": true
+   },
+   "style": "nearlimit",
+   "stream": "feffffff67b05e5400f0ffff4a5f367400ffffff627afbf1f0ffffff2037decbffffffffe14b72f6feffffffb35a1d9300f0ffff8a8e54d100ffffffdcc8fc71f0ffffff9331793bffffffff65f10a3ffeffffffca0a131c00f0ffff",
+   "passphrase": "Icon-Tribe-Novel-Grid-Crater-Crayon-Mural-Tribe-Ankle-Ripple-Solar0-Token",
+   "entropyBits": 125.35126723060937,
+   "label": "Very strong",
+   "level": 3,
+   "crackTime": "far longer than the age of the universe",
+   "detail": "125 bits of entropy · ~far longer than the age of the universe to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 3,
+    "separator": "-",
+    "capitalize": true,
+    "includeNumber": true
+   },
+   "style": "zeros",
+   "stream": "0000000000000000",
+   "passphrase": "Able0-Able-Able",
+   "entropyBits": 34.51798475435873,
+   "label": "Weak",
+   "level": 0,
+   "crackTime": "1 seconds",
+   "detail": "35 bits of entropy · ~1 seconds to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 6,
+    "separator": "-",
+    "capitalize": true,
+    "includeNumber": true
+   },
+   "style": "zeros",
+   "stream": "0000000000000000",
+   "passphrase": "Able0-Able-Able-Able-Able-Able",
+   "entropyBits": 65.12907891310894,
+   "label": "Strong",
+   "level": 2,
+   "crackTime": "64 years",
+   "detail": "65 bits of entropy · ~64 years to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 12,
+    "separator": "-",
+    "capitalize": true,
+    "includeNumber": true
+   },
+   "style": "zeros",
+   "stream": "0000000000000000",
+   "passphrase": "Able0-Able-Able-Able-Able-Able-Able-Able-Able-Able-Able-Able",
+   "entropyBits": 125.35126723060937,
+   "label": "Very strong",
+   "level": 3,
+   "crackTime": "far longer than the age of the universe",
+   "detail": "125 bits of entropy · ~far longer than the age of the universe to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 3,
+    "separator": "-",
+    "capitalize": true,
+    "includeNumber": true
+   },
+   "style": "short",
+   "stream": "80b346d610153f",
+   "passphrase": "Savanna-Wonder6-Alien",
+   "entropyBits": 34.51798475435873,
+   "label": "Weak",
+   "level": 0,
+   "crackTime": "1 seconds",
+   "detail": "35 bits of entropy · ~1 seconds to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 6,
+    "separator": "-",
+    "capitalize": true,
+    "includeNumber": true
+   },
+   "style": "short",
+   "stream": "7b4cb45228cccc9cff78f12fa8",
+   "passphrase": "Squad-Zero-Tonic-Soccer6-Dancer-Nature",
+   "entropyBits": 65.12907891310894,
+   "label": "Strong",
+   "level": 2,
+   "crackTime": "64 years",
+   "detail": "65 bits of entropy · ~64 years to brute-force offline"
+  },
+  {
+   "options": {
+    "words": 12,
+    "separator": "-",
+    "capitalize": true,
+    "includeNumber": true
+   },
+   "style": "short",
+   "stream": "eeeef7c7b25ef8",
+   "passphrase": "Hamster-Panther-Cello-Leaf-Board-Ferry-Sauce-Hamster-Panther9-Cello-Leaf-Board",
+   "entropyBits": 125.35126723060937,
+   "label": "Very strong",
+   "level": 3,
+   "crackTime": "far longer than the age of the universe",
+   "detail": "125 bits of entropy · ~far longer than the age of the universe to brute-force offline"
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "note": "initialKind(preset): the type a registry preset opens with",
+ "cases": [
+  {
+   "preset": {},
+   "kind": "url"
+  },
+  {
+   "preset": {
+    "kind": "wifi"
+   },
+   "kind": "wifi"
+  },
+  {
+   "preset": {
+    "kind": "vcard"
+   },
+   "kind": "vcard"
+  },
+  {
+   "preset": {
+    "kind": "bogus"
+   },
+   "kind": "url"
+  },
+  {
+   "preset": {
+    "kind": 5
+   },
+   "kind": "url"
+  },
+  {
+   "preset": {
+    "kind": "text"
+   },
+   "kind": "text"
+  }
+ ],
+ "defaults": {
+  "url": "https://example.com",
+  "text": "Everything runs in your browser.",
+  "ssid": "Home Wi-Fi",
+  "password": "",
+  "security": "WPA",
+  "first": "Ada",
+  "last": "Lovelace",
+  "lat": "51.5007",
+  "lng": "-0.1246",
+  "phone": "+1 415 555 0100"
+ },
+ "style": {
+  "ec": "M",
+  "fg": "#111111",
+  "bg": "#ffffff",
+  "margin": 4,
+  "rounded": false,
+  "scale": 16
+ }
+}

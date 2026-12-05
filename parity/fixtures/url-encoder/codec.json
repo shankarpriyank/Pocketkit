@@ -1,0 +1,4989 @@
+{
+ "encode": [
+  {
+   "input": "\u0000",
+   "component": "%00",
+   "uri": "%00",
+   "form": "%00"
+  },
+  {
+   "input": "\u0001",
+   "component": "%01",
+   "uri": "%01",
+   "form": "%01"
+  },
+  {
+   "input": "\u0002",
+   "component": "%02",
+   "uri": "%02",
+   "form": "%02"
+  },
+  {
+   "input": "\u0003",
+   "component": "%03",
+   "uri": "%03",
+   "form": "%03"
+  },
+  {
+   "input": "\u0004",
+   "component": "%04",
+   "uri": "%04",
+   "form": "%04"
+  },
+  {
+   "input": "\u0005",
+   "component": "%05",
+   "uri": "%05",
+   "form": "%05"
+  },
+  {
+   "input": "\u0006",
+   "component": "%06",
+   "uri": "%06",
+   "form": "%06"
+  },
+  {
+   "input": "\u0007",
+   "component": "%07",
+   "uri": "%07",
+   "form": "%07"
+  },
+  {
+   "input": "\b",
+   "component": "%08",
+   "uri": "%08",
+   "form": "%08"
+  },
+  {
+   "input": "\t",
+   "component": "%09",
+   "uri": "%09",
+   "form": "%09"
+  },
+  {
+   "input": "\n",
+   "component": "%0A",
+   "uri": "%0A",
+   "form": "%0A"
+  },
+  {
+   "input": "\u000b",
+   "component": "%0B",
+   "uri": "%0B",
+   "form": "%0B"
+  },
+  {
+   "input": "\f",
+   "component": "%0C",
+   "uri": "%0C",
+   "form": "%0C"
+  },
+  {
+   "input": "\r",
+   "component": "%0D",
+   "uri": "%0D",
+   "form": "%0D"
+  },
+  {
+   "input": "\u000e",
+   "component": "%0E",
+   "uri": "%0E",
+   "form": "%0E"
+  },
+  {
+   "input": "\u000f",
+   "component": "%0F",
+   "uri": "%0F",
+   "form": "%0F"
+  },
+  {
+   "input": "\u0010",
+   "component": "%10",
+   "uri": "%10",
+   "form": "%10"
+  },
+  {
+   "input": "\u0011",
+   "component": "%11",
+   "uri": "%11",
+   "form": "%11"
+  },
+  {
+   "input": "\u0012",
+   "component": "%12",
+   "uri": "%12",
+   "form": "%12"
+  },
+  {
+   "input": "\u0013",
+   "component": "%13",
+   "uri": "%13",
+   "form": "%13"
+  },
+  {
+   "input": "\u0014",
+   "component": "%14",
+   "uri": "%14",
+   "form": "%14"
+  },
+  {
+   "input": "\u0015",
+   "component": "%15",
+   "uri": "%15",
+   "form": "%15"
+  },
+  {
+   "input": "\u0016",
+   "component": "%16",
+   "uri": "%16",
+   "form": "%16"
+  },
+  {
+   "input": "\u0017",
+   "component": "%17",
+   "uri": "%17",
+   "form": "%17"
+  },
+  {
+   "input": "\u0018",
+   "component": "%18",
+   "uri": "%18",
+   "form": "%18"
+  },
+  {
+   "input": "\u0019",
+   "component": "%19",
+   "uri": "%19",
+   "form": "%19"
+  },
+  {
+   "input": "\u001a",
+   "component": "%1A",
+   "uri": "%1A",
+   "form": "%1A"
+  },
+  {
+   "input": "\u001b",
+   "component": "%1B",
+   "uri": "%1B",
+   "form": "%1B"
+  },
+  {
+   "input": "\u001c",
+   "component": "%1C",
+   "uri": "%1C",
+   "form": "%1C"
+  },
+  {
+   "input": "\u001d",
+   "component": "%1D",
+   "uri": "%1D",
+   "form": "%1D"
+  },
+  {
+   "input": "\u001e",
+   "component": "%1E",
+   "uri": "%1E",
+   "form": "%1E"
+  },
+  {
+   "input": "\u001f",
+   "component": "%1F",
+   "uri": "%1F",
+   "form": "%1F"
+  },
+  {
+   "input": " ",
+   "component": "%20",
+   "uri": "%20",
+   "form": "+"
+  },
+  {
+   "input": "!",
+   "component": "!",
+   "uri": "!",
+   "form": "!"
+  },
+  {
+   "input": "\"",
+   "component": "%22",
+   "uri": "%22",
+   "form": "%22"
+  },
+  {
+   "input": "#",
+   "component": "%23",
+   "uri": "#",
+   "form": "%23"
+  },
+  {
+   "input": "$",
+   "component": "%24",
+   "uri": "$",
+   "form": "%24"
+  },
+  {
+   "input": "%",
+   "component": "%25",
+   "uri": "%25",
+   "form": "%25"
+  },
+  {
+   "input": "&",
+   "component": "%26",
+   "uri": "&",
+   "form": "%26"
+  },
+  {
+   "input": "'",
+   "component": "'",
+   "uri": "'",
+   "form": "'"
+  },
+  {
+   "input": "(",
+   "component": "(",
+   "uri": "(",
+   "form": "("
+  },
+  {
+   "input": ")",
+   "component": ")",
+   "uri": ")",
+   "form": ")"
+  },
+  {
+   "input": "*",
+   "component": "*",
+   "uri": "*",
+   "form": "*"
+  },
+  {
+   "input": "+",
+   "component": "%2B",
+   "uri": "+",
+   "form": "%2B"
+  },
+  {
+   "input": ",",
+   "component": "%2C",
+   "uri": ",",
+   "form": "%2C"
+  },
+  {
+   "input": "-",
+   "component": "-",
+   "uri": "-",
+   "form": "-"
+  },
+  {
+   "input": ".",
+   "component": ".",
+   "uri": ".",
+   "form": "."
+  },
+  {
+   "input": "/",
+   "component": "%2F",
+   "uri": "/",
+   "form": "%2F"
+  },
+  {
+   "input": "0",
+   "component": "0",
+   "uri": "0",
+   "form": "0"
+  },
+  {
+   "input": "1",
+   "component": "1",
+   "uri": "1",
+   "form": "1"
+  },
+  {
+   "input": "2",
+   "component": "2",
+   "uri": "2",
+   "form": "2"
+  },
+  {
+   "input": "3",
+   "component": "3",
+   "uri": "3",
+   "form": "3"
+  },
+  {
+   "input": "4",
+   "component": "4",
+   "uri": "4",
+   "form": "4"
+  },
+  {
+   "input": "5",
+   "component": "5",
+   "uri": "5",
+   "form": "5"
+  },
+  {
+   "input": "6",
+   "component": "6",
+   "uri": "6",
+   "form": "6"
+  },
+  {
+   "input": "7",
+   "component": "7",
+   "uri": "7",
+   "form": "7"
+  },
+  {
+   "input": "8",
+   "component": "8",
+   "uri": "8",
+   "form": "8"
+  },
+  {
+   "input": "9",
+   "component": "9",
+   "uri": "9",
+   "form": "9"
+  },
+  {
+   "input": ":",
+   "component": "%3A",
+   "uri": ":",
+   "form": "%3A"
+  },
+  {
+   "input": ";",
+   "component": "%3B",
+   "uri": ";",
+   "form": "%3B"
+  },
+  {
+   "input": "<",
+   "component": "%3C",
+   "uri": "%3C",
+   "form": "%3C"
+  },
+  {
+   "input": "=",
+   "component": "%3D",
+   "uri": "=",
+   "form": "%3D"
+  },
+  {
+   "input": ">",
+   "component": "%3E",
+   "uri": "%3E",
+   "form": "%3E"
+  },
+  {
+   "input": "?",
+   "component": "%3F",
+   "uri": "?",
+   "form": "%3F"
+  },
+  {
+   "input": "@",
+   "component": "%40",
+   "uri": "@",
+   "form": "%40"
+  },
+  {
+   "input": "A",
+   "component": "A",
+   "uri": "A",
+   "form": "A"
+  },
+  {
+   "input": "B",
+   "component": "B",
+   "uri": "B",
+   "form": "B"
+  },
+  {
+   "input": "C",
+   "component": "C",
+   "uri": "C",
+   "form": "C"
+  },
+  {
+   "input": "D",
+   "component": "D",
+   "uri": "D",
+   "form": "D"
+  },
+  {
+   "input": "E",
+   "component": "E",
+   "uri": "E",
+   "form": "E"
+  },
+  {
+   "input": "F",
+   "component": "F",
+   "uri": "F",
+   "form": "F"
+  },
+  {
+   "input": "G",
+   "component": "G",
+   "uri": "G",
+   "form": "G"
+  },
+  {
+   "input": "H",
+   "component": "H",
+   "uri": "H",
+   "form": "H"
+  },
+  {
+   "input": "I",
+   "component": "I",
+   "uri": "I",
+   "form": "I"
+  },
+  {
+   "input": "J",
+   "component": "J",
+   "uri": "J",
+   "form": "J"
+  },
+  {
+   "input": "K",
+   "component": "K",
+   "uri": "K",
+   "form": "K"
+  },
+  {
+   "input": "L",
+   "component": "L",
+   "uri": "L",
+   "form": "L"
+  },
+  {
+   "input": "M",
+   "component": "M",
+   "uri": "M",
+   "form": "M"
+  },
+  {
+   "input": "N",
+   "component": "N",
+   "uri": "N",
+   "form": "N"
+  },
+  {
+   "input": "O",
+   "component": "O",
+   "uri": "O",
+   "form": "O"
+  },
+  {
+   "input": "P",
+   "component": "P",
+   "uri": "P",
+   "form": "P"
+  },
+  {
+   "input": "Q",
+   "component": "Q",
+   "uri": "Q",
+   "form": "Q"
+  },
+  {
+   "input": "R",
+   "component": "R",
+   "uri": "R",
+   "form": "R"
+  },
+  {
+   "input": "S",
+   "component": "S",
+   "uri": "S",
+   "form": "S"
+  },
+  {
+   "input": "T",
+   "component": "T",
+   "uri": "T",
+   "form": "T"
+  },
+  {
+   "input": "U",
+   "component": "U",
+   "uri": "U",
+   "form": "U"
+  },
+  {
+   "input": "V",
+   "component": "V",
+   "uri": "V",
+   "form": "V"
+  },
+  {
+   "input": "W",
+   "component": "W",
+   "uri": "W",
+   "form": "W"
+  },
+  {
+   "input": "X",
+   "component": "X",
+   "uri": "X",
+   "form": "X"
+  },
+  {
+   "input": "Y",
+   "component": "Y",
+   "uri": "Y",
+   "form": "Y"
+  },
+  {
+   "input": "Z",
+   "component": "Z",
+   "uri": "Z",
+   "form": "Z"
+  },
+  {
+   "input": "[",
+   "component": "%5B",
+   "uri": "%5B",
+   "form": "%5B"
+  },
+  {
+   "input": "\\",
+   "component": "%5C",
+   "uri": "%5C",
+   "form": "%5C"
+  },
+  {
+   "input": "]",
+   "component": "%5D",
+   "uri": "%5D",
+   "form": "%5D"
+  },
+  {
+   "input": "^",
+   "component": "%5E",
+   "uri": "%5E",
+   "form": "%5E"
+  },
+  {
+   "input": "_",
+   "component": "_",
+   "uri": "_",
+   "form": "_"
+  },
+  {
+   "input": "`",
+   "component": "%60",
+   "uri": "%60",
+   "form": "%60"
+  },
+  {
+   "input": "a",
+   "component": "a",
+   "uri": "a",
+   "form": "a"
+  },
+  {
+   "input": "b",
+   "component": "b",
+   "uri": "b",
+   "form": "b"
+  },
+  {
+   "input": "c",
+   "component": "c",
+   "uri": "c",
+   "form": "c"
+  },
+  {
+   "input": "d",
+   "component": "d",
+   "uri": "d",
+   "form": "d"
+  },
+  {
+   "input": "e",
+   "component": "e",
+   "uri": "e",
+   "form": "e"
+  },
+  {
+   "input": "f",
+   "component": "f",
+   "uri": "f",
+   "form": "f"
+  },
+  {
+   "input": "g",
+   "component": "g",
+   "uri": "g",
+   "form": "g"
+  },
+  {
+   "input": "h",
+   "component": "h",
+   "uri": "h",
+   "form": "h"
+  },
+  {
+   "input": "i",
+   "component": "i",
+   "uri": "i",
+   "form": "i"
+  },
+  {
+   "input": "j",
+   "component": "j",
+   "uri": "j",
+   "form": "j"
+  },
+  {
+   "input": "k",
+   "component": "k",
+   "uri": "k",
+   "form": "k"
+  },
+  {
+   "input": "l",
+   "component": "l",
+   "uri": "l",
+   "form": "l"
+  },
+  {
+   "input": "m",
+   "component": "m",
+   "uri": "m",
+   "form": "m"
+  },
+  {
+   "input": "n",
+   "component": "n",
+   "uri": "n",
+   "form": "n"
+  },
+  {
+   "input": "o",
+   "component": "o",
+   "uri": "o",
+   "form": "o"
+  },
+  {
+   "input": "p",
+   "component": "p",
+   "uri": "p",
+   "form": "p"
+  },
+  {
+   "input": "q",
+   "component": "q",
+   "uri": "q",
+   "form": "q"
+  },
+  {
+   "input": "r",
+   "component": "r",
+   "uri": "r",
+   "form": "r"
+  },
+  {
+   "input": "s",
+   "component": "s",
+   "uri": "s",
+   "form": "s"
+  },
+  {
+   "input": "t",
+   "component": "t",
+   "uri": "t",
+   "form": "t"
+  },
+  {
+   "input": "u",
+   "component": "u",
+   "uri": "u",
+   "form": "u"
+  },
+  {
+   "input": "v",
+   "component": "v",
+   "uri": "v",
+   "form": "v"
+  },
+  {
+   "input": "w",
+   "component": "w",
+   "uri": "w",
+   "form": "w"
+  },
+  {
+   "input": "x",
+   "component": "x",
+   "uri": "x",
+   "form": "x"
+  },
+  {
+   "input": "y",
+   "component": "y",
+   "uri": "y",
+   "form": "y"
+  },
+  {
+   "input": "z",
+   "component": "z",
+   "uri": "z",
+   "form": "z"
+  },
+  {
+   "input": "{",
+   "component": "%7B",
+   "uri": "%7B",
+   "form": "%7B"
+  },
+  {
+   "input": "|",
+   "component": "%7C",
+   "uri": "%7C",
+   "form": "%7C"
+  },
+  {
+   "input": "}",
+   "component": "%7D",
+   "uri": "%7D",
+   "form": "%7D"
+  },
+  {
+   "input": "~",
+   "component": "~",
+   "uri": "~",
+   "form": "~"
+  },
+  {
+   "input": "",
+   "component": "%7F",
+   "uri": "%7F",
+   "form": "%7F"
+  },
+  {
+   "input": "",
+   "component": "%C2%80",
+   "uri": "%C2%80",
+   "form": "%C2%80"
+  },
+  {
+   "input": "",
+   "component": "%C2%81",
+   "uri": "%C2%81",
+   "form": "%C2%81"
+  },
+  {
+   "input": "",
+   "component": "%C2%82",
+   "uri": "%C2%82",
+   "form": "%C2%82"
+  },
+  {
+   "input": "",
+   "component": "%C2%83",
+   "uri": "%C2%83",
+   "form": "%C2%83"
+  },
+  {
+   "input": "",
+   "component": "%C2%84",
+   "uri": "%C2%84",
+   "form": "%C2%84"
+  },
+  {
+   "input": "",
+   "component": "%C2%85",
+   "uri": "%C2%85",
+   "form": "%C2%85"
+  },
+  {
+   "input": "",
+   "component": "%C2%86",
+   "uri": "%C2%86",
+   "form": "%C2%86"
+  },
+  {
+   "input": "",
+   "component": "%C2%87",
+   "uri": "%C2%87",
+   "form": "%C2%87"
+  },
+  {
+   "input": "",
+   "component": "%C2%88",
+   "uri": "%C2%88",
+   "form": "%C2%88"
+  },
+  {
+   "input": "",
+   "component": "%C2%89",
+   "uri": "%C2%89",
+   "form": "%C2%89"
+  },
+  {
+   "input": "",
+   "component": "%C2%8A",
+   "uri": "%C2%8A",
+   "form": "%C2%8A"
+  },
+  {
+   "input": "",
+   "component": "%C2%8B",
+   "uri": "%C2%8B",
+   "form": "%C2%8B"
+  },
+  {
+   "input": "",
+   "component": "%C2%8C",
+   "uri": "%C2%8C",
+   "form": "%C2%8C"
+  },
+  {
+   "input": "",
+   "component": "%C2%8D",
+   "uri": "%C2%8D",
+   "form": "%C2%8D"
+  },
+  {
+   "input": "",
+   "component": "%C2%8E",
+   "uri": "%C2%8E",
+   "form": "%C2%8E"
+  },
+  {
+   "input": "",
+   "component": "%C2%8F",
+   "uri": "%C2%8F",
+   "form": "%C2%8F"
+  },
+  {
+   "input": "",
+   "component": "%C2%90",
+   "uri": "%C2%90",
+   "form": "%C2%90"
+  },
+  {
+   "input": "",
+   "component": "%C2%91",
+   "uri": "%C2%91",
+   "form": "%C2%91"
+  },
+  {
+   "input": "",
+   "component": "%C2%92",
+   "uri": "%C2%92",
+   "form": "%C2%92"
+  },
+  {
+   "input": "",
+   "component": "%C2%93",
+   "uri": "%C2%93",
+   "form": "%C2%93"
+  },
+  {
+   "input": "",
+   "component": "%C2%94",
+   "uri": "%C2%94",
+   "form": "%C2%94"
+  },
+  {
+   "input": "",
+   "component": "%C2%95",
+   "uri": "%C2%95",
+   "form": "%C2%95"
+  },
+  {
+   "input": "",
+   "component": "%C2%96",
+   "uri": "%C2%96",
+   "form": "%C2%96"
+  },
+  {
+   "input": "",
+   "component": "%C2%97",
+   "uri": "%C2%97",
+   "form": "%C2%97"
+  },
+  {
+   "input": "",
+   "component": "%C2%98",
+   "uri": "%C2%98",
+   "form": "%C2%98"
+  },
+  {
+   "input": "",
+   "component": "%C2%99",
+   "uri": "%C2%99",
+   "form": "%C2%99"
+  },
+  {
+   "input": "",
+   "component": "%C2%9A",
+   "uri": "%C2%9A",
+   "form": "%C2%9A"
+  },
+  {
+   "input": "",
+   "component": "%C2%9B",
+   "uri": "%C2%9B",
+   "form": "%C2%9B"
+  },
+  {
+   "input": "",
+   "component": "%C2%9C",
+   "uri": "%C2%9C",
+   "form": "%C2%9C"
+  },
+  {
+   "input": "",
+   "component": "%C2%9D",
+   "uri": "%C2%9D",
+   "form": "%C2%9D"
+  },
+  {
+   "input": "",
+   "component": "%C2%9E",
+   "uri": "%C2%9E",
+   "form": "%C2%9E"
+  },
+  {
+   "input": "",
+   "component": "%C2%9F",
+   "uri": "%C2%9F",
+   "form": "%C2%9F"
+  },
+  {
+   "input": " ",
+   "component": "%C2%A0",
+   "uri": "%C2%A0",
+   "form": "%C2%A0"
+  },
+  {
+   "input": "¡",
+   "component": "%C2%A1",
+   "uri": "%C2%A1",
+   "form": "%C2%A1"
+  },
+  {
+   "input": "¢",
+   "component": "%C2%A2",
+   "uri": "%C2%A2",
+   "form": "%C2%A2"
+  },
+  {
+   "input": "£",
+   "component": "%C2%A3",
+   "uri": "%C2%A3",
+   "form": "%C2%A3"
+  },
+  {
+   "input": "¤",
+   "component": "%C2%A4",
+   "uri": "%C2%A4",
+   "form": "%C2%A4"
+  },
+  {
+   "input": "¥",
+   "component": "%C2%A5",
+   "uri": "%C2%A5",
+   "form": "%C2%A5"
+  },
+  {
+   "input": "¦",
+   "component": "%C2%A6",
+   "uri": "%C2%A6",
+   "form": "%C2%A6"
+  },
+  {
+   "input": "§",
+   "component": "%C2%A7",
+   "uri": "%C2%A7",
+   "form": "%C2%A7"
+  },
+  {
+   "input": "¨",
+   "component": "%C2%A8",
+   "uri": "%C2%A8",
+   "form": "%C2%A8"
+  },
+  {
+   "input": "©",
+   "component": "%C2%A9",
+   "uri": "%C2%A9",
+   "form": "%C2%A9"
+  },
+  {
+   "input": "ª",
+   "component": "%C2%AA",
+   "uri": "%C2%AA",
+   "form": "%C2%AA"
+  },
+  {
+   "input": "«",
+   "component": "%C2%AB",
+   "uri": "%C2%AB",
+   "form": "%C2%AB"
+  },
+  {
+   "input": "¬",
+   "component": "%C2%AC",
+   "uri": "%C2%AC",
+   "form": "%C2%AC"
+  },
+  {
+   "input": "­",
+   "component": "%C2%AD",
+   "uri": "%C2%AD",
+   "form": "%C2%AD"
+  },
+  {
+   "input": "®",
+   "component": "%C2%AE",
+   "uri": "%C2%AE",
+   "form": "%C2%AE"
+  },
+  {
+   "input": "¯",
+   "component": "%C2%AF",
+   "uri": "%C2%AF",
+   "form": "%C2%AF"
+  },
+  {
+   "input": "°",
+   "component": "%C2%B0",
+   "uri": "%C2%B0",
+   "form": "%C2%B0"
+  },
+  {
+   "input": "±",
+   "component": "%C2%B1",
+   "uri": "%C2%B1",
+   "form": "%C2%B1"
+  },
+  {
+   "input": "²",
+   "component": "%C2%B2",
+   "uri": "%C2%B2",
+   "form": "%C2%B2"
+  },
+  {
+   "input": "³",
+   "component": "%C2%B3",
+   "uri": "%C2%B3",
+   "form": "%C2%B3"
+  },
+  {
+   "input": "´",
+   "component": "%C2%B4",
+   "uri": "%C2%B4",
+   "form": "%C2%B4"
+  },
+  {
+   "input": "µ",
+   "component": "%C2%B5",
+   "uri": "%C2%B5",
+   "form": "%C2%B5"
+  },
+  {
+   "input": "¶",
+   "component": "%C2%B6",
+   "uri": "%C2%B6",
+   "form": "%C2%B6"
+  },
+  {
+   "input": "·",
+   "component": "%C2%B7",
+   "uri": "%C2%B7",
+   "form": "%C2%B7"
+  },
+  {
+   "input": "¸",
+   "component": "%C2%B8",
+   "uri": "%C2%B8",
+   "form": "%C2%B8"
+  },
+  {
+   "input": "¹",
+   "component": "%C2%B9",
+   "uri": "%C2%B9",
+   "form": "%C2%B9"
+  },
+  {
+   "input": "º",
+   "component": "%C2%BA",
+   "uri": "%C2%BA",
+   "form": "%C2%BA"
+  },
+  {
+   "input": "»",
+   "component": "%C2%BB",
+   "uri": "%C2%BB",
+   "form": "%C2%BB"
+  },
+  {
+   "input": "¼",
+   "component": "%C2%BC",
+   "uri": "%C2%BC",
+   "form": "%C2%BC"
+  },
+  {
+   "input": "½",
+   "component": "%C2%BD",
+   "uri": "%C2%BD",
+   "form": "%C2%BD"
+  },
+  {
+   "input": "¾",
+   "component": "%C2%BE",
+   "uri": "%C2%BE",
+   "form": "%C2%BE"
+  },
+  {
+   "input": "¿",
+   "component": "%C2%BF",
+   "uri": "%C2%BF",
+   "form": "%C2%BF"
+  },
+  {
+   "input": "À",
+   "component": "%C3%80",
+   "uri": "%C3%80",
+   "form": "%C3%80"
+  },
+  {
+   "input": "Á",
+   "component": "%C3%81",
+   "uri": "%C3%81",
+   "form": "%C3%81"
+  },
+  {
+   "input": "Â",
+   "component": "%C3%82",
+   "uri": "%C3%82",
+   "form": "%C3%82"
+  },
+  {
+   "input": "Ã",
+   "component": "%C3%83",
+   "uri": "%C3%83",
+   "form": "%C3%83"
+  },
+  {
+   "input": "Ä",
+   "component": "%C3%84",
+   "uri": "%C3%84",
+   "form": "%C3%84"
+  },
+  {
+   "input": "Å",
+   "component": "%C3%85",
+   "uri": "%C3%85",
+   "form": "%C3%85"
+  },
+  {
+   "input": "Æ",
+   "component": "%C3%86",
+   "uri": "%C3%86",
+   "form": "%C3%86"
+  },
+  {
+   "input": "Ç",
+   "component": "%C3%87",
+   "uri": "%C3%87",
+   "form": "%C3%87"
+  },
+  {
+   "input": "È",
+   "component": "%C3%88",
+   "uri": "%C3%88",
+   "form": "%C3%88"
+  },
+  {
+   "input": "É",
+   "component": "%C3%89",
+   "uri": "%C3%89",
+   "form": "%C3%89"
+  },
+  {
+   "input": "Ê",
+   "component": "%C3%8A",
+   "uri": "%C3%8A",
+   "form": "%C3%8A"
+  },
+  {
+   "input": "Ë",
+   "component": "%C3%8B",
+   "uri": "%C3%8B",
+   "form": "%C3%8B"
+  },
+  {
+   "input": "Ì",
+   "component": "%C3%8C",
+   "uri": "%C3%8C",
+   "form": "%C3%8C"
+  },
+  {
+   "input": "Í",
+   "component": "%C3%8D",
+   "uri": "%C3%8D",
+   "form": "%C3%8D"
+  },
+  {
+   "input": "Î",
+   "component": "%C3%8E",
+   "uri": "%C3%8E",
+   "form": "%C3%8E"
+  },
+  {
+   "input": "Ï",
+   "component": "%C3%8F",
+   "uri": "%C3%8F",
+   "form": "%C3%8F"
+  },
+  {
+   "input": "Ð",
+   "component": "%C3%90",
+   "uri": "%C3%90",
+   "form": "%C3%90"
+  },
+  {
+   "input": "Ñ",
+   "component": "%C3%91",
+   "uri": "%C3%91",
+   "form": "%C3%91"
+  },
+  {
+   "input": "Ò",
+   "component": "%C3%92",
+   "uri": "%C3%92",
+   "form": "%C3%92"
+  },
+  {
+   "input": "Ó",
+   "component": "%C3%93",
+   "uri": "%C3%93",
+   "form": "%C3%93"
+  },
+  {
+   "input": "Ô",
+   "component": "%C3%94",
+   "uri": "%C3%94",
+   "form": "%C3%94"
+  },
+  {
+   "input": "Õ",
+   "component": "%C3%95",
+   "uri": "%C3%95",
+   "form": "%C3%95"
+  },
+  {
+   "input": "Ö",
+   "component": "%C3%96",
+   "uri": "%C3%96",
+   "form": "%C3%96"
+  },
+  {
+   "input": "×",
+   "component": "%C3%97",
+   "uri": "%C3%97",
+   "form": "%C3%97"
+  },
+  {
+   "input": "Ø",
+   "component": "%C3%98",
+   "uri": "%C3%98",
+   "form": "%C3%98"
+  },
+  {
+   "input": "Ù",
+   "component": "%C3%99",
+   "uri": "%C3%99",
+   "form": "%C3%99"
+  },
+  {
+   "input": "Ú",
+   "component": "%C3%9A",
+   "uri": "%C3%9A",
+   "form": "%C3%9A"
+  },
+  {
+   "input": "Û",
+   "component": "%C3%9B",
+   "uri": "%C3%9B",
+   "form": "%C3%9B"
+  },
+  {
+   "input": "Ü",
+   "component": "%C3%9C",
+   "uri": "%C3%9C",
+   "form": "%C3%9C"
+  },
+  {
+   "input": "Ý",
+   "component": "%C3%9D",
+   "uri": "%C3%9D",
+   "form": "%C3%9D"
+  },
+  {
+   "input": "Þ",
+   "component": "%C3%9E",
+   "uri": "%C3%9E",
+   "form": "%C3%9E"
+  },
+  {
+   "input": "ß",
+   "component": "%C3%9F",
+   "uri": "%C3%9F",
+   "form": "%C3%9F"
+  },
+  {
+   "input": "à",
+   "component": "%C3%A0",
+   "uri": "%C3%A0",
+   "form": "%C3%A0"
+  },
+  {
+   "input": "á",
+   "component": "%C3%A1",
+   "uri": "%C3%A1",
+   "form": "%C3%A1"
+  },
+  {
+   "input": "â",
+   "component": "%C3%A2",
+   "uri": "%C3%A2",
+   "form": "%C3%A2"
+  },
+  {
+   "input": "ã",
+   "component": "%C3%A3",
+   "uri": "%C3%A3",
+   "form": "%C3%A3"
+  },
+  {
+   "input": "ä",
+   "component": "%C3%A4",
+   "uri": "%C3%A4",
+   "form": "%C3%A4"
+  },
+  {
+   "input": "å",
+   "component": "%C3%A5",
+   "uri": "%C3%A5",
+   "form": "%C3%A5"
+  },
+  {
+   "input": "æ",
+   "component": "%C3%A6",
+   "uri": "%C3%A6",
+   "form": "%C3%A6"
+  },
+  {
+   "input": "ç",
+   "component": "%C3%A7",
+   "uri": "%C3%A7",
+   "form": "%C3%A7"
+  },
+  {
+   "input": "è",
+   "component": "%C3%A8",
+   "uri": "%C3%A8",
+   "form": "%C3%A8"
+  },
+  {
+   "input": "é",
+   "component": "%C3%A9",
+   "uri": "%C3%A9",
+   "form": "%C3%A9"
+  },
+  {
+   "input": "ê",
+   "component": "%C3%AA",
+   "uri": "%C3%AA",
+   "form": "%C3%AA"
+  },
+  {
+   "input": "ë",
+   "component": "%C3%AB",
+   "uri": "%C3%AB",
+   "form": "%C3%AB"
+  },
+  {
+   "input": "ì",
+   "component": "%C3%AC",
+   "uri": "%C3%AC",
+   "form": "%C3%AC"
+  },
+  {
+   "input": "í",
+   "component": "%C3%AD",
+   "uri": "%C3%AD",
+   "form": "%C3%AD"
+  },
+  {
+   "input": "î",
+   "component": "%C3%AE",
+   "uri": "%C3%AE",
+   "form": "%C3%AE"
+  },
+  {
+   "input": "ï",
+   "component": "%C3%AF",
+   "uri": "%C3%AF",
+   "form": "%C3%AF"
+  },
+  {
+   "input": "ð",
+   "component": "%C3%B0",
+   "uri": "%C3%B0",
+   "form": "%C3%B0"
+  },
+  {
+   "input": "ñ",
+   "component": "%C3%B1",
+   "uri": "%C3%B1",
+   "form": "%C3%B1"
+  },
+  {
+   "input": "ò",
+   "component": "%C3%B2",
+   "uri": "%C3%B2",
+   "form": "%C3%B2"
+  },
+  {
+   "input": "ó",
+   "component": "%C3%B3",
+   "uri": "%C3%B3",
+   "form": "%C3%B3"
+  },
+  {
+   "input": "ô",
+   "component": "%C3%B4",
+   "uri": "%C3%B4",
+   "form": "%C3%B4"
+  },
+  {
+   "input": "õ",
+   "component": "%C3%B5",
+   "uri": "%C3%B5",
+   "form": "%C3%B5"
+  },
+  {
+   "input": "ö",
+   "component": "%C3%B6",
+   "uri": "%C3%B6",
+   "form": "%C3%B6"
+  },
+  {
+   "input": "÷",
+   "component": "%C3%B7",
+   "uri": "%C3%B7",
+   "form": "%C3%B7"
+  },
+  {
+   "input": "ø",
+   "component": "%C3%B8",
+   "uri": "%C3%B8",
+   "form": "%C3%B8"
+  },
+  {
+   "input": "ù",
+   "component": "%C3%B9",
+   "uri": "%C3%B9",
+   "form": "%C3%B9"
+  },
+  {
+   "input": "ú",
+   "component": "%C3%BA",
+   "uri": "%C3%BA",
+   "form": "%C3%BA"
+  },
+  {
+   "input": "û",
+   "component": "%C3%BB",
+   "uri": "%C3%BB",
+   "form": "%C3%BB"
+  },
+  {
+   "input": "ü",
+   "component": "%C3%BC",
+   "uri": "%C3%BC",
+   "form": "%C3%BC"
+  },
+  {
+   "input": "ý",
+   "component": "%C3%BD",
+   "uri": "%C3%BD",
+   "form": "%C3%BD"
+  },
+  {
+   "input": "þ",
+   "component": "%C3%BE",
+   "uri": "%C3%BE",
+   "form": "%C3%BE"
+  },
+  {
+   "input": "ÿ",
+   "component": "%C3%BF",
+   "uri": "%C3%BF",
+   "form": "%C3%BF"
+  },
+  {
+   "input": "Ā",
+   "component": "%C4%80",
+   "uri": "%C4%80",
+   "form": "%C4%80"
+  },
+  {
+   "input": "ā",
+   "component": "%C4%81",
+   "uri": "%C4%81",
+   "form": "%C4%81"
+  },
+  {
+   "input": "Ă",
+   "component": "%C4%82",
+   "uri": "%C4%82",
+   "form": "%C4%82"
+  },
+  {
+   "input": "ă",
+   "component": "%C4%83",
+   "uri": "%C4%83",
+   "form": "%C4%83"
+  },
+  {
+   "input": "Ą",
+   "component": "%C4%84",
+   "uri": "%C4%84",
+   "form": "%C4%84"
+  },
+  {
+   "input": "ą",
+   "component": "%C4%85",
+   "uri": "%C4%85",
+   "form": "%C4%85"
+  },
+  {
+   "input": "Ć",
+   "component": "%C4%86",
+   "uri": "%C4%86",
+   "form": "%C4%86"
+  },
+  {
+   "input": "ć",
+   "component": "%C4%87",
+   "uri": "%C4%87",
+   "form": "%C4%87"
+  },
+  {
+   "input": "Ĉ",
+   "component": "%C4%88",
+   "uri": "%C4%88",
+   "form": "%C4%88"
+  },
+  {
+   "input": "ĉ",
+   "component": "%C4%89",
+   "uri": "%C4%89",
+   "form": "%C4%89"
+  },
+  {
+   "input": "Ċ",
+   "component": "%C4%8A",
+   "uri": "%C4%8A",
+   "form": "%C4%8A"
+  },
+  {
+   "input": "ċ",
+   "component": "%C4%8B",
+   "uri": "%C4%8B",
+   "form": "%C4%8B"
+  },
+  {
+   "input": "Č",
+   "component": "%C4%8C",
+   "uri": "%C4%8C",
+   "form": "%C4%8C"
+  },
+  {
+   "input": "č",
+   "component": "%C4%8D",
+   "uri": "%C4%8D",
+   "form": "%C4%8D"
+  },
+  {
+   "input": "Ď",
+   "component": "%C4%8E",
+   "uri": "%C4%8E",
+   "form": "%C4%8E"
+  },
+  {
+   "input": "ď",
+   "component": "%C4%8F",
+   "uri": "%C4%8F",
+   "form": "%C4%8F"
+  },
+  {
+   "input": "Đ",
+   "component": "%C4%90",
+   "uri": "%C4%90",
+   "form": "%C4%90"
+  },
+  {
+   "input": "đ",
+   "component": "%C4%91",
+   "uri": "%C4%91",
+   "form": "%C4%91"
+  },
+  {
+   "input": "Ē",
+   "component": "%C4%92",
+   "uri": "%C4%92",
+   "form": "%C4%92"
+  },
+  {
+   "input": "ē",
+   "component": "%C4%93",
+   "uri": "%C4%93",
+   "form": "%C4%93"
+  },
+  {
+   "input": "Ĕ",
+   "component": "%C4%94",
+   "uri": "%C4%94",
+   "form": "%C4%94"
+  },
+  {
+   "input": "ĕ",
+   "component": "%C4%95",
+   "uri": "%C4%95",
+   "form": "%C4%95"
+  },
+  {
+   "input": "Ė",
+   "component": "%C4%96",
+   "uri": "%C4%96",
+   "form": "%C4%96"
+  },
+  {
+   "input": "ė",
+   "component": "%C4%97",
+   "uri": "%C4%97",
+   "form": "%C4%97"
+  },
+  {
+   "input": "Ę",
+   "component": "%C4%98",
+   "uri": "%C4%98",
+   "form": "%C4%98"
+  },
+  {
+   "input": "ę",
+   "component": "%C4%99",
+   "uri": "%C4%99",
+   "form": "%C4%99"
+  },
+  {
+   "input": "Ě",
+   "component": "%C4%9A",
+   "uri": "%C4%9A",
+   "form": "%C4%9A"
+  },
+  {
+   "input": "ě",
+   "component": "%C4%9B",
+   "uri": "%C4%9B",
+   "form": "%C4%9B"
+  },
+  {
+   "input": "Ĝ",
+   "component": "%C4%9C",
+   "uri": "%C4%9C",
+   "form": "%C4%9C"
+  },
+  {
+   "input": "ĝ",
+   "component": "%C4%9D",
+   "uri": "%C4%9D",
+   "form": "%C4%9D"
+  },
+  {
+   "input": "Ğ",
+   "component": "%C4%9E",
+   "uri": "%C4%9E",
+   "form": "%C4%9E"
+  },
+  {
+   "input": "ğ",
+   "component": "%C4%9F",
+   "uri": "%C4%9F",
+   "form": "%C4%9F"
+  },
+  {
+   "input": "Ġ",
+   "component": "%C4%A0",
+   "uri": "%C4%A0",
+   "form": "%C4%A0"
+  },
+  {
+   "input": "ġ",
+   "component": "%C4%A1",
+   "uri": "%C4%A1",
+   "form": "%C4%A1"
+  },
+  {
+   "input": "Ģ",
+   "component": "%C4%A2",
+   "uri": "%C4%A2",
+   "form": "%C4%A2"
+  },
+  {
+   "input": "ģ",
+   "component": "%C4%A3",
+   "uri": "%C4%A3",
+   "form": "%C4%A3"
+  },
+  {
+   "input": "Ĥ",
+   "component": "%C4%A4",
+   "uri": "%C4%A4",
+   "form": "%C4%A4"
+  },
+  {
+   "input": "ĥ",
+   "component": "%C4%A5",
+   "uri": "%C4%A5",
+   "form": "%C4%A5"
+  },
+  {
+   "input": "Ħ",
+   "component": "%C4%A6",
+   "uri": "%C4%A6",
+   "form": "%C4%A6"
+  },
+  {
+   "input": "ħ",
+   "component": "%C4%A7",
+   "uri": "%C4%A7",
+   "form": "%C4%A7"
+  },
+  {
+   "input": "Ĩ",
+   "component": "%C4%A8",
+   "uri": "%C4%A8",
+   "form": "%C4%A8"
+  },
+  {
+   "input": "ĩ",
+   "component": "%C4%A9",
+   "uri": "%C4%A9",
+   "form": "%C4%A9"
+  },
+  {
+   "input": "Ī",
+   "component": "%C4%AA",
+   "uri": "%C4%AA",
+   "form": "%C4%AA"
+  },
+  {
+   "input": "ī",
+   "component": "%C4%AB",
+   "uri": "%C4%AB",
+   "form": "%C4%AB"
+  },
+  {
+   "input": "Ĭ",
+   "component": "%C4%AC",
+   "uri": "%C4%AC",
+   "form": "%C4%AC"
+  },
+  {
+   "input": "ĭ",
+   "component": "%C4%AD",
+   "uri": "%C4%AD",
+   "form": "%C4%AD"
+  },
+  {
+   "input": "Į",
+   "component": "%C4%AE",
+   "uri": "%C4%AE",
+   "form": "%C4%AE"
+  },
+  {
+   "input": "į",
+   "component": "%C4%AF",
+   "uri": "%C4%AF",
+   "form": "%C4%AF"
+  },
+  {
+   "input": "İ",
+   "component": "%C4%B0",
+   "uri": "%C4%B0",
+   "form": "%C4%B0"
+  },
+  {
+   "input": "ı",
+   "component": "%C4%B1",
+   "uri": "%C4%B1",
+   "form": "%C4%B1"
+  },
+  {
+   "input": "Ĳ",
+   "component": "%C4%B2",
+   "uri": "%C4%B2",
+   "form": "%C4%B2"
+  },
+  {
+   "input": "ĳ",
+   "component": "%C4%B3",
+   "uri": "%C4%B3",
+   "form": "%C4%B3"
+  },
+  {
+   "input": "Ĵ",
+   "component": "%C4%B4",
+   "uri": "%C4%B4",
+   "form": "%C4%B4"
+  },
+  {
+   "input": "ĵ",
+   "component": "%C4%B5",
+   "uri": "%C4%B5",
+   "form": "%C4%B5"
+  },
+  {
+   "input": "Ķ",
+   "component": "%C4%B6",
+   "uri": "%C4%B6",
+   "form": "%C4%B6"
+  },
+  {
+   "input": "ķ",
+   "component": "%C4%B7",
+   "uri": "%C4%B7",
+   "form": "%C4%B7"
+  },
+  {
+   "input": "ĸ",
+   "component": "%C4%B8",
+   "uri": "%C4%B8",
+   "form": "%C4%B8"
+  },
+  {
+   "input": "Ĺ",
+   "component": "%C4%B9",
+   "uri": "%C4%B9",
+   "form": "%C4%B9"
+  },
+  {
+   "input": "ĺ",
+   "component": "%C4%BA",
+   "uri": "%C4%BA",
+   "form": "%C4%BA"
+  },
+  {
+   "input": "Ļ",
+   "component": "%C4%BB",
+   "uri": "%C4%BB",
+   "form": "%C4%BB"
+  },
+  {
+   "input": "ļ",
+   "component": "%C4%BC",
+   "uri": "%C4%BC",
+   "form": "%C4%BC"
+  },
+  {
+   "input": "Ľ",
+   "component": "%C4%BD",
+   "uri": "%C4%BD",
+   "form": "%C4%BD"
+  },
+  {
+   "input": "ľ",
+   "component": "%C4%BE",
+   "uri": "%C4%BE",
+   "form": "%C4%BE"
+  },
+  {
+   "input": "Ŀ",
+   "component": "%C4%BF",
+   "uri": "%C4%BF",
+   "form": "%C4%BF"
+  },
+  {
+   "input": "ŀ",
+   "component": "%C5%80",
+   "uri": "%C5%80",
+   "form": "%C5%80"
+  },
+  {
+   "input": "Ł",
+   "component": "%C5%81",
+   "uri": "%C5%81",
+   "form": "%C5%81"
+  },
+  {
+   "input": "ł",
+   "component": "%C5%82",
+   "uri": "%C5%82",
+   "form": "%C5%82"
+  },
+  {
+   "input": "Ń",
+   "component": "%C5%83",
+   "uri": "%C5%83",
+   "form": "%C5%83"
+  },
+  {
+   "input": "ń",
+   "component": "%C5%84",
+   "uri": "%C5%84",
+   "form": "%C5%84"
+  },
+  {
+   "input": "Ņ",
+   "component": "%C5%85",
+   "uri": "%C5%85",
+   "form": "%C5%85"
+  },
+  {
+   "input": "ņ",
+   "component": "%C5%86",
+   "uri": "%C5%86",
+   "form": "%C5%86"
+  },
+  {
+   "input": "Ň",
+   "component": "%C5%87",
+   "uri": "%C5%87",
+   "form": "%C5%87"
+  },
+  {
+   "input": "ň",
+   "component": "%C5%88",
+   "uri": "%C5%88",
+   "form": "%C5%88"
+  },
+  {
+   "input": "ŉ",
+   "component": "%C5%89",
+   "uri": "%C5%89",
+   "form": "%C5%89"
+  },
+  {
+   "input": "Ŋ",
+   "component": "%C5%8A",
+   "uri": "%C5%8A",
+   "form": "%C5%8A"
+  },
+  {
+   "input": "ŋ",
+   "component": "%C5%8B",
+   "uri": "%C5%8B",
+   "form": "%C5%8B"
+  },
+  {
+   "input": "Ō",
+   "component": "%C5%8C",
+   "uri": "%C5%8C",
+   "form": "%C5%8C"
+  },
+  {
+   "input": "ō",
+   "component": "%C5%8D",
+   "uri": "%C5%8D",
+   "form": "%C5%8D"
+  },
+  {
+   "input": "Ŏ",
+   "component": "%C5%8E",
+   "uri": "%C5%8E",
+   "form": "%C5%8E"
+  },
+  {
+   "input": "ŏ",
+   "component": "%C5%8F",
+   "uri": "%C5%8F",
+   "form": "%C5%8F"
+  },
+  {
+   "input": "Ő",
+   "component": "%C5%90",
+   "uri": "%C5%90",
+   "form": "%C5%90"
+  },
+  {
+   "input": "ő",
+   "component": "%C5%91",
+   "uri": "%C5%91",
+   "form": "%C5%91"
+  },
+  {
+   "input": "Œ",
+   "component": "%C5%92",
+   "uri": "%C5%92",
+   "form": "%C5%92"
+  },
+  {
+   "input": "œ",
+   "component": "%C5%93",
+   "uri": "%C5%93",
+   "form": "%C5%93"
+  },
+  {
+   "input": "Ŕ",
+   "component": "%C5%94",
+   "uri": "%C5%94",
+   "form": "%C5%94"
+  },
+  {
+   "input": "ŕ",
+   "component": "%C5%95",
+   "uri": "%C5%95",
+   "form": "%C5%95"
+  },
+  {
+   "input": "Ŗ",
+   "component": "%C5%96",
+   "uri": "%C5%96",
+   "form": "%C5%96"
+  },
+  {
+   "input": "ŗ",
+   "component": "%C5%97",
+   "uri": "%C5%97",
+   "form": "%C5%97"
+  },
+  {
+   "input": "Ř",
+   "component": "%C5%98",
+   "uri": "%C5%98",
+   "form": "%C5%98"
+  },
+  {
+   "input": "ř",
+   "component": "%C5%99",
+   "uri": "%C5%99",
+   "form": "%C5%99"
+  },
+  {
+   "input": "Ś",
+   "component": "%C5%9A",
+   "uri": "%C5%9A",
+   "form": "%C5%9A"
+  },
+  {
+   "input": "ś",
+   "component": "%C5%9B",
+   "uri": "%C5%9B",
+   "form": "%C5%9B"
+  },
+  {
+   "input": "Ŝ",
+   "component": "%C5%9C",
+   "uri": "%C5%9C",
+   "form": "%C5%9C"
+  },
+  {
+   "input": "ŝ",
+   "component": "%C5%9D",
+   "uri": "%C5%9D",
+   "form": "%C5%9D"
+  },
+  {
+   "input": "Ş",
+   "component": "%C5%9E",
+   "uri": "%C5%9E",
+   "form": "%C5%9E"
+  },
+  {
+   "input": "ş",
+   "component": "%C5%9F",
+   "uri": "%C5%9F",
+   "form": "%C5%9F"
+  },
+  {
+   "input": "Š",
+   "component": "%C5%A0",
+   "uri": "%C5%A0",
+   "form": "%C5%A0"
+  },
+  {
+   "input": "š",
+   "component": "%C5%A1",
+   "uri": "%C5%A1",
+   "form": "%C5%A1"
+  },
+  {
+   "input": "Ţ",
+   "component": "%C5%A2",
+   "uri": "%C5%A2",
+   "form": "%C5%A2"
+  },
+  {
+   "input": "ţ",
+   "component": "%C5%A3",
+   "uri": "%C5%A3",
+   "form": "%C5%A3"
+  },
+  {
+   "input": "Ť",
+   "component": "%C5%A4",
+   "uri": "%C5%A4",
+   "form": "%C5%A4"
+  },
+  {
+   "input": "ť",
+   "component": "%C5%A5",
+   "uri": "%C5%A5",
+   "form": "%C5%A5"
+  },
+  {
+   "input": "Ŧ",
+   "component": "%C5%A6",
+   "uri": "%C5%A6",
+   "form": "%C5%A6"
+  },
+  {
+   "input": "ŧ",
+   "component": "%C5%A7",
+   "uri": "%C5%A7",
+   "form": "%C5%A7"
+  },
+  {
+   "input": "Ũ",
+   "component": "%C5%A8",
+   "uri": "%C5%A8",
+   "form": "%C5%A8"
+  },
+  {
+   "input": "ũ",
+   "component": "%C5%A9",
+   "uri": "%C5%A9",
+   "form": "%C5%A9"
+  },
+  {
+   "input": "Ū",
+   "component": "%C5%AA",
+   "uri": "%C5%AA",
+   "form": "%C5%AA"
+  },
+  {
+   "input": "ū",
+   "component": "%C5%AB",
+   "uri": "%C5%AB",
+   "form": "%C5%AB"
+  },
+  {
+   "input": "Ŭ",
+   "component": "%C5%AC",
+   "uri": "%C5%AC",
+   "form": "%C5%AC"
+  },
+  {
+   "input": "ŭ",
+   "component": "%C5%AD",
+   "uri": "%C5%AD",
+   "form": "%C5%AD"
+  },
+  {
+   "input": "Ů",
+   "component": "%C5%AE",
+   "uri": "%C5%AE",
+   "form": "%C5%AE"
+  },
+  {
+   "input": "ů",
+   "component": "%C5%AF",
+   "uri": "%C5%AF",
+   "form": "%C5%AF"
+  },
+  {
+   "input": "Ű",
+   "component": "%C5%B0",
+   "uri": "%C5%B0",
+   "form": "%C5%B0"
+  },
+  {
+   "input": "ű",
+   "component": "%C5%B1",
+   "uri": "%C5%B1",
+   "form": "%C5%B1"
+  },
+  {
+   "input": "Ų",
+   "component": "%C5%B2",
+   "uri": "%C5%B2",
+   "form": "%C5%B2"
+  },
+  {
+   "input": "ų",
+   "component": "%C5%B3",
+   "uri": "%C5%B3",
+   "form": "%C5%B3"
+  },
+  {
+   "input": "Ŵ",
+   "component": "%C5%B4",
+   "uri": "%C5%B4",
+   "form": "%C5%B4"
+  },
+  {
+   "input": "ŵ",
+   "component": "%C5%B5",
+   "uri": "%C5%B5",
+   "form": "%C5%B5"
+  },
+  {
+   "input": "Ŷ",
+   "component": "%C5%B6",
+   "uri": "%C5%B6",
+   "form": "%C5%B6"
+  },
+  {
+   "input": "ŷ",
+   "component": "%C5%B7",
+   "uri": "%C5%B7",
+   "form": "%C5%B7"
+  },
+  {
+   "input": "Ÿ",
+   "component": "%C5%B8",
+   "uri": "%C5%B8",
+   "form": "%C5%B8"
+  },
+  {
+   "input": "Ź",
+   "component": "%C5%B9",
+   "uri": "%C5%B9",
+   "form": "%C5%B9"
+  },
+  {
+   "input": "ź",
+   "component": "%C5%BA",
+   "uri": "%C5%BA",
+   "form": "%C5%BA"
+  },
+  {
+   "input": "Ż",
+   "component": "%C5%BB",
+   "uri": "%C5%BB",
+   "form": "%C5%BB"
+  },
+  {
+   "input": "ż",
+   "component": "%C5%BC",
+   "uri": "%C5%BC",
+   "form": "%C5%BC"
+  },
+  {
+   "input": "Ž",
+   "component": "%C5%BD",
+   "uri": "%C5%BD",
+   "form": "%C5%BD"
+  },
+  {
+   "input": "ž",
+   "component": "%C5%BE",
+   "uri": "%C5%BE",
+   "form": "%C5%BE"
+  },
+  {
+   "input": "ſ",
+   "component": "%C5%BF",
+   "uri": "%C5%BF",
+   "form": "%C5%BF"
+  },
+  {
+   "input": "ƀ",
+   "component": "%C6%80",
+   "uri": "%C6%80",
+   "form": "%C6%80"
+  },
+  {
+   "input": "Ɓ",
+   "component": "%C6%81",
+   "uri": "%C6%81",
+   "form": "%C6%81"
+  },
+  {
+   "input": "Ƃ",
+   "component": "%C6%82",
+   "uri": "%C6%82",
+   "form": "%C6%82"
+  },
+  {
+   "input": "ƃ",
+   "component": "%C6%83",
+   "uri": "%C6%83",
+   "form": "%C6%83"
+  },
+  {
+   "input": "Ƅ",
+   "component": "%C6%84",
+   "uri": "%C6%84",
+   "form": "%C6%84"
+  },
+  {
+   "input": "ƅ",
+   "component": "%C6%85",
+   "uri": "%C6%85",
+   "form": "%C6%85"
+  },
+  {
+   "input": "Ɔ",
+   "component": "%C6%86",
+   "uri": "%C6%86",
+   "form": "%C6%86"
+  },
+  {
+   "input": "Ƈ",
+   "component": "%C6%87",
+   "uri": "%C6%87",
+   "form": "%C6%87"
+  },
+  {
+   "input": "ƈ",
+   "component": "%C6%88",
+   "uri": "%C6%88",
+   "form": "%C6%88"
+  },
+  {
+   "input": "Ɖ",
+   "component": "%C6%89",
+   "uri": "%C6%89",
+   "form": "%C6%89"
+  },
+  {
+   "input": "Ɗ",
+   "component": "%C6%8A",
+   "uri": "%C6%8A",
+   "form": "%C6%8A"
+  },
+  {
+   "input": "Ƌ",
+   "component": "%C6%8B",
+   "uri": "%C6%8B",
+   "form": "%C6%8B"
+  },
+  {
+   "input": "ƌ",
+   "component": "%C6%8C",
+   "uri": "%C6%8C",
+   "form": "%C6%8C"
+  },
+  {
+   "input": "ƍ",
+   "component": "%C6%8D",
+   "uri": "%C6%8D",
+   "form": "%C6%8D"
+  },
+  {
+   "input": "Ǝ",
+   "component": "%C6%8E",
+   "uri": "%C6%8E",
+   "form": "%C6%8E"
+  },
+  {
+   "input": "Ə",
+   "component": "%C6%8F",
+   "uri": "%C6%8F",
+   "form": "%C6%8F"
+  },
+  {
+   "input": "Ɛ",
+   "component": "%C6%90",
+   "uri": "%C6%90",
+   "form": "%C6%90"
+  },
+  {
+   "input": "Ƒ",
+   "component": "%C6%91",
+   "uri": "%C6%91",
+   "form": "%C6%91"
+  },
+  {
+   "input": "ƒ",
+   "component": "%C6%92",
+   "uri": "%C6%92",
+   "form": "%C6%92"
+  },
+  {
+   "input": "Ɠ",
+   "component": "%C6%93",
+   "uri": "%C6%93",
+   "form": "%C6%93"
+  },
+  {
+   "input": "Ɣ",
+   "component": "%C6%94",
+   "uri": "%C6%94",
+   "form": "%C6%94"
+  },
+  {
+   "input": "ƕ",
+   "component": "%C6%95",
+   "uri": "%C6%95",
+   "form": "%C6%95"
+  },
+  {
+   "input": "Ɩ",
+   "component": "%C6%96",
+   "uri": "%C6%96",
+   "form": "%C6%96"
+  },
+  {
+   "input": "Ɨ",
+   "component": "%C6%97",
+   "uri": "%C6%97",
+   "form": "%C6%97"
+  },
+  {
+   "input": "Ƙ",
+   "component": "%C6%98",
+   "uri": "%C6%98",
+   "form": "%C6%98"
+  },
+  {
+   "input": "ƙ",
+   "component": "%C6%99",
+   "uri": "%C6%99",
+   "form": "%C6%99"
+  },
+  {
+   "input": "ƚ",
+   "component": "%C6%9A",
+   "uri": "%C6%9A",
+   "form": "%C6%9A"
+  },
+  {
+   "input": "ƛ",
+   "component": "%C6%9B",
+   "uri": "%C6%9B",
+   "form": "%C6%9B"
+  },
+  {
+   "input": "Ɯ",
+   "component": "%C6%9C",
+   "uri": "%C6%9C",
+   "form": "%C6%9C"
+  },
+  {
+   "input": "Ɲ",
+   "component": "%C6%9D",
+   "uri": "%C6%9D",
+   "form": "%C6%9D"
+  },
+  {
+   "input": "ƞ",
+   "component": "%C6%9E",
+   "uri": "%C6%9E",
+   "form": "%C6%9E"
+  },
+  {
+   "input": "Ɵ",
+   "component": "%C6%9F",
+   "uri": "%C6%9F",
+   "form": "%C6%9F"
+  },
+  {
+   "input": "Ơ",
+   "component": "%C6%A0",
+   "uri": "%C6%A0",
+   "form": "%C6%A0"
+  },
+  {
+   "input": "ơ",
+   "component": "%C6%A1",
+   "uri": "%C6%A1",
+   "form": "%C6%A1"
+  },
+  {
+   "input": "Ƣ",
+   "component": "%C6%A2",
+   "uri": "%C6%A2",
+   "form": "%C6%A2"
+  },
+  {
+   "input": "ƣ",
+   "component": "%C6%A3",
+   "uri": "%C6%A3",
+   "form": "%C6%A3"
+  },
+  {
+   "input": "Ƥ",
+   "component": "%C6%A4",
+   "uri": "%C6%A4",
+   "form": "%C6%A4"
+  },
+  {
+   "input": "ƥ",
+   "component": "%C6%A5",
+   "uri": "%C6%A5",
+   "form": "%C6%A5"
+  },
+  {
+   "input": "Ʀ",
+   "component": "%C6%A6",
+   "uri": "%C6%A6",
+   "form": "%C6%A6"
+  },
+  {
+   "input": "Ƨ",
+   "component": "%C6%A7",
+   "uri": "%C6%A7",
+   "form": "%C6%A7"
+  },
+  {
+   "input": "ƨ",
+   "component": "%C6%A8",
+   "uri": "%C6%A8",
+   "form": "%C6%A8"
+  },
+  {
+   "input": "Ʃ",
+   "component": "%C6%A9",
+   "uri": "%C6%A9",
+   "form": "%C6%A9"
+  },
+  {
+   "input": "ƪ",
+   "component": "%C6%AA",
+   "uri": "%C6%AA",
+   "form": "%C6%AA"
+  },
+  {
+   "input": "ƫ",
+   "component": "%C6%AB",
+   "uri": "%C6%AB",
+   "form": "%C6%AB"
+  },
+  {
+   "input": "Ƭ",
+   "component": "%C6%AC",
+   "uri": "%C6%AC",
+   "form": "%C6%AC"
+  },
+  {
+   "input": "ƭ",
+   "component": "%C6%AD",
+   "uri": "%C6%AD",
+   "form": "%C6%AD"
+  },
+  {
+   "input": "Ʈ",
+   "component": "%C6%AE",
+   "uri": "%C6%AE",
+   "form": "%C6%AE"
+  },
+  {
+   "input": "Ư",
+   "component": "%C6%AF",
+   "uri": "%C6%AF",
+   "form": "%C6%AF"
+  },
+  {
+   "input": "ư",
+   "component": "%C6%B0",
+   "uri": "%C6%B0",
+   "form": "%C6%B0"
+  },
+  {
+   "input": "Ʊ",
+   "component": "%C6%B1",
+   "uri": "%C6%B1",
+   "form": "%C6%B1"
+  },
+  {
+   "input": "Ʋ",
+   "component": "%C6%B2",
+   "uri": "%C6%B2",
+   "form": "%C6%B2"
+  },
+  {
+   "input": "Ƴ",
+   "component": "%C6%B3",
+   "uri": "%C6%B3",
+   "form": "%C6%B3"
+  },
+  {
+   "input": "ƴ",
+   "component": "%C6%B4",
+   "uri": "%C6%B4",
+   "form": "%C6%B4"
+  },
+  {
+   "input": "Ƶ",
+   "component": "%C6%B5",
+   "uri": "%C6%B5",
+   "form": "%C6%B5"
+  },
+  {
+   "input": "ƶ",
+   "component": "%C6%B6",
+   "uri": "%C6%B6",
+   "form": "%C6%B6"
+  },
+  {
+   "input": "Ʒ",
+   "component": "%C6%B7",
+   "uri": "%C6%B7",
+   "form": "%C6%B7"
+  },
+  {
+   "input": "Ƹ",
+   "component": "%C6%B8",
+   "uri": "%C6%B8",
+   "form": "%C6%B8"
+  },
+  {
+   "input": "ƹ",
+   "component": "%C6%B9",
+   "uri": "%C6%B9",
+   "form": "%C6%B9"
+  },
+  {
+   "input": "ƺ",
+   "component": "%C6%BA",
+   "uri": "%C6%BA",
+   "form": "%C6%BA"
+  },
+  {
+   "input": "ƻ",
+   "component": "%C6%BB",
+   "uri": "%C6%BB",
+   "form": "%C6%BB"
+  },
+  {
+   "input": "Ƽ",
+   "component": "%C6%BC",
+   "uri": "%C6%BC",
+   "form": "%C6%BC"
+  },
+  {
+   "input": "ƽ",
+   "component": "%C6%BD",
+   "uri": "%C6%BD",
+   "form": "%C6%BD"
+  },
+  {
+   "input": "ƾ",
+   "component": "%C6%BE",
+   "uri": "%C6%BE",
+   "form": "%C6%BE"
+  },
+  {
+   "input": "ƿ",
+   "component": "%C6%BF",
+   "uri": "%C6%BF",
+   "form": "%C6%BF"
+  },
+  {
+   "input": "ǀ",
+   "component": "%C7%80",
+   "uri": "%C7%80",
+   "form": "%C7%80"
+  },
+  {
+   "input": "ǁ",
+   "component": "%C7%81",
+   "uri": "%C7%81",
+   "form": "%C7%81"
+  },
+  {
+   "input": "ǂ",
+   "component": "%C7%82",
+   "uri": "%C7%82",
+   "form": "%C7%82"
+  },
+  {
+   "input": "ǃ",
+   "component": "%C7%83",
+   "uri": "%C7%83",
+   "form": "%C7%83"
+  },
+  {
+   "input": "Ǆ",
+   "component": "%C7%84",
+   "uri": "%C7%84",
+   "form": "%C7%84"
+  },
+  {
+   "input": "ǅ",
+   "component": "%C7%85",
+   "uri": "%C7%85",
+   "form": "%C7%85"
+  },
+  {
+   "input": "ǆ",
+   "component": "%C7%86",
+   "uri": "%C7%86",
+   "form": "%C7%86"
+  },
+  {
+   "input": "Ǉ",
+   "component": "%C7%87",
+   "uri": "%C7%87",
+   "form": "%C7%87"
+  },
+  {
+   "input": "ǈ",
+   "component": "%C7%88",
+   "uri": "%C7%88",
+   "form": "%C7%88"
+  },
+  {
+   "input": "ǉ",
+   "component": "%C7%89",
+   "uri": "%C7%89",
+   "form": "%C7%89"
+  },
+  {
+   "input": "Ǌ",
+   "component": "%C7%8A",
+   "uri": "%C7%8A",
+   "form": "%C7%8A"
+  },
+  {
+   "input": "ǋ",
+   "component": "%C7%8B",
+   "uri": "%C7%8B",
+   "form": "%C7%8B"
+  },
+  {
+   "input": "ǌ",
+   "component": "%C7%8C",
+   "uri": "%C7%8C",
+   "form": "%C7%8C"
+  },
+  {
+   "input": "Ǎ",
+   "component": "%C7%8D",
+   "uri": "%C7%8D",
+   "form": "%C7%8D"
+  },
+  {
+   "input": "ǎ",
+   "component": "%C7%8E",
+   "uri": "%C7%8E",
+   "form": "%C7%8E"
+  },
+  {
+   "input": "Ǐ",
+   "component": "%C7%8F",
+   "uri": "%C7%8F",
+   "form": "%C7%8F"
+  },
+  {
+   "input": "ǐ",
+   "component": "%C7%90",
+   "uri": "%C7%90",
+   "form": "%C7%90"
+  },
+  {
+   "input": "Ǒ",
+   "component": "%C7%91",
+   "uri": "%C7%91",
+   "form": "%C7%91"
+  },
+  {
+   "input": "ǒ",
+   "component": "%C7%92",
+   "uri": "%C7%92",
+   "form": "%C7%92"
+  },
+  {
+   "input": "Ǔ",
+   "component": "%C7%93",
+   "uri": "%C7%93",
+   "form": "%C7%93"
+  },
+  {
+   "input": "ǔ",
+   "component": "%C7%94",
+   "uri": "%C7%94",
+   "form": "%C7%94"
+  },
+  {
+   "input": "Ǖ",
+   "component": "%C7%95",
+   "uri": "%C7%95",
+   "form": "%C7%95"
+  },
+  {
+   "input": "ǖ",
+   "component": "%C7%96",
+   "uri": "%C7%96",
+   "form": "%C7%96"
+  },
+  {
+   "input": "Ǘ",
+   "component": "%C7%97",
+   "uri": "%C7%97",
+   "form": "%C7%97"
+  },
+  {
+   "input": "ǘ",
+   "component": "%C7%98",
+   "uri": "%C7%98",
+   "form": "%C7%98"
+  },
+  {
+   "input": "Ǚ",
+   "component": "%C7%99",
+   "uri": "%C7%99",
+   "form": "%C7%99"
+  },
+  {
+   "input": "ǚ",
+   "component": "%C7%9A",
+   "uri": "%C7%9A",
+   "form": "%C7%9A"
+  },
+  {
+   "input": "Ǜ",
+   "component": "%C7%9B",
+   "uri": "%C7%9B",
+   "form": "%C7%9B"
+  },
+  {
+   "input": "ǜ",
+   "component": "%C7%9C",
+   "uri": "%C7%9C",
+   "form": "%C7%9C"
+  },
+  {
+   "input": "ǝ",
+   "component": "%C7%9D",
+   "uri": "%C7%9D",
+   "form": "%C7%9D"
+  },
+  {
+   "input": "Ǟ",
+   "component": "%C7%9E",
+   "uri": "%C7%9E",
+   "form": "%C7%9E"
+  },
+  {
+   "input": "ǟ",
+   "component": "%C7%9F",
+   "uri": "%C7%9F",
+   "form": "%C7%9F"
+  },
+  {
+   "input": "Ǡ",
+   "component": "%C7%A0",
+   "uri": "%C7%A0",
+   "form": "%C7%A0"
+  },
+  {
+   "input": "ǡ",
+   "component": "%C7%A1",
+   "uri": "%C7%A1",
+   "form": "%C7%A1"
+  },
+  {
+   "input": "Ǣ",
+   "component": "%C7%A2",
+   "uri": "%C7%A2",
+   "form": "%C7%A2"
+  },
+  {
+   "input": "ǣ",
+   "component": "%C7%A3",
+   "uri": "%C7%A3",
+   "form": "%C7%A3"
+  },
+  {
+   "input": "Ǥ",
+   "component": "%C7%A4",
+   "uri": "%C7%A4",
+   "form": "%C7%A4"
+  },
+  {
+   "input": "ǥ",
+   "component": "%C7%A5",
+   "uri": "%C7%A5",
+   "form": "%C7%A5"
+  },
+  {
+   "input": "Ǧ",
+   "component": "%C7%A6",
+   "uri": "%C7%A6",
+   "form": "%C7%A6"
+  },
+  {
+   "input": "ǧ",
+   "component": "%C7%A7",
+   "uri": "%C7%A7",
+   "form": "%C7%A7"
+  },
+  {
+   "input": "Ǩ",
+   "component": "%C7%A8",
+   "uri": "%C7%A8",
+   "form": "%C7%A8"
+  },
+  {
+   "input": "ǩ",
+   "component": "%C7%A9",
+   "uri": "%C7%A9",
+   "form": "%C7%A9"
+  },
+  {
+   "input": "Ǫ",
+   "component": "%C7%AA",
+   "uri": "%C7%AA",
+   "form": "%C7%AA"
+  },
+  {
+   "input": "ǫ",
+   "component": "%C7%AB",
+   "uri": "%C7%AB",
+   "form": "%C7%AB"
+  },
+  {
+   "input": "Ǭ",
+   "component": "%C7%AC",
+   "uri": "%C7%AC",
+   "form": "%C7%AC"
+  },
+  {
+   "input": "ǭ",
+   "component": "%C7%AD",
+   "uri": "%C7%AD",
+   "form": "%C7%AD"
+  },
+  {
+   "input": "Ǯ",
+   "component": "%C7%AE",
+   "uri": "%C7%AE",
+   "form": "%C7%AE"
+  },
+  {
+   "input": "ǯ",
+   "component": "%C7%AF",
+   "uri": "%C7%AF",
+   "form": "%C7%AF"
+  },
+  {
+   "input": "ǰ",
+   "component": "%C7%B0",
+   "uri": "%C7%B0",
+   "form": "%C7%B0"
+  },
+  {
+   "input": "Ǳ",
+   "component": "%C7%B1",
+   "uri": "%C7%B1",
+   "form": "%C7%B1"
+  },
+  {
+   "input": "ǲ",
+   "component": "%C7%B2",
+   "uri": "%C7%B2",
+   "form": "%C7%B2"
+  },
+  {
+   "input": "ǳ",
+   "component": "%C7%B3",
+   "uri": "%C7%B3",
+   "form": "%C7%B3"
+  },
+  {
+   "input": "Ǵ",
+   "component": "%C7%B4",
+   "uri": "%C7%B4",
+   "form": "%C7%B4"
+  },
+  {
+   "input": "ǵ",
+   "component": "%C7%B5",
+   "uri": "%C7%B5",
+   "form": "%C7%B5"
+  },
+  {
+   "input": "Ƕ",
+   "component": "%C7%B6",
+   "uri": "%C7%B6",
+   "form": "%C7%B6"
+  },
+  {
+   "input": "Ƿ",
+   "component": "%C7%B7",
+   "uri": "%C7%B7",
+   "form": "%C7%B7"
+  },
+  {
+   "input": "Ǹ",
+   "component": "%C7%B8",
+   "uri": "%C7%B8",
+   "form": "%C7%B8"
+  },
+  {
+   "input": "ǹ",
+   "component": "%C7%B9",
+   "uri": "%C7%B9",
+   "form": "%C7%B9"
+  },
+  {
+   "input": "Ǻ",
+   "component": "%C7%BA",
+   "uri": "%C7%BA",
+   "form": "%C7%BA"
+  },
+  {
+   "input": "ǻ",
+   "component": "%C7%BB",
+   "uri": "%C7%BB",
+   "form": "%C7%BB"
+  },
+  {
+   "input": "Ǽ",
+   "component": "%C7%BC",
+   "uri": "%C7%BC",
+   "form": "%C7%BC"
+  },
+  {
+   "input": "ǽ",
+   "component": "%C7%BD",
+   "uri": "%C7%BD",
+   "form": "%C7%BD"
+  },
+  {
+   "input": "Ǿ",
+   "component": "%C7%BE",
+   "uri": "%C7%BE",
+   "form": "%C7%BE"
+  },
+  {
+   "input": "ǿ",
+   "component": "%C7%BF",
+   "uri": "%C7%BF",
+   "form": "%C7%BF"
+  },
+  {
+   "input": "Ȁ",
+   "component": "%C8%80",
+   "uri": "%C8%80",
+   "form": "%C8%80"
+  },
+  {
+   "input": "ȁ",
+   "component": "%C8%81",
+   "uri": "%C8%81",
+   "form": "%C8%81"
+  },
+  {
+   "input": "Ȃ",
+   "component": "%C8%82",
+   "uri": "%C8%82",
+   "form": "%C8%82"
+  },
+  {
+   "input": "ȃ",
+   "component": "%C8%83",
+   "uri": "%C8%83",
+   "form": "%C8%83"
+  },
+  {
+   "input": "Ȅ",
+   "component": "%C8%84",
+   "uri": "%C8%84",
+   "form": "%C8%84"
+  },
+  {
+   "input": "ȅ",
+   "component": "%C8%85",
+   "uri": "%C8%85",
+   "form": "%C8%85"
+  },
+  {
+   "input": "Ȇ",
+   "component": "%C8%86",
+   "uri": "%C8%86",
+   "form": "%C8%86"
+  },
+  {
+   "input": "ȇ",
+   "component": "%C8%87",
+   "uri": "%C8%87",
+   "form": "%C8%87"
+  },
+  {
+   "input": "Ȉ",
+   "component": "%C8%88",
+   "uri": "%C8%88",
+   "form": "%C8%88"
+  },
+  {
+   "input": "ȉ",
+   "component": "%C8%89",
+   "uri": "%C8%89",
+   "form": "%C8%89"
+  },
+  {
+   "input": "Ȋ",
+   "component": "%C8%8A",
+   "uri": "%C8%8A",
+   "form": "%C8%8A"
+  },
+  {
+   "input": "ȋ",
+   "component": "%C8%8B",
+   "uri": "%C8%8B",
+   "form": "%C8%8B"
+  },
+  {
+   "input": "Ȍ",
+   "component": "%C8%8C",
+   "uri": "%C8%8C",
+   "form": "%C8%8C"
+  },
+  {
+   "input": "ȍ",
+   "component": "%C8%8D",
+   "uri": "%C8%8D",
+   "form": "%C8%8D"
+  },
+  {
+   "input": "Ȏ",
+   "component": "%C8%8E",
+   "uri": "%C8%8E",
+   "form": "%C8%8E"
+  },
+  {
+   "input": "ȏ",
+   "component": "%C8%8F",
+   "uri": "%C8%8F",
+   "form": "%C8%8F"
+  },
+  {
+   "input": "Ȑ",
+   "component": "%C8%90",
+   "uri": "%C8%90",
+   "form": "%C8%90"
+  },
+  {
+   "input": "ȑ",
+   "component": "%C8%91",
+   "uri": "%C8%91",
+   "form": "%C8%91"
+  },
+  {
+   "input": "Ȓ",
+   "component": "%C8%92",
+   "uri": "%C8%92",
+   "form": "%C8%92"
+  },
+  {
+   "input": "ȓ",
+   "component": "%C8%93",
+   "uri": "%C8%93",
+   "form": "%C8%93"
+  },
+  {
+   "input": "Ȕ",
+   "component": "%C8%94",
+   "uri": "%C8%94",
+   "form": "%C8%94"
+  },
+  {
+   "input": "ȕ",
+   "component": "%C8%95",
+   "uri": "%C8%95",
+   "form": "%C8%95"
+  },
+  {
+   "input": "Ȗ",
+   "component": "%C8%96",
+   "uri": "%C8%96",
+   "form": "%C8%96"
+  },
+  {
+   "input": "ȗ",
+   "component": "%C8%97",
+   "uri": "%C8%97",
+   "form": "%C8%97"
+  },
+  {
+   "input": "Ș",
+   "component": "%C8%98",
+   "uri": "%C8%98",
+   "form": "%C8%98"
+  },
+  {
+   "input": "ș",
+   "component": "%C8%99",
+   "uri": "%C8%99",
+   "form": "%C8%99"
+  },
+  {
+   "input": "Ț",
+   "component": "%C8%9A",
+   "uri": "%C8%9A",
+   "form": "%C8%9A"
+  },
+  {
+   "input": "ț",
+   "component": "%C8%9B",
+   "uri": "%C8%9B",
+   "form": "%C8%9B"
+  },
+  {
+   "input": "Ȝ",
+   "component": "%C8%9C",
+   "uri": "%C8%9C",
+   "form": "%C8%9C"
+  },
+  {
+   "input": "ȝ",
+   "component": "%C8%9D",
+   "uri": "%C8%9D",
+   "form": "%C8%9D"
+  },
+  {
+   "input": "Ȟ",
+   "component": "%C8%9E",
+   "uri": "%C8%9E",
+   "form": "%C8%9E"
+  },
+  {
+   "input": "ȟ",
+   "component": "%C8%9F",
+   "uri": "%C8%9F",
+   "form": "%C8%9F"
+  },
+  {
+   "input": "Ƞ",
+   "component": "%C8%A0",
+   "uri": "%C8%A0",
+   "form": "%C8%A0"
+  },
+  {
+   "input": "ȡ",
+   "component": "%C8%A1",
+   "uri": "%C8%A1",
+   "form": "%C8%A1"
+  },
+  {
+   "input": "Ȣ",
+   "component": "%C8%A2",
+   "uri": "%C8%A2",
+   "form": "%C8%A2"
+  },
+  {
+   "input": "ȣ",
+   "component": "%C8%A3",
+   "uri": "%C8%A3",
+   "form": "%C8%A3"
+  },
+  {
+   "input": "Ȥ",
+   "component": "%C8%A4",
+   "uri": "%C8%A4",
+   "form": "%C8%A4"
+  },
+  {
+   "input": "ȥ",
+   "component": "%C8%A5",
+   "uri": "%C8%A5",
+   "form": "%C8%A5"
+  },
+  {
+   "input": "Ȧ",
+   "component": "%C8%A6",
+   "uri": "%C8%A6",
+   "form": "%C8%A6"
+  },
+  {
+   "input": "ȧ",
+   "component": "%C8%A7",
+   "uri": "%C8%A7",
+   "form": "%C8%A7"
+  },
+  {
+   "input": "Ȩ",
+   "component": "%C8%A8",
+   "uri": "%C8%A8",
+   "form": "%C8%A8"
+  },
+  {
+   "input": "ȩ",
+   "component": "%C8%A9",
+   "uri": "%C8%A9",
+   "form": "%C8%A9"
+  },
+  {
+   "input": "Ȫ",
+   "component": "%C8%AA",
+   "uri": "%C8%AA",
+   "form": "%C8%AA"
+  },
+  {
+   "input": "ȫ",
+   "component": "%C8%AB",
+   "uri": "%C8%AB",
+   "form": "%C8%AB"
+  },
+  {
+   "input": "Ȭ",
+   "component": "%C8%AC",
+   "uri": "%C8%AC",
+   "form": "%C8%AC"
+  },
+  {
+   "input": "ȭ",
+   "component": "%C8%AD",
+   "uri": "%C8%AD",
+   "form": "%C8%AD"
+  },
+  {
+   "input": "Ȯ",
+   "component": "%C8%AE",
+   "uri": "%C8%AE",
+   "form": "%C8%AE"
+  },
+  {
+   "input": "ȯ",
+   "component": "%C8%AF",
+   "uri": "%C8%AF",
+   "form": "%C8%AF"
+  },
+  {
+   "input": "Ȱ",
+   "component": "%C8%B0",
+   "uri": "%C8%B0",
+   "form": "%C8%B0"
+  },
+  {
+   "input": "ȱ",
+   "component": "%C8%B1",
+   "uri": "%C8%B1",
+   "form": "%C8%B1"
+  },
+  {
+   "input": "Ȳ",
+   "component": "%C8%B2",
+   "uri": "%C8%B2",
+   "form": "%C8%B2"
+  },
+  {
+   "input": "ȳ",
+   "component": "%C8%B3",
+   "uri": "%C8%B3",
+   "form": "%C8%B3"
+  },
+  {
+   "input": "ȴ",
+   "component": "%C8%B4",
+   "uri": "%C8%B4",
+   "form": "%C8%B4"
+  },
+  {
+   "input": "ȵ",
+   "component": "%C8%B5",
+   "uri": "%C8%B5",
+   "form": "%C8%B5"
+  },
+  {
+   "input": "ȶ",
+   "component": "%C8%B6",
+   "uri": "%C8%B6",
+   "form": "%C8%B6"
+  },
+  {
+   "input": "ȷ",
+   "component": "%C8%B7",
+   "uri": "%C8%B7",
+   "form": "%C8%B7"
+  },
+  {
+   "input": "ȸ",
+   "component": "%C8%B8",
+   "uri": "%C8%B8",
+   "form": "%C8%B8"
+  },
+  {
+   "input": "ȹ",
+   "component": "%C8%B9",
+   "uri": "%C8%B9",
+   "form": "%C8%B9"
+  },
+  {
+   "input": "Ⱥ",
+   "component": "%C8%BA",
+   "uri": "%C8%BA",
+   "form": "%C8%BA"
+  },
+  {
+   "input": "Ȼ",
+   "component": "%C8%BB",
+   "uri": "%C8%BB",
+   "form": "%C8%BB"
+  },
+  {
+   "input": "ȼ",
+   "component": "%C8%BC",
+   "uri": "%C8%BC",
+   "form": "%C8%BC"
+  },
+  {
+   "input": "Ƚ",
+   "component": "%C8%BD",
+   "uri": "%C8%BD",
+   "form": "%C8%BD"
+  },
+  {
+   "input": "Ⱦ",
+   "component": "%C8%BE",
+   "uri": "%C8%BE",
+   "form": "%C8%BE"
+  },
+  {
+   "input": "ȿ",
+   "component": "%C8%BF",
+   "uri": "%C8%BF",
+   "form": "%C8%BF"
+  },
+  {
+   "input": "ɀ",
+   "component": "%C9%80",
+   "uri": "%C9%80",
+   "form": "%C9%80"
+  },
+  {
+   "input": "Ɂ",
+   "component": "%C9%81",
+   "uri": "%C9%81",
+   "form": "%C9%81"
+  },
+  {
+   "input": "ɂ",
+   "component": "%C9%82",
+   "uri": "%C9%82",
+   "form": "%C9%82"
+  },
+  {
+   "input": "Ƀ",
+   "component": "%C9%83",
+   "uri": "%C9%83",
+   "form": "%C9%83"
+  },
+  {
+   "input": "Ʉ",
+   "component": "%C9%84",
+   "uri": "%C9%84",
+   "form": "%C9%84"
+  },
+  {
+   "input": "Ʌ",
+   "component": "%C9%85",
+   "uri": "%C9%85",
+   "form": "%C9%85"
+  },
+  {
+   "input": "Ɇ",
+   "component": "%C9%86",
+   "uri": "%C9%86",
+   "form": "%C9%86"
+  },
+  {
+   "input": "ɇ",
+   "component": "%C9%87",
+   "uri": "%C9%87",
+   "form": "%C9%87"
+  },
+  {
+   "input": "Ɉ",
+   "component": "%C9%88",
+   "uri": "%C9%88",
+   "form": "%C9%88"
+  },
+  {
+   "input": "ɉ",
+   "component": "%C9%89",
+   "uri": "%C9%89",
+   "form": "%C9%89"
+  },
+  {
+   "input": "Ɋ",
+   "component": "%C9%8A",
+   "uri": "%C9%8A",
+   "form": "%C9%8A"
+  },
+  {
+   "input": "ɋ",
+   "component": "%C9%8B",
+   "uri": "%C9%8B",
+   "form": "%C9%8B"
+  },
+  {
+   "input": "Ɍ",
+   "component": "%C9%8C",
+   "uri": "%C9%8C",
+   "form": "%C9%8C"
+  },
+  {
+   "input": "ɍ",
+   "component": "%C9%8D",
+   "uri": "%C9%8D",
+   "form": "%C9%8D"
+  },
+  {
+   "input": "Ɏ",
+   "component": "%C9%8E",
+   "uri": "%C9%8E",
+   "form": "%C9%8E"
+  },
+  {
+   "input": "ɏ",
+   "component": "%C9%8F",
+   "uri": "%C9%8F",
+   "form": "%C9%8F"
+  },
+  {
+   "input": "߿",
+   "component": "%DF%BF",
+   "uri": "%DF%BF",
+   "form": "%DF%BF"
+  },
+  {
+   "input": "ࠀ",
+   "component": "%E0%A0%80",
+   "uri": "%E0%A0%80",
+   "form": "%E0%A0%80"
+  },
+  {
+   "input": "࿿",
+   "component": "%E0%BF%BF",
+   "uri": "%E0%BF%BF",
+   "form": "%E0%BF%BF"
+  },
+  {
+   "input": "퟿",
+   "component": "%ED%9F%BF",
+   "uri": "%ED%9F%BF",
+   "form": "%ED%9F%BF"
+  },
+  {
+   "input": "",
+   "component": "%EE%80%80",
+   "uri": "%EE%80%80",
+   "form": "%EE%80%80"
+  },
+  {
+   "input": "﻿",
+   "component": "%EF%BB%BF",
+   "uri": "%EF%BB%BF",
+   "form": "%EF%BB%BF"
+  },
+  {
+   "input": "�",
+   "component": "%EF%BF%BD",
+   "uri": "%EF%BF%BD",
+   "form": "%EF%BF%BD"
+  },
+  {
+   "input": "￿",
+   "component": "%EF%BF%BF",
+   "uri": "%EF%BF%BF",
+   "form": "%EF%BF%BF"
+  },
+  {
+   "input": "𐀀",
+   "component": "%F0%90%80%80",
+   "uri": "%F0%90%80%80",
+   "form": "%F0%90%80%80"
+  },
+  {
+   "input": "😀",
+   "component": "%F0%9F%98%80",
+   "uri": "%F0%9F%98%80",
+   "form": "%F0%9F%98%80"
+  },
+  {
+   "input": "􏿿",
+   "component": "%F4%8F%BF%BF",
+   "uri": "%F4%8F%BF%BF",
+   "form": "%F4%8F%BF%BF"
+  }
+ ],
+ "decode": [
+  {
+   "input": "%00",
+   "plus": "\u0000",
+   "keep": "\u0000"
+  },
+  {
+   "input": "%01",
+   "plus": "\u0001",
+   "keep": "\u0001"
+  },
+  {
+   "input": "%02",
+   "plus": "\u0002",
+   "keep": "\u0002"
+  },
+  {
+   "input": "%03",
+   "plus": "\u0003",
+   "keep": "\u0003"
+  },
+  {
+   "input": "%04",
+   "plus": "\u0004",
+   "keep": "\u0004"
+  },
+  {
+   "input": "%05",
+   "plus": "\u0005",
+   "keep": "\u0005"
+  },
+  {
+   "input": "%06",
+   "plus": "\u0006",
+   "keep": "\u0006"
+  },
+  {
+   "input": "%07",
+   "plus": "\u0007",
+   "keep": "\u0007"
+  },
+  {
+   "input": "%08",
+   "plus": "\b",
+   "keep": "\b"
+  },
+  {
+   "input": "%09",
+   "plus": "\t",
+   "keep": "\t"
+  },
+  {
+   "input": "%0a",
+   "plus": "\n",
+   "keep": "\n"
+  },
+  {
+   "input": "%0b",
+   "plus": "\u000b",
+   "keep": "\u000b"
+  },
+  {
+   "input": "%0c",
+   "plus": "\f",
+   "keep": "\f"
+  },
+  {
+   "input": "%0d",
+   "plus": "\r",
+   "keep": "\r"
+  },
+  {
+   "input": "%0e",
+   "plus": "\u000e",
+   "keep": "\u000e"
+  },
+  {
+   "input": "%0f",
+   "plus": "\u000f",
+   "keep": "\u000f"
+  },
+  {
+   "input": "%10",
+   "plus": "\u0010",
+   "keep": "\u0010"
+  },
+  {
+   "input": "%11",
+   "plus": "\u0011",
+   "keep": "\u0011"
+  },
+  {
+   "input": "%12",
+   "plus": "\u0012",
+   "keep": "\u0012"
+  },
+  {
+   "input": "%13",
+   "plus": "\u0013",
+   "keep": "\u0013"
+  },
+  {
+   "input": "%14",
+   "plus": "\u0014",
+   "keep": "\u0014"
+  },
+  {
+   "input": "%15",
+   "plus": "\u0015",
+   "keep": "\u0015"
+  },
+  {
+   "input": "%16",
+   "plus": "\u0016",
+   "keep": "\u0016"
+  },
+  {
+   "input": "%17",
+   "plus": "\u0017",
+   "keep": "\u0017"
+  },
+  {
+   "input": "%18",
+   "plus": "\u0018",
+   "keep": "\u0018"
+  },
+  {
+   "input": "%19",
+   "plus": "\u0019",
+   "keep": "\u0019"
+  },
+  {
+   "input": "%1a",
+   "plus": "\u001a",
+   "keep": "\u001a"
+  },
+  {
+   "input": "%1b",
+   "plus": "\u001b",
+   "keep": "\u001b"
+  },
+  {
+   "input": "%1c",
+   "plus": "\u001c",
+   "keep": "\u001c"
+  },
+  {
+   "input": "%1d",
+   "plus": "\u001d",
+   "keep": "\u001d"
+  },
+  {
+   "input": "%1e",
+   "plus": "\u001e",
+   "keep": "\u001e"
+  },
+  {
+   "input": "%1f",
+   "plus": "\u001f",
+   "keep": "\u001f"
+  },
+  {
+   "input": "%20",
+   "plus": " ",
+   "keep": " "
+  },
+  {
+   "input": "%21",
+   "plus": "!",
+   "keep": "!"
+  },
+  {
+   "input": "%22",
+   "plus": "\"",
+   "keep": "\""
+  },
+  {
+   "input": "%23",
+   "plus": "#",
+   "keep": "#"
+  },
+  {
+   "input": "%24",
+   "plus": "$",
+   "keep": "$"
+  },
+  {
+   "input": "%25",
+   "plus": "%",
+   "keep": "%"
+  },
+  {
+   "input": "%26",
+   "plus": "&",
+   "keep": "&"
+  },
+  {
+   "input": "%27",
+   "plus": "'",
+   "keep": "'"
+  },
+  {
+   "input": "%28",
+   "plus": "(",
+   "keep": "("
+  },
+  {
+   "input": "%29",
+   "plus": ")",
+   "keep": ")"
+  },
+  {
+   "input": "%2a",
+   "plus": "*",
+   "keep": "*"
+  },
+  {
+   "input": "%2b",
+   "plus": "+",
+   "keep": "+"
+  },
+  {
+   "input": "%2c",
+   "plus": ",",
+   "keep": ","
+  },
+  {
+   "input": "%2d",
+   "plus": "-",
+   "keep": "-"
+  },
+  {
+   "input": "%2e",
+   "plus": ".",
+   "keep": "."
+  },
+  {
+   "input": "%2f",
+   "plus": "/",
+   "keep": "/"
+  },
+  {
+   "input": "%30",
+   "plus": "0",
+   "keep": "0"
+  },
+  {
+   "input": "%31",
+   "plus": "1",
+   "keep": "1"
+  },
+  {
+   "input": "%32",
+   "plus": "2",
+   "keep": "2"
+  },
+  {
+   "input": "%33",
+   "plus": "3",
+   "keep": "3"
+  },
+  {
+   "input": "%34",
+   "plus": "4",
+   "keep": "4"
+  },
+  {
+   "input": "%35",
+   "plus": "5",
+   "keep": "5"
+  },
+  {
+   "input": "%36",
+   "plus": "6",
+   "keep": "6"
+  },
+  {
+   "input": "%37",
+   "plus": "7",
+   "keep": "7"
+  },
+  {
+   "input": "%38",
+   "plus": "8",
+   "keep": "8"
+  },
+  {
+   "input": "%39",
+   "plus": "9",
+   "keep": "9"
+  },
+  {
+   "input": "%3a",
+   "plus": ":",
+   "keep": ":"
+  },
+  {
+   "input": "%3b",
+   "plus": ";",
+   "keep": ";"
+  },
+  {
+   "input": "%3c",
+   "plus": "<",
+   "keep": "<"
+  },
+  {
+   "input": "%3d",
+   "plus": "=",
+   "keep": "="
+  },
+  {
+   "input": "%3e",
+   "plus": ">",
+   "keep": ">"
+  },
+  {
+   "input": "%3f",
+   "plus": "?",
+   "keep": "?"
+  },
+  {
+   "input": "%40",
+   "plus": "@",
+   "keep": "@"
+  },
+  {
+   "input": "%41",
+   "plus": "A",
+   "keep": "A"
+  },
+  {
+   "input": "%42",
+   "plus": "B",
+   "keep": "B"
+  },
+  {
+   "input": "%43",
+   "plus": "C",
+   "keep": "C"
+  },
+  {
+   "input": "%44",
+   "plus": "D",
+   "keep": "D"
+  },
+  {
+   "input": "%45",
+   "plus": "E",
+   "keep": "E"
+  },
+  {
+   "input": "%46",
+   "plus": "F",
+   "keep": "F"
+  },
+  {
+   "input": "%47",
+   "plus": "G",
+   "keep": "G"
+  },
+  {
+   "input": "%48",
+   "plus": "H",
+   "keep": "H"
+  },
+  {
+   "input": "%49",
+   "plus": "I",
+   "keep": "I"
+  },
+  {
+   "input": "%4a",
+   "plus": "J",
+   "keep": "J"
+  },
+  {
+   "input": "%4b",
+   "plus": "K",
+   "keep": "K"
+  },
+  {
+   "input": "%4c",
+   "plus": "L",
+   "keep": "L"
+  },
+  {
+   "input": "%4d",
+   "plus": "M",
+   "keep": "M"
+  },
+  {
+   "input": "%4e",
+   "plus": "N",
+   "keep": "N"
+  },
+  {
+   "input": "%4f",
+   "plus": "O",
+   "keep": "O"
+  },
+  {
+   "input": "%50",
+   "plus": "P",
+   "keep": "P"
+  },
+  {
+   "input": "%51",
+   "plus": "Q",
+   "keep": "Q"
+  },
+  {
+   "input": "%52",
+   "plus": "R",
+   "keep": "R"
+  },
+  {
+   "input": "%53",
+   "plus": "S",
+   "keep": "S"
+  },
+  {
+   "input": "%54",
+   "plus": "T",
+   "keep": "T"
+  },
+  {
+   "input": "%55",
+   "plus": "U",
+   "keep": "U"
+  },
+  {
+   "input": "%56",
+   "plus": "V",
+   "keep": "V"
+  },
+  {
+   "input": "%57",
+   "plus": "W",
+   "keep": "W"
+  },
+  {
+   "input": "%58",
+   "plus": "X",
+   "keep": "X"
+  },
+  {
+   "input": "%59",
+   "plus": "Y",
+   "keep": "Y"
+  },
+  {
+   "input": "%5a",
+   "plus": "Z",
+   "keep": "Z"
+  },
+  {
+   "input": "%5b",
+   "plus": "[",
+   "keep": "["
+  },
+  {
+   "input": "%5c",
+   "plus": "\\",
+   "keep": "\\"
+  },
+  {
+   "input": "%5d",
+   "plus": "]",
+   "keep": "]"
+  },
+  {
+   "input": "%5e",
+   "plus": "^",
+   "keep": "^"
+  },
+  {
+   "input": "%5f",
+   "plus": "_",
+   "keep": "_"
+  },
+  {
+   "input": "%60",
+   "plus": "`",
+   "keep": "`"
+  },
+  {
+   "input": "%61",
+   "plus": "a",
+   "keep": "a"
+  },
+  {
+   "input": "%62",
+   "plus": "b",
+   "keep": "b"
+  },
+  {
+   "input": "%63",
+   "plus": "c",
+   "keep": "c"
+  },
+  {
+   "input": "%64",
+   "plus": "d",
+   "keep": "d"
+  },
+  {
+   "input": "%65",
+   "plus": "e",
+   "keep": "e"
+  },
+  {
+   "input": "%66",
+   "plus": "f",
+   "keep": "f"
+  },
+  {
+   "input": "%67",
+   "plus": "g",
+   "keep": "g"
+  },
+  {
+   "input": "%68",
+   "plus": "h",
+   "keep": "h"
+  },
+  {
+   "input": "%69",
+   "plus": "i",
+   "keep": "i"
+  },
+  {
+   "input": "%6a",
+   "plus": "j",
+   "keep": "j"
+  },
+  {
+   "input": "%6b",
+   "plus": "k",
+   "keep": "k"
+  },
+  {
+   "input": "%6c",
+   "plus": "l",
+   "keep": "l"
+  },
+  {
+   "input": "%6d",
+   "plus": "m",
+   "keep": "m"
+  },
+  {
+   "input": "%6e",
+   "plus": "n",
+   "keep": "n"
+  },
+  {
+   "input": "%6f",
+   "plus": "o",
+   "keep": "o"
+  },
+  {
+   "input": "%70",
+   "plus": "p",
+   "keep": "p"
+  },
+  {
+   "input": "%71",
+   "plus": "q",
+   "keep": "q"
+  },
+  {
+   "input": "%72",
+   "plus": "r",
+   "keep": "r"
+  },
+  {
+   "input": "%73",
+   "plus": "s",
+   "keep": "s"
+  },
+  {
+   "input": "%74",
+   "plus": "t",
+   "keep": "t"
+  },
+  {
+   "input": "%75",
+   "plus": "u",
+   "keep": "u"
+  },
+  {
+   "input": "%76",
+   "plus": "v",
+   "keep": "v"
+  },
+  {
+   "input": "%77",
+   "plus": "w",
+   "keep": "w"
+  },
+  {
+   "input": "%78",
+   "plus": "x",
+   "keep": "x"
+  },
+  {
+   "input": "%79",
+   "plus": "y",
+   "keep": "y"
+  },
+  {
+   "input": "%7a",
+   "plus": "z",
+   "keep": "z"
+  },
+  {
+   "input": "%7b",
+   "plus": "{",
+   "keep": "{"
+  },
+  {
+   "input": "%7c",
+   "plus": "|",
+   "keep": "|"
+  },
+  {
+   "input": "%7d",
+   "plus": "}",
+   "keep": "}"
+  },
+  {
+   "input": "%7e",
+   "plus": "~",
+   "keep": "~"
+  },
+  {
+   "input": "%7f",
+   "plus": "",
+   "keep": ""
+  },
+  {
+   "input": "%80",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%81",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%82",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%83",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%84",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%85",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%86",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%87",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%88",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%89",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%8a",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%8b",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%8c",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%8d",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%8e",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%8f",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%90",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%91",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%92",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%93",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%94",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%95",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%96",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%97",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%98",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%99",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%9a",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%9b",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%9c",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%9d",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%9e",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%9f",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%a0",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%a1",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%a2",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%a3",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%a4",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%a5",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%a6",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%a7",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%a8",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%a9",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%aa",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%ab",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%ac",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%ad",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%ae",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%af",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%b0",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%b1",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%b2",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%b3",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%b4",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%b5",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%b6",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%b7",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%b8",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%b9",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%ba",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%bb",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%bc",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%bd",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%be",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%bf",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%c0",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%c1",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%c2",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%c3",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%c4",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%c5",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%c6",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%c7",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%c8",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%c9",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%ca",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%cb",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%cc",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%cd",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%ce",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%cf",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%d0",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%d1",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%d2",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%d3",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%d4",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%d5",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%d6",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%d7",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%d8",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%d9",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%da",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%db",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%dc",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%dd",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%de",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%df",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%e0",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%e1",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%e2",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%e3",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%e4",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%e5",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%e6",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%e7",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%e8",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%e9",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%ea",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%eb",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%ec",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%ed",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%ee",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%ef",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%f0",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%f1",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%f2",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%f3",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%f4",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%f5",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%f6",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%f7",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%f8",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%f9",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%fa",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%fb",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%fc",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%fd",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%fe",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%ff",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%C2%80",
+   "plus": "",
+   "keep": ""
+  },
+  {
+   "input": "%DF%BF",
+   "plus": "߿",
+   "keep": "߿"
+  },
+  {
+   "input": "%E0%A0%80",
+   "plus": "ࠀ",
+   "keep": "ࠀ"
+  },
+  {
+   "input": "%E0%9F%BF",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%EF%BF%BF",
+   "plus": "￿",
+   "keep": "￿"
+  },
+  {
+   "input": "%F0%90%80%80",
+   "plus": "𐀀",
+   "keep": "𐀀"
+  },
+  {
+   "input": "%F0%8F%BF%BF",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%F4%8F%BF%BF",
+   "plus": "􏿿",
+   "keep": "􏿿"
+  },
+  {
+   "input": "%EF%BB%BF",
+   "plus": "﻿",
+   "keep": "﻿"
+  },
+  {
+   "input": "%e2%82%ac",
+   "plus": "€",
+   "keep": "€"
+  },
+  {
+   "input": "%E2%82%AC%",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%E2%82",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%E2%82%41",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%E2%82%ACx",
+   "plus": "€x",
+   "keep": "€x"
+  },
+  {
+   "input": "%2",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%%41",
+   "plus": null,
+   "keep": null
+  },
+  {
+   "input": "%4g",
+   "plus": null,
+   "keep": null
+  }
+ ]
+}

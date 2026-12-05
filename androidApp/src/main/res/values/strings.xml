@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pocketkit</string>
+    <string name="tile_label">Pocketkit</string>
+    <string name="widget_tools">Pocketkit tools</string>
+    <string name="widget_tools_description">Search and your four favourite tools</string>
+    <string name="text_change_case">Change case</string>
+    <string name="text_count_words">Count words</string>
+    <string name="text_base64">Base64 encode</string>
+    <string name="text_url_encode">URL encode</string>
+    <string name="text_html_escape">HTML escape</string>
+    <string name="text_clean_spaces">Clean up spaces</string>
+    <string name="text_sort_lines">Sort lines</string>
+    <string name="text_format_json">Format JSON</string>
+    <string name="shortcut_search">Search tools</string>
+    <string name="channel_jobs">Long jobs</string>
+    <string name="channel_jobs_description">Progress of jobs that keep going when you leave Pocketkit</string>
+    <string name="channel_done">Finished jobs</string>
+</resources>

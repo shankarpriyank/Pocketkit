@@ -1,0 +1,192 @@
+{
+ "cases": [
+  {
+   "hex": "89504e470d0a1a0a0000000d49484452",
+   "expect": "image/png"
+  },
+  {
+   "hex": "ffd8ffe000104a464946",
+   "expect": "image/jpeg"
+  },
+  {
+   "hex": "4749463839610100010080ff",
+   "expect": "image/gif"
+  },
+  {
+   "hex": "52494646240000005745425056503820ff",
+   "expect": "image/webp"
+  },
+  {
+   "hex": "255044462d312e370a25e2e3cfd3",
+   "expect": "application/pdf"
+  },
+  {
+   "hex": "504b0304140000000800fffe",
+   "expect": "application/zip"
+  },
+  {
+   "hex": "ff",
+   "expect": null
+  },
+  {
+   "hex": "80",
+   "expect": null
+  },
+  {
+   "hex": "c080",
+   "expect": null
+  },
+  {
+   "hex": "eda080",
+   "expect": null
+  },
+  {
+   "hex": "f4908080",
+   "expect": null
+  },
+  {
+   "hex": "e282",
+   "expect": null
+  },
+  {
+   "hex": "6f6b20c32820656e64",
+   "expect": null
+  },
+  {
+   "hex": "efbbbf48656c6c6f",
+   "expect": null
+  },
+  {
+   "hex": "efbbbfefbbbf41",
+   "expect": null
+  },
+  {
+   "hex": "004100",
+   "expect": null
+  },
+  {
+   "hex": "fffb906400",
+   "expect": "audio/mpeg"
+  },
+  {
+   "hex": "000001000100ff",
+   "expect": "image/x-icon"
+  },
+  {
+   "hex": "000000186674797068656963ff",
+   "expect": "image/heic"
+  },
+  {
+   "hex": "000000186674797069736f6dff",
+   "expect": "video/mp4"
+  },
+  {
+   "hex": "",
+   "expect": null
+  },
+  {
+   "hex": "ff",
+   "expect": null
+  },
+  {
+   "hex": "ffe0",
+   "expect": null
+  },
+  {
+   "hex": "ffe2",
+   "expect": "audio/mpeg"
+  },
+  {
+   "hex": "42",
+   "expect": null
+  },
+  {
+   "hex": "424d",
+   "expect": "image/bmp"
+  },
+  {
+   "hex": "49492a00",
+   "expect": "image/tiff"
+  },
+  {
+   "hex": "4d4d002a",
+   "expect": "image/tiff"
+  },
+  {
+   "hex": "00010000",
+   "expect": "font/ttf"
+  },
+  {
+   "hex": "74727565",
+   "expect": "font/ttf"
+  },
+  {
+   "hex": "4f54544f",
+   "expect": "font/otf"
+  },
+  {
+   "hex": "774f4646",
+   "expect": "font/woff"
+  },
+  {
+   "hex": "774f4632",
+   "expect": "font/woff2"
+  },
+  {
+   "hex": "504b0506",
+   "expect": "application/zip"
+  },
+  {
+   "hex": "494433",
+   "expect": "audio/mpeg"
+  },
+  {
+   "hex": "524946460000000057415645",
+   "expect": "audio/wav"
+  },
+  {
+   "hex": "664c6143",
+   "expect": "audio/flac"
+  },
+  {
+   "hex": "4f676753",
+   "expect": "audio/ogg"
+  },
+  {
+   "hex": "000000006674797061766966",
+   "expect": "image/avif"
+  },
+  {
+   "hex": "00000000667479704d344120",
+   "expect": "audio/mp4"
+  },
+  {
+   "hex": "000000006674797071742020",
+   "expect": "video/quicktime"
+  },
+  {
+   "hex": "1a45dfa3",
+   "expect": "video/webm"
+  },
+  {
+   "hex": "524946460000000041564920",
+   "expect": "video/x-msvideo"
+  },
+  {
+   "hex": "255044462d",
+   "expect": "application/pdf"
+  },
+  {
+   "hex": "255044462d782e79",
+   "expect": "application/pdf"
+  },
+  {
+   "hex": "474946383761",
+   "expect": "image/gif"
+  },
+  {
+   "hex": "5249464600000000574542",
+   "expect": null
+  }
+ ]
+}

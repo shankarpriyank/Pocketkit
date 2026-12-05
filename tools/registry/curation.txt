@@ -1,0 +1,581 @@
+# Hand-written parts of the tool registry, read by generate.py.
+#
+# One line per tool:  id | group | short description
+#   group        The filter chip on the primary category's page. The site has no sub-groups
+#                (its category pages only filter by input type), so these are ours.
+#   description  One short, warm line for the row subtitle (aim for 32 characters or fewer, no
+#                trailing period). Leave it empty to keep the site's own description, which is
+#                already short. Lines from the approved design (DESIGN_LINES in generate.py)
+#                always win and are left empty here.
+# Order and grouping of the lines below don't matter; every tool must appear exactly once.
+
+# ---- Images: Edit, Convert, Effects, Inspect, Create
+photo-editor | Edit |
+screenshot-studio | Create |
+image-compress | Convert |
+image-convert | Convert |
+image-resize | Edit |
+image-crop | Edit |
+image-rotate | Edit | Rotate, flip and straighten
+image-metadata | Inspect | See EXIF, camera and GPS data
+remove-metadata | Edit |
+image-optimizer | Convert | One-tap WebP for the web
+batch-resize | Edit | Resize lots of images at once
+batch-convert | Convert | Convert many images at once
+batch-compress | Convert | Shrink a whole folder of images
+image-redact | Edit |
+image-pixelate | Edit | Pixelate parts of a photo
+image-split | Edit | Cut an image into tiles
+image-combine | Edit |
+contact-sheet | Create | Many images in one grid
+color-extractor | Inspect | The main colours in a photo
+image-palette | Inspect | A CSS palette from a photo
+image-dimensions | Inspect | Width, height and megapixels
+image-compare | Inspect | Compare two images side by side
+image-watermark | Edit | Stamp text on your images
+image-filters | Effects |
+image-effects | Effects | Sketch, halftone and 19 more
+grayscale-image | Effects | Black and white in one tap
+sepia-filter | Effects |
+invert-image | Effects | Turn a photo into its negative
+duotone-generator | Effects | Recolour a photo in two tones
+posterize-image | Effects | Reduce to a few colour levels
+threshold-image | Effects | Pure black and white
+emboss-image | Effects | A raised relief look
+edge-detection | Effects | Find the outlines in a photo
+photo-to-sketch | Effects | A photo as a pencil drawing
+halftone-generator | Effects |
+pixel-art-maker | Effects | A blocky pixel-art look
+colorize-image | Effects | Tint a photo with one colour
+vignette-effect | Effects | Softly darken the edges
+film-grain | Effects |
+blur-image | Effects | Soften a whole photo
+sharpen-image | Effects |
+gamma-correction | Effects |
+hue-shift | Effects | Shift every colour's hue
+solarize-image | Effects | Partly inverted, surreal tones
+image-color-blindness | Inspect | See it as colour-blind people do
+image-viewer | Inspect | Zoom and flip through photos
+image-transform | Edit | Rotate, flip and crop in batches
+image-flip | Edit | Mirror a photo either way
+batch-rotate | Edit | Rotate or flip many at once
+batch-crop | Edit | Crop many to 1:1, 4:5, 16:9
+image-border | Edit | Borders, padding and shadows
+rounded-corners | Edit | Round the corners of any image
+circle-crop | Edit | A round crop for avatars
+screenshot-stitch-vertical | Edit | Screenshots into one long image
+screenshot-stitch-horizontal | Edit |
+browser-mockup | Create | A screenshot in a browser window
+macos-window-frame | Create | A Mac window with traffic lights
+windows-window-frame | Create | A Windows-style title bar
+phone-mockup | Create | A screenshot in a phone frame
+laptop-mockup | Create | A screenshot on a laptop screen
+jpg-to-png | Convert | Lossless PNGs, one or many
+png-to-jpg | Convert | Smaller JPGs, one or many
+jpg-to-webp | Convert | Lighter WebPs, one or many
+png-to-webp | Convert | Lighter WebPs, one or many
+webp-to-jpg | Convert | JPGs that open anywhere
+webp-to-png | Convert | Lossless PNGs, one or many
+avif-to-jpg | Convert | JPGs that open anywhere
+avif-to-png | Convert | Lossless PNGs, one or many
+bmp-to-png | Convert | Same pixels, far smaller file
+gif-to-png | Convert | A still PNG from a GIF
+gif-maker | Create | Animate a set of images
+favicon-generator | Create | Site icons from a logo or letter
+text-favicon | Create | A favicon from a letter or emoji
+image-to-ico | Convert | PNG, JPG or SVG to .ico
+app-icon-generator | Create | Every iOS and Android icon size
+remove-background | Edit | Plain backgrounds to transparent
+remove-white-background | Edit | Turn white into transparent
+signature-extractor | Edit | Lift a signature off paper
+green-screen-remover | Edit | Remove green or blue screens
+meme-generator | Create | Top and bottom text on a photo
+add-caption | Create | A caption bar above or below
+add-text-to-image | Edit | Put text on a photo
+image-to-ascii | Convert | Turn a photo into text art
+sprite-sheet-generator | Create | Pack icons into one sprite sheet
+placeholder-image | Create | Dummy images of any size
+image-to-base64 | Convert | An image as a Base64 data URI
+
+# ---- PDF: Pages, Edit, Convert, View, Secure
+images-to-pdf | Convert |
+pdf-editor | Edit | Text, signatures, forms and more
+pdf-studio | Edit | Organise, sign and mark up
+pdf-viewer | View | Read with zoom and search
+pdf-compress | Edit |
+pdf-merge | Pages |
+pdf-split | Pages |
+pdf-extract | Pages | Save chosen pages as a new PDF
+pdf-delete-pages | Pages | Remove pages you don't need
+pdf-reorder | Pages |
+pdf-rotate | Pages | Turn one page or all of them
+pdf-duplicate | Pages |
+pdf-reverse | Pages |
+pdf-organizer | Pages | All pages in a visual grid
+pdf-annotate | Edit | Highlight, draw and comment
+pdf-sign | Edit | Draw or type your signature
+pdf-to-images | Convert |
+pdf-to-text | Convert | Pull the text from every page
+pdf-inspector | View | Title, author and document info
+pdf-remove-metadata | Secure | Strip author and software info
+pdf-size-analyzer | View | See what makes a PDF big
+pdf-watermark | Edit | Stamp text across pages
+pdf-page-numbers | Edit | Number pages your way
+pdf-images | Convert | Save the images inside a PDF
+pdf-screenshot | View | Capture part of a page as PNG
+pdf-delete-blank | Pages | Drop ranges like 2-4, 9
+pdf-compare | View | Spot changes between two PDFs
+pdf-redact | Secure | Black out text for good
+pdf-header-footer | Edit | Add a header and footer
+pdf-add-date | Edit | Stamp a date on every page
+pdf-bates | Edit | Legal numbers like ACME-000001
+pdf-flatten | Edit | Lock filled forms into the page
+pdf-structure | View | What's inside a PDF
+pdf-page-counter | View | Count pages and paper sizes
+pdf-page-dimensions | View | Size and orientation per page
+pdf-version | View | Version, encryption and tagging
+pdf-fonts | View | Which fonts are used or embedded
+pdf-attachments | View | Save files tucked inside a PDF
+pdf-color-space | View | RGB, CMYK or grey images
+text-to-pdf | Convert | Plain text into a tidy PDF
+markdown-to-pdf | Convert | Markdown as a styled PDF
+docx-to-pdf | Convert | Word documents to PDF
+pptx-to-pdf | Convert | Slides to PDF, one per page
+html-to-pdf | Convert | Print HTML as a PDF
+pdf-word-counter | View | Words and reading time per page
+pdf-to-html | Convert | The text as simple HTML
+pdf-presentation | View | Full-screen slides from a PDF
+pdf-to-webp | Convert | Pages as WebP images
+pdf-to-jpg | Convert | Pages as JPG images
+pdf-to-png | Convert | Pages as sharp PNG images
+pdf-extract-odd-even | Pages | Odd or even pages only
+pdf-unlock | Secure | Remove a PDF's password
+pdf-protect | Secure | Lock a PDF with a password
+pdf-change-password | Secure | New password or permissions
+pdf-restrict | Secure | Stop copying or printing
+pdf-n-up | Pages | Several pages on each sheet
+pdf-booklet | Pages | Print and fold into a booklet
+pdf-crop | Pages | Trim the page margins
+pdf-resize | Pages | Fit pages to A4 or Letter
+pdf-margins | Pages | Add white space around pages
+pdf-interleave | Pages | Merge front and back scans
+
+# ---- Developer: Format, Convert, Generate, Test, Network, Reference
+regex-tester | Test | Live matches, groups and replace
+regex-library | Reference | Ready-made patterns to copy
+diff-checker | Test | Compare two texts side by side
+jwt-decoder | Test | Read a token's header and claims
+base64 | Convert | Encode text or files as Base64
+base64-decode | Convert | Base64 back to text or a file
+url-encoder | Convert | Percent-encode text for URLs
+url-decoder | Convert | Decode percent-encoded URLs
+html-entities | Convert |
+html-decode | Convert | Turn &amp; back into characters
+hash-generator | Generate | SHA-256, SHA-512 and HMAC
+uuid-generator | Generate | Fresh v4 and v7 UUIDs
+nanoid-generator | Generate | Short, URL-safe random IDs
+timestamp-converter | Convert | Unix time, ISO 8601, time zones
+sql-formatter | Format | Tidy SQL for any dialect
+sql-minifier | Format | SQL on a single line
+yaml-formatter | Format | Tidy and check YAML
+yaml-json | Convert | YAML to JSON and back
+xml-formatter | Format | Pretty-print or minify XML
+xml-validator | Format |
+cron-helper | Test | Explain cron and see next runs
+http-status | Reference | Every status code explained
+mime-lookup | Reference | MIME types for any extension
+user-agent | Network | Read a user-agent string
+browser-info | Test | Screen size and capabilities
+keyboard-tester | Test | See key codes for any keypress
+hex-encoder | Convert | Text to hex bytes
+hex-decoder | Convert | Hex bytes back to text
+binary-converter | Convert | Text to binary and back
+ascii-converter | Convert | Characters to ASCII codes
+octal-converter | Convert | Characters to octal values
+unicode-converter | Convert | Text to \u escapes and back
+code-point-converter | Convert | U+0041 for every character
+base32-encoder | Convert | Base32, as used by 2FA secrets
+rot13 | Convert | The classic letter-shift cipher
+morse-code | Convert | Text to Morse code and back
+unicode-inspector | Test | What every character really is
+json-minifier | Format | Strip spaces, see bytes saved
+json-sort-keys | Format | Sort keys A–Z at every level
+json-flatten | Convert | Nested JSON to dot-path keys
+json-unflatten | Convert | Dot-path keys back to nested
+json-escape | Convert | Text as a JSON string literal
+json-unescape | Convert | A JSON string back to text
+json-path | Test | Query JSON with JSONPath
+json-to-typescript | Generate | TypeScript types from JSON
+url-parser | Network | Split a URL into its parts
+url-cleaner | Network | Strip tracking from links
+utm-cleaner | Network | Remove UTM tags from a link
+query-string-builder | Network | Build ?key=value strings
+query-string-parser | Network | See every URL parameter
+utm-builder | Network | Campaign links with UTM tags
+http-client | Network | Send GET, POST and more
+curl-converter | Network | Turn cURL into code
+curl-generator | Generate | A cURL command from a form
+fetch-generator | Generate | fetch() code for any request
+axios-generator | Generate | Axios code for any request
+httpie-generator | Generate | HTTPie commands for any request
+http-headers-reference | Reference | What each HTTP header does
+git-commands | Reference | Everyday git, with undo recipes
+ascii-table | Reference | All 128 ASCII characters
+gitignore-generator | Generate | A .gitignore for any stack
+conventional-commit | Generate | Well-formed commit messages
+git-branch-name | Generate | Clean branch names from a ticket
+semver-calculator | Test | Compare and bump versions
+semver-parser | Test | Major, minor, patch and more
+github-url-parser | Network | Repo, branch and raw links
+csv-to-sql | Generate | INSERTs from a CSV file
+json-to-sql | Generate | INSERTs from JSON objects
+sql-insert-generator | Generate | Batch INSERTs for any database
+sql-in-clause | Generate | A list of values into IN (…)
+mock-data-generator | Generate | Fake users, orders and more
+mock-json | Generate | Fake JSON records from a schema
+mock-csv | Generate | Fake CSV data from a schema
+html-formatter | Format | Tidy HTML indentation
+html-minifier | Format | Strip spaces and comments
+css-formatter | Format | Tidy CSS rules and queries
+css-minifier | Format | Smaller CSS, safely
+html-playground | Test | HTML, CSS and JS, live
+css-playground | Test | Try CSS on live HTML
+javascript-playground | Test | Run JS with a console
+regex-escape | Test | Make text match literally
+regex-splitter | Test | Split text with a regex
+regex-match-extractor | Test | Every match in a list
+jwt-generator | Generate | Sign JWTs with HS256, RS256…
+subnet-calculator | Network | Network, mask and host range
+cidr-splitter | Network | Divide a network into subnets
+ip-range-to-cidr | Network | Fewest CIDR blocks for a range
+ipv6-calculator | Network | Expand, compress, analyse IPv6
+ip-converter | Network | IPv4 as number, hex or binary
+chmod-calculator | Convert | Unix permissions, both ways
+code-to-image | Generate | Pretty code screenshots
+
+# ---- Text: Count, Clean, Case, Find, Markdown, Generate
+markdown-editor | Markdown | Write with a live preview
+markdown-preview | Markdown | See a Markdown file rendered
+text-cleaner | Clean | Trim, dedupe and tidy text
+text-analyzer | Count | Words, sentences, reading time
+word-counter | Count |
+character-counter | Count | With and without spaces
+reading-time | Count | How long to read or say it
+remove-duplicate-lines | Clean | Keep one of each line
+sort-lines | Clean | A–Z, natural or by length
+reverse-lines | Clean |
+remove-empty-lines | Clean |
+extract-urls | Find |
+extract-emails | Find |
+extract-hashtags | Find |
+extract-mentions | Find |
+case-converter | Case |
+camel-case | Case |
+pascal-case | Case |
+snake-case | Case |
+kebab-case | Case |
+slug-generator | Case | Titles into clean URL slugs
+lorem-ipsum | Generate | Filler text for layouts
+text-diff | Find | Compare two versions of text
+find-replace | Find | Swap words, plain or regex
+line-numbers | Clean |
+whitespace-visualizer | Find | Reveal tabs and hidden spaces
+markdown-to-html | Markdown | Clean HTML from Markdown
+html-to-markdown | Markdown | Turn HTML into Markdown
+markdown-toc | Markdown | A table of contents with links
+markdown-link-extractor | Markdown | Every link in a Markdown file
+markdown-formatter | Markdown | Tidy headings, bullets, spacing
+duplicate-word-finder | Find | Catch overused and doubled words
+repeated-phrase-finder | Find |
+shuffle-lines | Clean | Mix lines into a random order
+trim-whitespace | Clean | Trim spaces off every line
+remove-extra-spaces | Clean | Collapse runs of spaces
+strip-html-tags | Clean |
+smart-quotes | Clean | Curly quotes to straight ones
+extract-numbers | Find |
+extract-phone-numbers | Find |
+constant-case | Case |
+dot-case | Case |
+path-case | Case |
+lowercase | Case |
+uppercase | Case |
+title-case | Case |
+sentence-case | Case |
+sentence-counter | Count | Sentences and average length
+paragraph-counter | Count | Paragraphs and words in each
+line-counter | Count | Lines, blanks and the longest
+markdown-diff | Markdown | Compare two Markdown files
+fancy-text-generator | Generate | 30 Unicode styles to paste
+bold-text-generator | Generate | Bold letters for posts and bios
+italic-text-generator | Generate | Italic text that pastes anywhere
+cursive-text-generator | Generate | Script and cursive letters
+strikethrough-text | Generate | Cross out text with a line
+upside-down-text | Generate | Flip text upside down
+small-caps-text | Generate | Small capital letters to paste
+bubble-text | Generate | Circled and squared letters
+fancy-to-plain-text | Generate | Styled text back to plain
+
+# ---- Data: CSV, JSON, Convert, Stats
+csv-studio | CSV | Explore, clean and chart tables
+json-studio | JSON | Format, explore and convert JSON
+csv-analyzer | CSV | Column types and statistics
+csv-cleaner | CSV | Trim, dedupe and fix columns
+csv-chart | CSV | Bar, line, pie and more
+csv-duplicates | CSV | Find and drop repeated rows
+csv-missing | CSV | Empty cells per column
+csv-split-column | CSV | Split a column by a delimiter
+csv-merge-columns | CSV | Join columns into one
+csv-sort-filter | CSV | Sort and filter rows
+csv-to-json | Convert | CSV rows as JSON objects
+json-to-csv | Convert | JSON arrays to a spreadsheet
+json-formatter | JSON |
+json-validator | JSON | Find errors by line and column
+json-viewer | JSON | A tree view for big files
+json-schema | JSON | A JSON Schema from sample data
+json-diff | JSON | Compare two JSON files
+tsv-to-csv | Convert | Tabs to commas, quoted right
+csv-to-tsv | Convert | Commas to tabs
+csv-delimiter-converter | Convert | Comma, semicolon, tab or pipe
+csv-validator | CSV | Catch ragged rows and bad quotes
+csv-formatter | CSV | Fix quoting and line endings
+statistics-calculator | Stats | Mean, median, spread and more
+standard-deviation | Stats | Sample and population spread
+percentile-calculator | Stats | Quartiles, IQR and percentiles
+
+# ---- Media: Video, Audio, GIF, Record, Tones
+audio-inspector | Audio | Format, length, tags, waveform
+audio-waveform | Audio | A waveform image of any audio
+audio-trimmer | Audio | Cut out the part you want
+video-inspector | Video | Length, size and a preview
+video-frames | Video | Save frames as images
+video-thumbnails | Video | A grid of thumbnails
+video-to-gif | GIF |
+gif-frames | GIF | Split a GIF into frames
+audio-spectrogram | Audio | See frequencies over time
+extract-audio | Audio | Save the sound from a video
+audio-volume | Audio | Louder or quieter, with fades
+audio-fade | Audio | Smooth fades in and out
+video-trim | Video |
+video-crop | Video | Square, vertical or wide
+video-compress | Video |
+video-resize | Video | Scale a video down
+mute-video | Video |
+gif-maker-media | GIF | Animate a set of images
+screen-recorder | Record | Record your screen with sound
+webcam-recorder | Record | Video from your camera
+voice-recorder | Record | Record from your microphone
+webcam-photo | Record | Photos with a countdown
+audio-speed | Audio | Faster or slower, like a tape
+audio-tempo | Audio | Change speed, keep the pitch
+audio-pitch | Audio | Shift pitch, keep the length
+reverse-audio | Audio |
+normalize-audio | Audio | Lift the volume to a set peak
+remove-silence | Audio | Cut long pauses
+stereo-to-mono | Audio | Mix, split or swap channels
+audio-converter | Audio | MP3, M4A, FLAC and more to WAV
+audio-joiner | Audio | Join clips into one file
+tone-generator | Tones | Pure tones at any frequency
+noise-generator | Tones | White, pink or brown noise
+frequency-sweep | Tones | Test speakers low to high
+binaural-beats | Tones | A different tone in each ear
+dtmf-generator | Tones | Phone keypad tones
+metronome | Tones | Steady clicks, 30–260 BPM
+video-rotate | Video | Turn a sideways video upright
+video-speed | Video | Speed up or slow down
+video-converter | Video | Re-encode to WebM or MP4
+
+# ---- Utilities: Convert, Math, Money, Time, Codes, Everyday
+unix-timestamp | Time | Epoch time now and converted
+aspect-ratio | Math | Scale sizes by ratio
+scientific-calculator-pro | Math | Trig, logs, memory and history
+unit-converter | Convert |
+length-converter | Convert | Metres, feet, miles and more
+weight-converter | Convert | Kilos, pounds, ounces and more
+temperature-converter | Convert | Celsius, Fahrenheit and Kelvin
+speed-converter | Convert | km/h, mph, knots and more
+area-converter | Convert | Square metres, acres and more
+volume-converter | Convert | Litres, gallons, cups and more
+bytes-converter | Convert | Bytes, KB, MB, GB and more
+percentage-calculator | Math | Percent of, change, difference
+percentage-change | Math | Rise or fall between two values
+ratio-calculator | Math | Simplify and solve ratios
+compound-interest | Money | Growth with regular top-ups
+cagr-calculator | Money | Yearly growth between two values
+loan-calculator | Money | Monthly payment and interest
+emi-calculator | Money | Monthly instalment for a loan
+discount-calculator | Money | Sale price and what you save
+tip-calculator | Money |
+time-calculator | Time | Add and subtract hours
+date-difference | Time | Days and weeks between dates
+timezone-converter | Time | One moment across time zones
+dpi-calculator | Math | Pixels, inches and DPI
+resolution-calculator | Math | Megapixels and pixel density
+scientific-calculator | Math | Trig, logs, powers and history
+simple-interest | Money | Interest without compounding
+sip-calculator | Money | Grow a monthly investment
+inflation-calculator | Money | What money will be worth later
+savings-goal | Money | How long to reach your target
+rule-of-72 | Money | Years for money to double
+unit-price | Money | Which pack is better value
+vat-calculator | Money | Add or remove tax from a price
+average-calculator | Math | Mean, sum and count
+weighted-average | Math | Averages with weights
+prime-checker | Math | Is it prime? Factors too
+gcd-lcm | Math | Greatest divisor, least multiple
+factorial-calculator | Math | Exact n! for big numbers
+exponent-calculator | Math | Powers and nth roots
+logarithm-calculator | Math |
+modulo-calculator | Math | Remainders and quotients
+quadratic-solver | Math | Roots of ax² + bx + c
+fraction-calculator | Math | Fraction sums, simplified
+split-bill | Money | Share a bill and tip fairly
+proportion-calculator | Math | Solve a : b = c : x
+mortgage-calculator | Money | Home loan payments over time
+world-clock | Time | The time in cities worldwide
+qr-generator | Codes |
+wifi-qr | Codes | Guests join Wi-Fi by scanning
+vcard-qr | Codes | A business card to scan
+qr-scanner | Codes | Read QR codes from photos
+barcode-generator | Codes | Code 128, EAN, UPC and more
+ean-barcode | Codes | Retail barcodes with check digit
+upc-barcode | Codes | US and Canada retail barcodes
+week-number | Time | ISO week and day of the year
+iso-8601-formatter | Time | A date in ISO 8601 and more
+relative-time | Time | “3 days ago” for any date
+countdown-timer | Time | Count down to any date
+duration-calculator | Time | Add up durations like 1h 30m
+working-days | Time | Business days between dates
+add-days | Time | The date N days before or after
+random-number | Everyday | Random numbers in any range
+random-color | Everyday | A random colour with its codes
+random-name | Everyday | Made-up names for testing
+random-picker | Everyday | Pick a winner fairly
+dice-roller | Everyday | Roll dice or flip a coin
+number-base-converter | Convert | Binary, octal, decimal, hex
+roman-numerals | Convert | Numbers to Roman and back
+number-to-words | Convert | Write numbers out in words
+amount-in-words | Convert | Amounts in words for cheques
+stopwatch | Time | A stopwatch with lap times
+timer | Time | A countdown with an alarm
+pomodoro-timer | Time | Focus and break rounds
+bmi-calculator | Everyday | BMI and a healthy weight range
+calorie-calculator | Everyday | Daily calories for your goal
+age-calculator | Time | Exact age and next birthday
+fuel-cost-calculator | Everyday | What a trip costs in fuel
+electricity-cost-calculator | Everyday | What a device costs to run
+pace-calculator | Everyday | Pace, speed and race times
+
+# ---- Design: Color, CSS, Sizes, Type, SVG, Backgrounds
+color-tools | Color | Pick and convert colours
+palette-generator | Color | Harmonies, shades and tints
+gradient-generator | Color | Linear, radial, conic gradients
+css-shadow | CSS | Layered box shadows, live
+border-radius | CSS | Round each corner in CSS
+contrast-checker | Color | Is your text easy to read?
+type-scale | Type | A modular type scale as CSS
+font-pairing | Type | Try heading and body fonts
+font-inspector | Type | Preview your font files
+svg-tools | SVG | View and inspect SVGs safely
+svg-optimizer | SVG | Smaller, cleaner SVG code
+svg-to-png | SVG | SVG to PNG at any size
+svg-inspector | SVG | viewBox, size and safety check
+spacing-calculator | Sizes | px to rem and spacing scales
+text-shadow-generator | CSS | Layered and 3D text shadows
+glassmorphism-generator | CSS | Frosted-glass cards
+neumorphism-generator | CSS | Soft, raised UI surfaces
+neo-brutalism-generator | CSS | Thick borders, hard shadows
+css-button-generator | CSS | Buttons with hover states
+css-blob-generator | CSS | Organic blob shapes in CSS
+css-noise-generator | CSS | Grain as a tiny inline SVG
+clamp-generator | Sizes | Fluid sizes with clamp()
+responsive-font-calculator | Type | Fonts that scale with the screen
+color-blindness-simulator | Color | See colours as others might
+background-generator | Backgrounds | Wallpapers of any size
+mesh-gradient-generator | Backgrounds | Soft blended gradients
+pattern-generator | Backgrounds | Dots, grids, stripes and waves
+noise-texture-generator | Backgrounds | Grainy textures as PNG
+css-pattern-generator | Backgrounds | Patterns as pure CSS
+px-to-rem | Sizes | Pixels to rem and em
+viewport-calculator | Sizes | vw and vh to pixels
+grid-calculator | Sizes | Snap sizes to an 8px grid
+golden-ratio | Sizes | Split sizes by the golden ratio
+
+# ---- Security: Passwords, Keys, Encrypt, Privacy, Check
+password-generator | Passwords |
+passphrase-generator | Passwords | Easy to remember, hard to guess
+random-string | Passwords | Random strings from any set
+secret-generator | Keys | 256-bit keys, hex or Base64
+exif-viewer | Privacy | See what your photos reveal
+exif-remover | Privacy | Remove location from photos
+text-redactor | Privacy | Black out emails, phones, names
+jwt-inspect | Check | Check a token before using it
+random-hex | Passwords | Secure random hex strings
+random-base64 | Keys | Random bytes as hex or Base64
+pin-generator | Passwords | Random number PINs
+file-hash | Check |
+encrypt-file | Encrypt | Lock a file with a password
+decrypt-file | Encrypt | Open a file you encrypted
+encrypt-text | Encrypt | A password-locked message
+decrypt-text | Encrypt | Read a locked message
+totp-generator | Keys | Live 2FA codes from a secret
+key-pair-generator | Keys | Ed25519, RSA and ECDSA keys
+ssh-key-generator | Keys | SSH keys ready for GitHub
+rsa-key-generator | Keys | RSA keys in PEM format
+
+# ---- Files: ZIP, Inspect, Compare, Batch
+batch-images | Batch | Resize or convert many at once
+file-inspector | Inspect |
+zip-tool | ZIP | Unpack files from a ZIP
+zip-create | ZIP |
+file-type-detector | Inspect | What a file really is
+file-size-analyzer | Inspect | See what fills a folder
+batch-rename | Batch | Rename many files by pattern
+duplicate-files | Compare | Find copies of the same file
+file-compare | Compare | Are two files exactly the same?
+folder-inspector | Inspect | Files by type in a folder
+zip-browser | ZIP | Look inside without unpacking
+hex-viewer | Inspect | The raw bytes of any file
+
+# ---- Social: Posts, Profiles, Captions
+social-image-maker | Posts | Post images for every platform
+social-image-resizer | Posts | Fit a photo to any platform
+instagram-post-image | Posts |
+instagram-story-image | Posts | Stories and Reels covers
+x-post-image | Posts | In-feed images, no cropping
+x-header-image | Profiles | Your profile header
+linkedin-post-image | Posts | Feed images and covers
+linkedin-banner-image | Profiles |
+youtube-thumbnail-image | Posts | Bold thumbnails, big text
+youtube-banner-image | Profiles | Channel art for every screen
+og-image-maker | Posts | Link previews for your site
+profile-picture-maker | Profiles | Square or round avatars
+social-character-counter | Captions | Live limits for every platform
+caption-formatter | Captions | Tidy line breaks and hashtags
+line-break-formatter | Captions | Keep blank lines in posts
+hashtag-formatter | Captions | Words into clean #hashtags
+thread-splitter | Captions | Long text into numbered posts
+
+# ---- Business: Documents, Pricing, Pay, Marketing
+invoice-generator | Documents | Invoices with tax, saved as PDF
+receipt-generator | Documents | Printable payment receipts
+quote-generator | Documents | Price quotes with expiry dates
+bill-generator | Documents |
+expense-report | Documents | Expenses ready to claim back
+packing-slip | Documents | What's in the box, no prices
+profit-margin | Pricing | Margin and markup from cost
+markup-calculator | Pricing | Selling price from markup
+break-even-calculator | Pricing | Sales needed to cover costs
+revenue-calculator | Pricing | Revenue now and with growth
+commission-calculator | Pay | Commission and total pay
+salary-calculator | Pay | Hourly to yearly pay and back
+roi-calculator | Marketing | Return on investment
+roas-calculator | Marketing |
+conversion-rate | Marketing | Visitors who convert, as a %
+ctr-calculator | Marketing | Click-through rate
+cpm-calculator | Marketing | Cost per thousand views
+cpc-calculator | Marketing |
+invoice-hours | Documents | Hours × rate into an invoice
+purchase-order | Documents | Orders to send to suppliers
+proforma-invoice | Documents | An invoice before the sale
+credit-note | Documents | Refunds and invoice fixes
+freelance-rate-calculator | Pay | Your rate from income goals

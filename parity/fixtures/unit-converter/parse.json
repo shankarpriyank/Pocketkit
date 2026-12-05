@@ -1,0 +1,589 @@
+{
+ "cases": [
+  {
+   "input": "1",
+   "parsed": "3ff0000000000000",
+   "valid": true
+  },
+  {
+   "input": "5",
+   "parsed": "4014000000000000",
+   "valid": true
+  },
+  {
+   "input": "0",
+   "parsed": "0000000000000000",
+   "valid": true
+  },
+  {
+   "input": "-0",
+   "parsed": "8000000000000000",
+   "valid": true
+  },
+  {
+   "input": "+0",
+   "parsed": "0000000000000000",
+   "valid": true
+  },
+  {
+   "input": "-5",
+   "parsed": "c014000000000000",
+   "valid": true
+  },
+  {
+   "input": "+5",
+   "parsed": "4014000000000000",
+   "valid": true
+  },
+  {
+   "input": "2.5",
+   "parsed": "4004000000000000",
+   "valid": true
+  },
+  {
+   "input": ".5",
+   "parsed": "3fe0000000000000",
+   "valid": true
+  },
+  {
+   "input": "5.",
+   "parsed": "4014000000000000",
+   "valid": true
+  },
+  {
+   "input": "-.5",
+   "parsed": "bfe0000000000000",
+   "valid": true
+  },
+  {
+   "input": "+.5",
+   "parsed": "3fe0000000000000",
+   "valid": true
+  },
+  {
+   "input": "5.e3",
+   "parsed": "40b3880000000000",
+   "valid": true
+  },
+  {
+   "input": "1e3",
+   "parsed": "408f400000000000",
+   "valid": true
+  },
+  {
+   "input": "1E3",
+   "parsed": "408f400000000000",
+   "valid": true
+  },
+  {
+   "input": "1e+3",
+   "parsed": "408f400000000000",
+   "valid": true
+  },
+  {
+   "input": "1e-3",
+   "parsed": "3f50624dd2f1a9fc",
+   "valid": true
+  },
+  {
+   "input": "1.5e-7",
+   "parsed": "3e8421f5f40d8376",
+   "valid": true
+  },
+  {
+   "input": "00012",
+   "parsed": "4028000000000000",
+   "valid": true
+  },
+  {
+   "input": "007.50",
+   "parsed": "401e000000000000",
+   "valid": true
+  },
+  {
+   "input": "1,000",
+   "parsed": "408f400000000000",
+   "valid": true
+  },
+  {
+   "input": "1,234.5",
+   "parsed": "40934a0000000000",
+   "valid": true
+  },
+  {
+   "input": "1,2,3",
+   "parsed": "405ec00000000000",
+   "valid": true
+  },
+  {
+   "input": ",5",
+   "parsed": "4014000000000000",
+   "valid": true
+  },
+  {
+   "input": "5,",
+   "parsed": "4014000000000000",
+   "valid": true
+  },
+  {
+   "input": ",",
+   "parsed": "0000000000000000",
+   "valid": true
+  },
+  {
+   "input": ",,,",
+   "parsed": "0000000000000000",
+   "valid": true
+  },
+  {
+   "input": " , ",
+   "parsed": "0000000000000000",
+   "valid": true
+  },
+  {
+   "input": "1,000,000.25",
+   "parsed": "412e848080000000",
+   "valid": true
+  },
+  {
+   "input": "",
+   "parsed": "0000000000000000",
+   "valid": false
+  },
+  {
+   "input": " ",
+   "parsed": "0000000000000000",
+   "valid": false
+  },
+  {
+   "input": "   ",
+   "parsed": "0000000000000000",
+   "valid": false
+  },
+  {
+   "input": "\t",
+   "parsed": "0000000000000000",
+   "valid": false
+  },
+  {
+   "input": "\n",
+   "parsed": "0000000000000000",
+   "valid": false
+  },
+  {
+   "input": " 5 ",
+   "parsed": "4014000000000000",
+   "valid": true
+  },
+  {
+   "input": "\t5\n",
+   "parsed": "4014000000000000",
+   "valid": true
+  },
+  {
+   "input": " 5 ",
+   "parsed": "4014000000000000",
+   "valid": true
+  },
+  {
+   "input": "﻿5",
+   "parsed": "4014000000000000",
+   "valid": true
+  },
+  {
+   "input": " 5　",
+   "parsed": "4014000000000000",
+   "valid": true
+  },
+  {
+   "input": " 5 ",
+   "parsed": "4014000000000000",
+   "valid": true
+  },
+  {
+   "input": "᠎5",
+   "parsed": "7ff8000000000000",
+   "valid": false
+  },
+  {
+   "input": "​5",
+   "parsed": "7ff8000000000000",
+   "valid": false
+  },
+  {
+   "input": "abc",
+   "parsed": "7ff8000000000000",
+   "valid": false
+  },
+  {
+   "input": "5abc",
+   "parsed": "7ff8000000000000",
+   "valid": false
+  },
+  {
+   "input": "abc5",
+   "parsed": "7ff8000000000000",
+   "valid": false
+  },
+  {
+   "input": "5 5",
+   "parsed": "7ff8000000000000",
+   "valid": false
+  },
+  {
+   "input": "1 000",
+   "parsed": "7ff8000000000000",
+   "valid": false
+  },
+  {
+   "input": "--5",
+   "parsed": "7ff8000000000000",
+   "valid": false
+  },
+  {
+   "input": "+-5",
+   "parsed": "7ff8000000000000",
+   "valid": false
+  },
+  {
+   "input": "-",
+   "parsed": "7ff8000000000000",
+   "valid": false
+  },
+  {
+   "input": "+",
+   "parsed": "7ff8000000000000",
+   "valid": false
+  },
+  {
+   "input": ".",
+   "parsed": "7ff8000000000000",
+   "valid": false
+  },
+  {
+   "input": "e5",
+   "parsed": "7ff8000000000000",
+   "valid": false
+  },
+  {
+   "input": "1e",
+   "parsed": "7ff8000000000000",
+   "valid": false
+  },
+  {
+   "input": "1e+",
+   "parsed": "7ff8000000000000",
+   "valid": false
+  },
+  {
+   "input": "1.2.3",
+   "parsed": "7ff8000000000000",
+   "valid": false
+  },
+  {
+   "input": "Infinity",
+   "parsed": "7ff0000000000000",
+   "valid": false
+  },
+  {
+   "input": "-Infinity",
+   "parsed": "fff0000000000000",
+   "valid": false
+  },
+  {
+   "input": "+Infinity",
+   "parsed": "7ff0000000000000",
+   "valid": false
+  },
+  {
+   "input": "infinity",
+   "parsed": "7ff8000000000000",
+   "valid": false
+  },
+  {
+   "input": "Inf",
+   "parsed": "7ff8000000000000",
+   "valid": false
+  },
+  {
+   "input": "NaN",
+   "parsed": "7ff8000000000000",
+   "valid": false
+  },
+  {
+   "input": "nan",
+   "parsed": "7ff8000000000000",
+   "valid": false
+  },
+  {
+   "input": "1e308",
+   "parsed": "7fe1ccf385ebc8a0",
+   "valid": true
+  },
+  {
+   "input": "1e309",
+   "parsed": "7ff0000000000000",
+   "valid": false
+  },
+  {
+   "input": "-1e309",
+   "parsed": "fff0000000000000",
+   "valid": false
+  },
+  {
+   "input": "1.7976931348623157e308",
+   "parsed": "7fefffffffffffff",
+   "valid": true
+  },
+  {
+   "input": "1.7976931348623159e308",
+   "parsed": "7ff0000000000000",
+   "valid": false
+  },
+  {
+   "input": "1e-400",
+   "parsed": "0000000000000000",
+   "valid": true
+  },
+  {
+   "input": "-1e-400",
+   "parsed": "8000000000000000",
+   "valid": true
+  },
+  {
+   "input": "5e-324",
+   "parsed": "0000000000000001",
+   "valid": true
+  },
+  {
+   "input": "2e-324",
+   "parsed": "0000000000000000",
+   "valid": true
+  },
+  {
+   "input": "4.9406564584124654e-324",
+   "parsed": "0000000000000001",
+   "valid": true
+  },
+  {
+   "input": "1e0000000000000000000005",
+   "parsed": "40f86a0000000000",
+   "valid": true
+  },
+  {
+   "input": "1e-0000000000000000000005",
+   "parsed": "3ee4f8b588e368f1",
+   "valid": true
+  },
+  {
+   "input": "123456789012345678901234567890",
+   "parsed": "45f8ee90ff6c373e",
+   "valid": true
+  },
+  {
+   "input": "0.1",
+   "parsed": "3fb999999999999a",
+   "valid": true
+  },
+  {
+   "input": "0.30000000000000004",
+   "parsed": "3fd3333333333334",
+   "valid": true
+  },
+  {
+   "input": "3.141592653589793238462643383279",
+   "parsed": "400921fb54442d18",
+   "valid": true
+  },
+  {
+   "input": "9007199254740993",
+   "parsed": "4340000000000000",
+   "valid": true
+  },
+  {
+   "input": "9007199254740995",
+   "parsed": "4340000000000002",
+   "valid": true
+  },
+  {
+   "input": "0.000000000000000000000000000001",
+   "parsed": "39b4484bfeebc2a0",
+   "valid": true
+  },
+  {
+   "input": "0x1F",
+   "parsed": "403f000000000000",
+   "valid": true
+  },
+  {
+   "input": "0X1f",
+   "parsed": "403f000000000000",
+   "valid": true
+  },
+  {
+   "input": "0x",
+   "parsed": "7ff8000000000000",
+   "valid": false
+  },
+  {
+   "input": "0xG",
+   "parsed": "7ff8000000000000",
+   "valid": false
+  },
+  {
+   "input": "-0x10",
+   "parsed": "7ff8000000000000",
+   "valid": false
+  },
+  {
+   "input": "+0x10",
+   "parsed": "7ff8000000000000",
+   "valid": false
+  },
+  {
+   "input": "0x1.8",
+   "parsed": "7ff8000000000000",
+   "valid": false
+  },
+  {
+   "input": "0b101",
+   "parsed": "4014000000000000",
+   "valid": true
+  },
+  {
+   "input": "0B11",
+   "parsed": "4008000000000000",
+   "valid": true
+  },
+  {
+   "input": "0b2",
+   "parsed": "7ff8000000000000",
+   "valid": false
+  },
+  {
+   "input": "0o17",
+   "parsed": "402e000000000000",
+   "valid": true
+  },
+  {
+   "input": "0O7",
+   "parsed": "401c000000000000",
+   "valid": true
+  },
+  {
+   "input": "0o8",
+   "parsed": "7ff8000000000000",
+   "valid": false
+  },
+  {
+   "input": "017",
+   "parsed": "4031000000000000",
+   "valid": true
+  },
+  {
+   "input": "0x1fffffffffffff",
+   "parsed": "433fffffffffffff",
+   "valid": true
+  },
+  {
+   "input": "0x20000000000001",
+   "parsed": "4340000000000000",
+   "valid": true
+  },
+  {
+   "input": "0x20000000000003",
+   "parsed": "4340000000000002",
+   "valid": true
+  },
+  {
+   "input": "0xffffffffffffffffffff",
+   "parsed": "44f0000000000000",
+   "valid": true
+  },
+  {
+   "input": "0b111111111111111111111111111111111111111111111111111111111111",
+   "parsed": "43b0000000000000",
+   "valid": true
+  },
+  {
+   "input": "0o7777777777777777777777",
+   "parsed": "4410000000000000",
+   "valid": true
+  },
+  {
+   "input": "0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+   "parsed": "7ff0000000000000",
+   "valid": false
+  },
+  {
+   "input": "0xffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+   "parsed": "7ff0000000000000",
+   "valid": false
+  },
+  {
+   "input": "1_000",
+   "parsed": "7ff8000000000000",
+   "valid": false
+  },
+  {
+   "input": "1n",
+   "parsed": "7ff8000000000000",
+   "valid": false
+  },
+  {
+   "input": "5f",
+   "parsed": "7ff8000000000000",
+   "valid": false
+  },
+  {
+   "input": "5d",
+   "parsed": "7ff8000000000000",
+   "valid": false
+  },
+  {
+   "input": "5L",
+   "parsed": "7ff8000000000000",
+   "valid": false
+  },
+  {
+   "input": "0x1p3",
+   "parsed": "7ff8000000000000",
+   "valid": false
+  },
+  {
+   "input": "١٢٣",
+   "parsed": "7ff8000000000000",
+   "valid": false
+  },
+  {
+   "input": "１２",
+   "parsed": "7ff8000000000000",
+   "valid": false
+  },
+  {
+   "input": "5%",
+   "parsed": "7ff8000000000000",
+   "valid": false
+  },
+  {
+   "input": "$5",
+   "parsed": "7ff8000000000000",
+   "valid": false
+  },
+  {
+   "input": "5px",
+   "parsed": "7ff8000000000000",
+   "valid": false
+  },
+  {
+   "input": "1/2",
+   "parsed": "7ff8000000000000",
+   "valid": false
+  },
+  {
+   "input": "½",
+   "parsed": "7ff8000000000000",
+   "valid": false
+  }
+ ]
+}

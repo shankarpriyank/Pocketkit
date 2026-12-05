@@ -1,0 +1,451 @@
+{
+ "note": "qrPayload(kind, fields) from the site's chunk; a missing field is undefined on the site (null-safe defaults apply). describe = describePayload(payload).label.",
+ "count": 51,
+ "cases": [
+  {
+   "kind": "url",
+   "fields": {
+    "url": "https://example.com"
+   },
+   "payload": "https://example.com",
+   "describe": "Link"
+  },
+  {
+   "kind": "url",
+   "fields": {
+    "url": "  https://example.com/a b  \n"
+   },
+   "payload": "https://example.com/a b",
+   "describe": "Link"
+  },
+  {
+   "kind": "url",
+   "fields": {
+    "url": " ﻿https://x.y "
+   },
+   "payload": "https://x.y",
+   "describe": "Link"
+  },
+  {
+   "kind": "url",
+   "fields": {
+    "url": "\u001chttps://x\u001c"
+   },
+   "payload": "\u001chttps://x\u001c",
+   "describe": "Text"
+  },
+  {
+   "kind": "url",
+   "fields": {
+    "url": "x"
+   },
+   "payload": "x",
+   "describe": "Text"
+  },
+  {
+   "kind": "url",
+   "fields": {
+    "url": "　全角　"
+   },
+   "payload": "全角",
+   "describe": "Text"
+  },
+  {
+   "kind": "url",
+   "fields": {
+    "url": "​zero​"
+   },
+   "payload": "​zero​",
+   "describe": "Text"
+  },
+  {
+   "kind": "url",
+   "fields": {
+    "url": "\t\u000b\f\r\n      mid "
+   },
+   "payload": "mid",
+   "describe": "Text"
+  },
+  {
+   "kind": "url",
+   "fields": {
+    "url": ""
+   },
+   "payload": "",
+   "describe": "Text"
+  },
+  {
+   "kind": "url",
+   "fields": {},
+   "payload": "",
+   "describe": "Text"
+  },
+  {
+   "kind": "text",
+   "fields": {
+    "text": "Everything runs in your browser."
+   },
+   "payload": "Everything runs in your browser.",
+   "describe": "Text"
+  },
+  {
+   "kind": "text",
+   "fields": {
+    "text": "  keep spaces  "
+   },
+   "payload": "  keep spaces  ",
+   "describe": "Text"
+  },
+  {
+   "kind": "text",
+   "fields": {
+    "text": "multi\nline"
+   },
+   "payload": "multi\nline",
+   "describe": "Text"
+  },
+  {
+   "kind": "text",
+   "fields": {
+    "text": ""
+   },
+   "payload": "",
+   "describe": "Text"
+  },
+  {
+   "kind": "text",
+   "fields": {},
+   "payload": "",
+   "describe": "Text"
+  },
+  {
+   "kind": "email",
+   "fields": {
+    "to": "ada@example.com",
+    "subject": "Hello there",
+    "body": "Line 1\nLine 2 & more = 100% + tax"
+   },
+   "payload": "mailto:ada@example.com?subject=Hello%20there&body=Line%201%0ALine%202%20%26%20more%20%3D%20100%25%20%2B%20tax",
+   "describe": "Email"
+  },
+  {
+   "kind": "email",
+   "fields": {
+    "to": "a b@c"
+   },
+   "payload": "mailto:a b@c",
+   "describe": "Email"
+  },
+  {
+   "kind": "email",
+   "fields": {
+    "subject": "Ünïcødé 😀 ~!*()'_-.",
+    "body": ""
+   },
+   "payload": "mailto:?subject=%C3%9Cn%C3%AFc%C3%B8d%C3%A9%20%F0%9F%98%80%20%7E%21*%28%29%27_-.",
+   "describe": "Email"
+  },
+  {
+   "kind": "email",
+   "fields": {
+    "to": "x@y.z",
+    "body": "only body?#&="
+   },
+   "payload": "mailto:x@y.z?body=only%20body%3F%23%26%3D",
+   "describe": "Email"
+  },
+  {
+   "kind": "email",
+   "fields": {
+    "subject": "bad\ud800surrogate"
+   },
+   "payload": "mailto:?subject=bad%EF%BF%BDsurrogate",
+   "describe": "Email"
+  },
+  {
+   "kind": "email",
+   "fields": {
+    "subject": "tab\there\r\nCRLF",
+    "body": "+plus+ %percent% /slash/ @at@"
+   },
+   "payload": "mailto:?subject=tab%09here%0D%0ACRLF&body=%2Bplus%2B%20%25percent%25%20%2Fslash%2F%20%40at%40",
+   "describe": "Email"
+  },
+  {
+   "kind": "email",
+   "fields": {},
+   "payload": "mailto:",
+   "describe": "Email"
+  },
+  {
+   "kind": "phone",
+   "fields": {
+    "phone": "+1 (415) 555-0100"
+   },
+   "payload": "tel:+14155550100",
+   "describe": "Phone number"
+  },
+  {
+   "kind": "phone",
+   "fields": {
+    "phone": "０１２３"
+   },
+   "payload": "tel:",
+   "describe": "Phone number"
+  },
+  {
+   "kind": "phone",
+   "fields": {
+    "phone": "++12ab34"
+   },
+   "payload": "tel:++1234",
+   "describe": "Phone number"
+  },
+  {
+   "kind": "phone",
+   "fields": {
+    "phone": ""
+   },
+   "payload": "tel:",
+   "describe": "Phone number"
+  },
+  {
+   "kind": "phone",
+   "fields": {},
+   "payload": "tel:",
+   "describe": "Phone number"
+  },
+  {
+   "kind": "sms",
+   "fields": {
+    "phone": "+44 20 7946 0958",
+    "message": "See you at 6; bring snacks: chips, dip"
+   },
+   "payload": "SMSTO:+442079460958:See you at 6; bring snacks: chips, dip",
+   "describe": "Text message"
+  },
+  {
+   "kind": "sms",
+   "fields": {
+    "phone": "",
+    "message": ""
+   },
+   "payload": "SMSTO::",
+   "describe": "Text message"
+  },
+  {
+   "kind": "sms",
+   "fields": {
+    "message": "line1\nline2"
+   },
+   "payload": "SMSTO::line1\nline2",
+   "describe": "Text message"
+  },
+  {
+   "kind": "sms",
+   "fields": {},
+   "payload": "SMSTO::",
+   "describe": "Text message"
+  },
+  {
+   "kind": "wifi",
+   "fields": {
+    "ssid": "Home Wi-Fi",
+    "password": "",
+    "security": "WPA"
+   },
+   "payload": "WIFI:T:WPA;S:Home Wi-Fi;P:;;",
+   "describe": "Wi-Fi network “Home Wi-Fi”"
+  },
+  {
+   "kind": "wifi",
+   "fields": {
+    "ssid": "My;Net,work:\"5G\"\\",
+    "password": "p@ss;w,o:r\"d\\",
+    "security": "WPA",
+    "hidden": "true"
+   },
+   "payload": "WIFI:T:WPA;S:My\\;Net\\,work\\:\\\"5G\\\"\\\\;P:p@ss\\;w\\,o\\:r\\\"d\\\\;H:true;;",
+   "describe": "Wi-Fi network “My;Net,work:\"5G\"\\”"
+  },
+  {
+   "kind": "wifi",
+   "fields": {
+    "ssid": "Cafe",
+    "password": "ignored",
+    "security": "nopass"
+   },
+   "payload": "WIFI:T:nopass;S:Cafe;;",
+   "describe": "Wi-Fi network “Cafe”"
+  },
+  {
+   "kind": "wifi",
+   "fields": {
+    "ssid": "Old",
+    "password": "12345",
+    "security": "WEP",
+    "hidden": "false"
+   },
+   "payload": "WIFI:T:WEP;S:Old;P:12345;;",
+   "describe": "Wi-Fi network “Old”"
+  },
+  {
+   "kind": "wifi",
+   "fields": {
+    "ssid": "x",
+    "password": "y",
+    "security": ""
+   },
+   "payload": "WIFI:T:WPA;S:x;P:y;;",
+   "describe": "Wi-Fi network “x”"
+  },
+  {
+   "kind": "wifi",
+   "fields": {
+    "ssid": "Café ☕",
+    "password": "пароль",
+    "security": "WPA"
+   },
+   "payload": "WIFI:T:WPA;S:Café ☕;P:пароль;;",
+   "describe": "Wi-Fi network “Café ☕”"
+  },
+  {
+   "kind": "wifi",
+   "fields": {
+    "ssid": "Upper",
+    "password": "z",
+    "security": "WPA",
+    "hidden": "TRUE"
+   },
+   "payload": "WIFI:T:WPA;S:Upper;P:z;;",
+   "describe": "Wi-Fi network “Upper”"
+  },
+  {
+   "kind": "wifi",
+   "fields": {},
+   "payload": "WIFI:T:WPA;S:;P:;;",
+   "describe": "Wi-Fi network"
+  },
+  {
+   "kind": "vcard",
+   "fields": {
+    "url": "https://example.com",
+    "text": "Everything runs in your browser.",
+    "ssid": "Home Wi-Fi",
+    "password": "",
+    "security": "WPA",
+    "first": "Ada",
+    "last": "Lovelace",
+    "lat": "51.5007",
+    "lng": "-0.1246",
+    "phone": "+1 415 555 0100"
+   },
+   "payload": "BEGIN:VCARD\nVERSION:3.0\nN:Lovelace;Ada;;;\nFN:Ada Lovelace\nTEL;TYPE=CELL:+1 415 555 0100\nURL:https://example.com\nEND:VCARD",
+   "describe": "Contact card"
+  },
+  {
+   "kind": "vcard",
+   "fields": {
+    "first": "Ada"
+   },
+   "payload": "BEGIN:VCARD\nVERSION:3.0\nN:;Ada;;;\nFN:Ada\nEND:VCARD",
+   "describe": "Contact card"
+  },
+  {
+   "kind": "vcard",
+   "fields": {
+    "last": "Lovelace"
+   },
+   "payload": "BEGIN:VCARD\nVERSION:3.0\nN:Lovelace;;;;\nFN:Lovelace\nEND:VCARD",
+   "describe": "Contact card"
+  },
+  {
+   "kind": "vcard",
+   "fields": {},
+   "payload": "BEGIN:VCARD\nVERSION:3.0\nN:;;;;\nFN:\nEND:VCARD",
+   "describe": "Contact card"
+  },
+  {
+   "kind": "vcard",
+   "fields": {
+    "first": "Jean;Luc",
+    "last": "Picard, Jr.",
+    "org": "Starfleet: \"Enterprise\"",
+    "title": "Captain\\Cmdr",
+    "phone": "+1;555",
+    "email": "jl@x.y",
+    "url": "https://x.y/?a=1;b=2"
+   },
+   "payload": "BEGIN:VCARD\nVERSION:3.0\nN:Picard\\, Jr.;Jean\\;Luc;;;\nFN:Jean\\;Luc Picard\\, Jr.\nORG:Starfleet\\: \\\"Enterprise\\\"\nTITLE:Captain\\\\Cmdr\nTEL;TYPE=CELL:+1;555\nEMAIL:jl@x.y\nURL:https://x.y/?a=1;b=2\nEND:VCARD",
+   "describe": "Contact card"
+  },
+  {
+   "kind": "vcard",
+   "fields": {
+    "first": "",
+    "last": "",
+    "org": "",
+    "title": "",
+    "phone": "",
+    "email": "",
+    "url": ""
+   },
+   "payload": "BEGIN:VCARD\nVERSION:3.0\nN:;;;;\nFN:\nEND:VCARD",
+   "describe": "Contact card"
+  },
+  {
+   "kind": "vcard",
+   "fields": {
+    "first": "Zoë",
+    "last": "Ångström",
+    "org": "Café Ltd.",
+    "title": "Chef 👩‍🍳"
+   },
+   "payload": "BEGIN:VCARD\nVERSION:3.0\nN:Ångström;Zoë;;;\nFN:Zoë Ångström\nORG:Café Ltd.\nTITLE:Chef 👩‍🍳\nEND:VCARD",
+   "describe": "Contact card"
+  },
+  {
+   "kind": "vcard",
+   "fields": {
+    "first": "  Spaced  ",
+    "last": " Name ",
+    "phone": " 123 "
+   },
+   "payload": "BEGIN:VCARD\nVERSION:3.0\nN: Name ;  Spaced  ;;;\nFN:  Spaced    Name \nTEL;TYPE=CELL: 123 \nEND:VCARD",
+   "describe": "Contact card"
+  },
+  {
+   "kind": "geo",
+   "fields": {
+    "lat": "51.5007",
+    "lng": "-0.1246"
+   },
+   "payload": "geo:51.5007,-0.1246",
+   "describe": "Location"
+  },
+  {
+   "kind": "geo",
+   "fields": {},
+   "payload": "geo:0,0",
+   "describe": "Location"
+  },
+  {
+   "kind": "geo",
+   "fields": {
+    "lat": "",
+    "lng": ""
+   },
+   "payload": "geo:,",
+   "describe": "Location"
+  },
+  {
+   "kind": "geo",
+   "fields": {
+    "lat": " 1 ",
+    "lng": "abc"
+   },
+   "payload": "geo: 1 ,abc",
+   "describe": "Location"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Static shortcut: search. The four favourite tools are added at runtime as dynamic shortcuts. -->
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="search"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_utilities"
+        android:shortcutShortLabel="@string/shortcut_search">
+        <intent
+            android:action="app.pocketkit.OPEN_TOOL"
+            android:targetPackage="app.pocketkit"
+            android:targetClass="app.pocketkit.android.MainActivity">
+            <extra android:name="search" android:value="true" />
+        </intent>
+    </shortcut>
+    <share-target android:targetClass="app.pocketkit.android.MainActivity">
+        <data android:mimeType="text/plain" />
+        <data android:mimeType="text/csv" />
+        <data android:mimeType="application/json" />
+        <data android:mimeType="image/*" />
+        <category android:name="app.pocketkit.category.SHARE_TOOL" />
+    </share-target>
+</shortcuts>

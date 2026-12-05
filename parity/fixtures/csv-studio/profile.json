@@ -1,0 +1,2994 @@
+[
+ {
+  "name": "simple",
+  "header": true,
+  "profile": {
+   "rowCount": 4,
+   "columnCount": 3,
+   "columns": [
+    {
+     "index": 0,
+     "name": "name",
+     "type": "text",
+     "missing": 0,
+     "unique": 4
+    },
+    {
+     "index": 1,
+     "name": "age",
+     "type": "integer",
+     "missing": 1,
+     "unique": 3
+    },
+    {
+     "index": 2,
+     "name": "city",
+     "type": "text",
+     "missing": 0,
+     "unique": 3
+    }
+   ],
+   "missingCells": 1,
+   "missingRatio": "0.08333333333333333",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "simple",
+  "header": false,
+  "profile": {
+   "rowCount": 5,
+   "columnCount": 3,
+   "columns": [
+    {
+     "index": 0,
+     "name": "Column 1",
+     "type": "text",
+     "missing": 0,
+     "unique": 5
+    },
+    {
+     "index": 1,
+     "name": "Column 2",
+     "type": "text",
+     "missing": 1,
+     "unique": 4
+    },
+    {
+     "index": 2,
+     "name": "Column 3",
+     "type": "text",
+     "missing": 0,
+     "unique": 4
+    }
+   ],
+   "missingCells": 1,
+   "missingRatio": "0.06666666666666667",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "quoted",
+  "header": true,
+  "profile": {
+   "rowCount": 5,
+   "columnCount": 3,
+   "columns": [
+    {
+     "index": 0,
+     "name": "id",
+     "type": "integer",
+     "missing": 0,
+     "unique": 5
+    },
+    {
+     "index": 1,
+     "name": "comment",
+     "type": "text",
+     "missing": 0,
+     "unique": 5
+    },
+    {
+     "index": 2,
+     "name": "amount",
+     "type": "integer",
+     "missing": 0,
+     "unique": 5
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "quoted",
+  "header": false,
+  "profile": {
+   "rowCount": 6,
+   "columnCount": 3,
+   "columns": [
+    {
+     "index": 0,
+     "name": "Column 1",
+     "type": "text",
+     "missing": 0,
+     "unique": 6
+    },
+    {
+     "index": 1,
+     "name": "Column 2",
+     "type": "text",
+     "missing": 0,
+     "unique": 6
+    },
+    {
+     "index": 2,
+     "name": "Column 3",
+     "type": "text",
+     "missing": 0,
+     "unique": 6
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "semicolon",
+  "header": true,
+  "profile": {
+   "rowCount": 4,
+   "columnCount": 3,
+   "columns": [
+    {
+     "index": 0,
+     "name": "Name",
+     "type": "text",
+     "missing": 0,
+     "unique": 3
+    },
+    {
+     "index": 1,
+     "name": "Preis",
+     "type": "text",
+     "missing": 0,
+     "unique": 3
+    },
+    {
+     "index": 2,
+     "name": "Datum",
+     "type": "date",
+     "missing": 0,
+     "unique": 3
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 1,
+   "delimiter": ";"
+  }
+ },
+ {
+  "name": "semicolon",
+  "header": false,
+  "profile": {
+   "rowCount": 5,
+   "columnCount": 3,
+   "columns": [
+    {
+     "index": 0,
+     "name": "Column 1",
+     "type": "text",
+     "missing": 0,
+     "unique": 4
+    },
+    {
+     "index": 1,
+     "name": "Column 2",
+     "type": "text",
+     "missing": 0,
+     "unique": 4
+    },
+    {
+     "index": 2,
+     "name": "Column 3",
+     "type": "text",
+     "missing": 0,
+     "unique": 4
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 1,
+   "delimiter": ";"
+  }
+ },
+ {
+  "name": "tab",
+  "header": true,
+  "profile": {
+   "rowCount": 3,
+   "columnCount": 3,
+   "columns": [
+    {
+     "index": 0,
+     "name": "city",
+     "type": "text",
+     "missing": 0,
+     "unique": 3
+    },
+    {
+     "index": 1,
+     "name": "population",
+     "type": "integer",
+     "missing": 0,
+     "unique": 3
+    },
+    {
+     "index": 2,
+     "name": "country",
+     "type": "text",
+     "missing": 0,
+     "unique": 3
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": "\t"
+  }
+ },
+ {
+  "name": "tab",
+  "header": false,
+  "profile": {
+   "rowCount": 4,
+   "columnCount": 3,
+   "columns": [
+    {
+     "index": 0,
+     "name": "Column 1",
+     "type": "text",
+     "missing": 0,
+     "unique": 4
+    },
+    {
+     "index": 1,
+     "name": "Column 2",
+     "type": "text",
+     "missing": 0,
+     "unique": 4
+    },
+    {
+     "index": 2,
+     "name": "Column 3",
+     "type": "text",
+     "missing": 0,
+     "unique": 4
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": "\t"
+  }
+ },
+ {
+  "name": "pipe",
+  "header": true,
+  "profile": {
+   "rowCount": 3,
+   "columnCount": 3,
+   "columns": [
+    {
+     "index": 0,
+     "name": "a",
+     "type": "integer",
+     "missing": 0,
+     "unique": 3
+    },
+    {
+     "index": 1,
+     "name": "b",
+     "type": "integer",
+     "missing": 0,
+     "unique": 3
+    },
+    {
+     "index": 2,
+     "name": "c",
+     "type": "integer",
+     "missing": 0,
+     "unique": 3
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": "|"
+  }
+ },
+ {
+  "name": "pipe",
+  "header": false,
+  "profile": {
+   "rowCount": 4,
+   "columnCount": 3,
+   "columns": [
+    {
+     "index": 0,
+     "name": "Column 1",
+     "type": "text",
+     "missing": 0,
+     "unique": 4
+    },
+    {
+     "index": 1,
+     "name": "Column 2",
+     "type": "text",
+     "missing": 0,
+     "unique": 4
+    },
+    {
+     "index": 2,
+     "name": "Column 3",
+     "type": "text",
+     "missing": 0,
+     "unique": 4
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": "|"
+  }
+ },
+ {
+  "name": "bom",
+  "header": true,
+  "profile": {
+   "rowCount": 2,
+   "columnCount": 2,
+   "columns": [
+    {
+     "index": 0,
+     "name": "colA",
+     "type": "text",
+     "missing": 0,
+     "unique": 2
+    },
+    {
+     "index": 1,
+     "name": "colB",
+     "type": "integer",
+     "missing": 0,
+     "unique": 2
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "bom",
+  "header": false,
+  "profile": {
+   "rowCount": 3,
+   "columnCount": 2,
+   "columns": [
+    {
+     "index": 0,
+     "name": "Column 1",
+     "type": "text",
+     "missing": 0,
+     "unique": 3
+    },
+    {
+     "index": 1,
+     "name": "Column 2",
+     "type": "text",
+     "missing": 0,
+     "unique": 3
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "doubleBom",
+  "header": true,
+  "profile": {
+   "rowCount": 1,
+   "columnCount": 2,
+   "columns": [
+    {
+     "index": 0,
+     "name": "colA",
+     "type": "text",
+     "missing": 0,
+     "unique": 1
+    },
+    {
+     "index": 1,
+     "name": "colB",
+     "type": "integer",
+     "missing": 0,
+     "unique": 1
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "doubleBom",
+  "header": false,
+  "profile": {
+   "rowCount": 2,
+   "columnCount": 2,
+   "columns": [
+    {
+     "index": 0,
+     "name": "Column 1",
+     "type": "text",
+     "missing": 0,
+     "unique": 2
+    },
+    {
+     "index": 1,
+     "name": "Column 2",
+     "type": "text",
+     "missing": 0,
+     "unique": 2
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "crlf",
+  "header": true,
+  "profile": {
+   "rowCount": 3,
+   "columnCount": 2,
+   "columns": [
+    {
+     "index": 0,
+     "name": "h1",
+     "type": "text",
+     "missing": 0,
+     "unique": 3
+    },
+    {
+     "index": 1,
+     "name": "h2",
+     "type": "integer",
+     "missing": 0,
+     "unique": 3
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "crlf",
+  "header": false,
+  "profile": {
+   "rowCount": 4,
+   "columnCount": 2,
+   "columns": [
+    {
+     "index": 0,
+     "name": "Column 1",
+     "type": "text",
+     "missing": 0,
+     "unique": 4
+    },
+    {
+     "index": 1,
+     "name": "Column 2",
+     "type": "text",
+     "missing": 0,
+     "unique": 4
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "cr",
+  "header": true,
+  "profile": {
+   "rowCount": 2,
+   "columnCount": 2,
+   "columns": [
+    {
+     "index": 0,
+     "name": "h1",
+     "type": "text",
+     "missing": 0,
+     "unique": 2
+    },
+    {
+     "index": 1,
+     "name": "h2",
+     "type": "integer",
+     "missing": 0,
+     "unique": 2
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "cr",
+  "header": false,
+  "profile": {
+   "rowCount": 3,
+   "columnCount": 2,
+   "columns": [
+    {
+     "index": 0,
+     "name": "Column 1",
+     "type": "text",
+     "missing": 0,
+     "unique": 3
+    },
+    {
+     "index": 1,
+     "name": "Column 2",
+     "type": "text",
+     "missing": 0,
+     "unique": 3
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "mixedNewlines",
+  "header": true,
+  "profile": {
+   "rowCount": 2,
+   "columnCount": 3,
+   "columns": [
+    {
+     "index": 0,
+     "name": "a",
+     "type": "integer",
+     "missing": 0,
+     "unique": 2
+    },
+    {
+     "index": 1,
+     "name": "b",
+     "type": "text",
+     "missing": 0,
+     "unique": 2
+    },
+    {
+     "index": 2,
+     "name": "Column 3",
+     "type": "integer",
+     "missing": 1,
+     "unique": 1
+    }
+   ],
+   "missingCells": 1,
+   "missingRatio": "0.16666666666666666",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "mixedNewlines",
+  "header": false,
+  "profile": {
+   "rowCount": 3,
+   "columnCount": 3,
+   "columns": [
+    {
+     "index": 0,
+     "name": "Column 1",
+     "type": "text",
+     "missing": 0,
+     "unique": 3
+    },
+    {
+     "index": 1,
+     "name": "Column 2",
+     "type": "text",
+     "missing": 0,
+     "unique": 3
+    },
+    {
+     "index": 2,
+     "name": "Column 3",
+     "type": "integer",
+     "missing": 2,
+     "unique": 1
+    }
+   ],
+   "missingCells": 2,
+   "missingRatio": "0.2222222222222222",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "quotedCrlf",
+  "header": true,
+  "profile": {
+   "rowCount": 2,
+   "columnCount": 2,
+   "columns": [
+    {
+     "index": 0,
+     "name": "x",
+     "type": "text",
+     "missing": 0,
+     "unique": 2
+    },
+    {
+     "index": 1,
+     "name": "y",
+     "type": "integer",
+     "missing": 0,
+     "unique": 2
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "quotedCrlf",
+  "header": false,
+  "profile": {
+   "rowCount": 3,
+   "columnCount": 2,
+   "columns": [
+    {
+     "index": 0,
+     "name": "Column 1",
+     "type": "text",
+     "missing": 0,
+     "unique": 3
+    },
+    {
+     "index": 1,
+     "name": "Column 2",
+     "type": "text",
+     "missing": 0,
+     "unique": 3
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "ragged",
+  "header": true,
+  "profile": {
+   "rowCount": 4,
+   "columnCount": 4,
+   "columns": [
+    {
+     "index": 0,
+     "name": "a",
+     "type": "integer",
+     "missing": 0,
+     "unique": 4
+    },
+    {
+     "index": 1,
+     "name": "b",
+     "type": "integer",
+     "missing": 1,
+     "unique": 3
+    },
+    {
+     "index": 2,
+     "name": "c",
+     "type": "integer",
+     "missing": 2,
+     "unique": 2
+    },
+    {
+     "index": 3,
+     "name": "Column 4",
+     "type": "integer",
+     "missing": 3,
+     "unique": 1
+    }
+   ],
+   "missingCells": 6,
+   "missingRatio": "0.375",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "ragged",
+  "header": false,
+  "profile": {
+   "rowCount": 5,
+   "columnCount": 4,
+   "columns": [
+    {
+     "index": 0,
+     "name": "Column 1",
+     "type": "text",
+     "missing": 0,
+     "unique": 5
+    },
+    {
+     "index": 1,
+     "name": "Column 2",
+     "type": "text",
+     "missing": 1,
+     "unique": 4
+    },
+    {
+     "index": 2,
+     "name": "Column 3",
+     "type": "text",
+     "missing": 2,
+     "unique": 3
+    },
+    {
+     "index": 3,
+     "name": "Column 4",
+     "type": "integer",
+     "missing": 4,
+     "unique": 1
+    }
+   ],
+   "missingCells": 7,
+   "missingRatio": "0.35",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "ragged1",
+  "header": true,
+  "profile": {
+   "rowCount": 2,
+   "columnCount": 3,
+   "columns": [
+    {
+     "index": 0,
+     "name": "a",
+     "type": "integer",
+     "missing": 0,
+     "unique": 2
+    },
+    {
+     "index": 1,
+     "name": "b",
+     "type": "integer",
+     "missing": 0,
+     "unique": 2
+    },
+    {
+     "index": 2,
+     "name": "Column 3",
+     "type": "integer",
+     "missing": 1,
+     "unique": 1
+    }
+   ],
+   "missingCells": 1,
+   "missingRatio": "0.16666666666666666",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "ragged1",
+  "header": false,
+  "profile": {
+   "rowCount": 3,
+   "columnCount": 3,
+   "columns": [
+    {
+     "index": 0,
+     "name": "Column 1",
+     "type": "text",
+     "missing": 0,
+     "unique": 3
+    },
+    {
+     "index": 1,
+     "name": "Column 2",
+     "type": "text",
+     "missing": 0,
+     "unique": 3
+    },
+    {
+     "index": 2,
+     "name": "Column 3",
+     "type": "integer",
+     "missing": 2,
+     "unique": 1
+    }
+   ],
+   "missingCells": 2,
+   "missingRatio": "0.2222222222222222",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "missing",
+  "header": true,
+  "profile": {
+   "rowCount": 6,
+   "columnCount": 3,
+   "columns": [
+    {
+     "index": 0,
+     "name": "k",
+     "type": "text",
+     "missing": 0,
+     "unique": 6
+    },
+    {
+     "index": 1,
+     "name": "v",
+     "type": "integer",
+     "missing": 5,
+     "unique": 1
+    },
+    {
+     "index": 2,
+     "name": "w",
+     "type": "text",
+     "missing": 2,
+     "unique": 4
+    }
+   ],
+   "missingCells": 7,
+   "missingRatio": "0.3888888888888889",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "missing",
+  "header": false,
+  "profile": {
+   "rowCount": 7,
+   "columnCount": 3,
+   "columns": [
+    {
+     "index": 0,
+     "name": "Column 1",
+     "type": "text",
+     "missing": 0,
+     "unique": 7
+    },
+    {
+     "index": 1,
+     "name": "Column 2",
+     "type": "text",
+     "missing": 5,
+     "unique": 2
+    },
+    {
+     "index": 2,
+     "name": "Column 3",
+     "type": "text",
+     "missing": 2,
+     "unique": 5
+    }
+   ],
+   "missingCells": 7,
+   "missingRatio": "0.3333333333333333",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "numbers",
+  "header": true,
+  "profile": {
+   "rowCount": 5,
+   "columnCount": 6,
+   "columns": [
+    {
+     "index": 0,
+     "name": "int",
+     "type": "integer",
+     "missing": 0,
+     "unique": 5
+    },
+    {
+     "index": 1,
+     "name": "dec",
+     "type": "text",
+     "missing": 0,
+     "unique": 5
+    },
+    {
+     "index": 2,
+     "name": "thou",
+     "type": "text",
+     "missing": 0,
+     "unique": 5
+    },
+    {
+     "index": 3,
+     "name": "sci",
+     "type": "text",
+     "missing": 0,
+     "unique": 5
+    },
+    {
+     "index": 4,
+     "name": "mixed",
+     "type": "text",
+     "missing": 0,
+     "unique": 5
+    },
+    {
+     "index": 5,
+     "name": "neg",
+     "type": "text",
+     "missing": 0,
+     "unique": 5
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "numbers",
+  "header": false,
+  "profile": {
+   "rowCount": 6,
+   "columnCount": 6,
+   "columns": [
+    {
+     "index": 0,
+     "name": "Column 1",
+     "type": "text",
+     "missing": 0,
+     "unique": 6
+    },
+    {
+     "index": 1,
+     "name": "Column 2",
+     "type": "text",
+     "missing": 0,
+     "unique": 6
+    },
+    {
+     "index": 2,
+     "name": "Column 3",
+     "type": "text",
+     "missing": 0,
+     "unique": 6
+    },
+    {
+     "index": 3,
+     "name": "Column 4",
+     "type": "text",
+     "missing": 0,
+     "unique": 6
+    },
+    {
+     "index": 4,
+     "name": "Column 5",
+     "type": "text",
+     "missing": 0,
+     "unique": 6
+    },
+    {
+     "index": 5,
+     "name": "Column 6",
+     "type": "text",
+     "missing": 0,
+     "unique": 6
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "dates",
+  "header": true,
+  "profile": {
+   "rowCount": 4,
+   "columnCount": 6,
+   "columns": [
+    {
+     "index": 0,
+     "name": "iso",
+     "type": "date",
+     "missing": 0,
+     "unique": 4
+    },
+    {
+     "index": 1,
+     "name": "dt",
+     "type": "date",
+     "missing": 0,
+     "unique": 4
+    },
+    {
+     "index": 2,
+     "name": "us",
+     "type": "text",
+     "missing": 0,
+     "unique": 4
+    },
+    {
+     "index": 3,
+     "name": "eu",
+     "type": "text",
+     "missing": 0,
+     "unique": 4
+    },
+    {
+     "index": 4,
+     "name": "dots",
+     "type": "text",
+     "missing": 0,
+     "unique": 4
+    },
+    {
+     "index": 5,
+     "name": "bad",
+     "type": "text",
+     "missing": 0,
+     "unique": 4
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "dates",
+  "header": false,
+  "profile": {
+   "rowCount": 5,
+   "columnCount": 6,
+   "columns": [
+    {
+     "index": 0,
+     "name": "Column 1",
+     "type": "text",
+     "missing": 0,
+     "unique": 5
+    },
+    {
+     "index": 1,
+     "name": "Column 2",
+     "type": "text",
+     "missing": 0,
+     "unique": 5
+    },
+    {
+     "index": 2,
+     "name": "Column 3",
+     "type": "text",
+     "missing": 0,
+     "unique": 5
+    },
+    {
+     "index": 3,
+     "name": "Column 4",
+     "type": "text",
+     "missing": 0,
+     "unique": 5
+    },
+    {
+     "index": 4,
+     "name": "Column 5",
+     "type": "text",
+     "missing": 0,
+     "unique": 5
+    },
+    {
+     "index": 5,
+     "name": "Column 6",
+     "type": "text",
+     "missing": 0,
+     "unique": 5
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "booleans",
+  "header": true,
+  "profile": {
+   "rowCount": 4,
+   "columnCount": 4,
+   "columns": [
+    {
+     "index": 0,
+     "name": "flag",
+     "type": "boolean",
+     "missing": 0,
+     "unique": 4
+    },
+    {
+     "index": 1,
+     "name": "yn",
+     "type": "boolean",
+     "missing": 0,
+     "unique": 4
+    },
+    {
+     "index": 2,
+     "name": "tf",
+     "type": "boolean",
+     "missing": 0,
+     "unique": 4
+    },
+    {
+     "index": 3,
+     "name": "mix",
+     "type": "text",
+     "missing": 0,
+     "unique": 4
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "booleans",
+  "header": false,
+  "profile": {
+   "rowCount": 5,
+   "columnCount": 4,
+   "columns": [
+    {
+     "index": 0,
+     "name": "Column 1",
+     "type": "text",
+     "missing": 0,
+     "unique": 5
+    },
+    {
+     "index": 1,
+     "name": "Column 2",
+     "type": "text",
+     "missing": 0,
+     "unique": 5
+    },
+    {
+     "index": 2,
+     "name": "Column 3",
+     "type": "text",
+     "missing": 0,
+     "unique": 5
+    },
+    {
+     "index": 3,
+     "name": "Column 4",
+     "type": "text",
+     "missing": 0,
+     "unique": 5
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "dupHeaders",
+  "header": true,
+  "profile": {
+   "rowCount": 1,
+   "columnCount": 6,
+   "columns": [
+    {
+     "index": 0,
+     "name": "name",
+     "type": "text",
+     "missing": 0,
+     "unique": 1
+    },
+    {
+     "index": 1,
+     "name": "name (2)",
+     "type": "text",
+     "missing": 0,
+     "unique": 1
+    },
+    {
+     "index": 2,
+     "name": "Column 3",
+     "type": "text",
+     "missing": 0,
+     "unique": 1
+    },
+    {
+     "index": 3,
+     "name": "name (3)",
+     "type": "text",
+     "missing": 0,
+     "unique": 1
+    },
+    {
+     "index": 4,
+     "name": "Column 5",
+     "type": "text",
+     "missing": 0,
+     "unique": 1
+    },
+    {
+     "index": 5,
+     "name": "value",
+     "type": "boolean",
+     "missing": 0,
+     "unique": 1
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "dupHeaders",
+  "header": false,
+  "profile": {
+   "rowCount": 2,
+   "columnCount": 6,
+   "columns": [
+    {
+     "index": 0,
+     "name": "Column 1",
+     "type": "text",
+     "missing": 0,
+     "unique": 2
+    },
+    {
+     "index": 1,
+     "name": "Column 2",
+     "type": "text",
+     "missing": 0,
+     "unique": 2
+    },
+    {
+     "index": 2,
+     "name": "Column 3",
+     "type": "text",
+     "missing": 1,
+     "unique": 1
+    },
+    {
+     "index": 3,
+     "name": "Column 4",
+     "type": "text",
+     "missing": 0,
+     "unique": 2
+    },
+    {
+     "index": 4,
+     "name": "Column 5",
+     "type": "text",
+     "missing": 0,
+     "unique": 2
+    },
+    {
+     "index": 5,
+     "name": "Column 6",
+     "type": "text",
+     "missing": 0,
+     "unique": 2
+    }
+   ],
+   "missingCells": 1,
+   "missingRatio": "0.08333333333333333",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "dupHeaders2",
+  "header": true,
+  "profile": {
+   "rowCount": 1,
+   "columnCount": 3,
+   "columns": [
+    {
+     "index": 0,
+     "name": "x",
+     "type": "integer",
+     "missing": 0,
+     "unique": 1
+    },
+    {
+     "index": 1,
+     "name": "x (2)",
+     "type": "integer",
+     "missing": 0,
+     "unique": 1
+    },
+    {
+     "index": 2,
+     "name": "x (2)",
+     "type": "integer",
+     "missing": 0,
+     "unique": 1
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "dupHeaders2",
+  "header": false,
+  "profile": {
+   "rowCount": 2,
+   "columnCount": 3,
+   "columns": [
+    {
+     "index": 0,
+     "name": "Column 1",
+     "type": "text",
+     "missing": 0,
+     "unique": 2
+    },
+    {
+     "index": 1,
+     "name": "Column 2",
+     "type": "text",
+     "missing": 0,
+     "unique": 2
+    },
+    {
+     "index": 2,
+     "name": "Column 3",
+     "type": "text",
+     "missing": 0,
+     "unique": 2
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "singleColumn",
+  "header": true,
+  "profile": {
+   "rowCount": 3,
+   "columnCount": 1,
+   "columns": [
+    {
+     "index": 0,
+     "name": "word",
+     "type": "text",
+     "missing": 0,
+     "unique": 3
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "singleColumn",
+  "header": false,
+  "profile": {
+   "rowCount": 4,
+   "columnCount": 1,
+   "columns": [
+    {
+     "index": 0,
+     "name": "Column 1",
+     "type": "text",
+     "missing": 0,
+     "unique": 4
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "headerOnly",
+  "header": true,
+  "profile": {
+   "rowCount": 0,
+   "columnCount": 3,
+   "columns": [
+    {
+     "index": 0,
+     "name": "a",
+     "type": "empty",
+     "missing": 0,
+     "unique": 0
+    },
+    {
+     "index": 1,
+     "name": "b",
+     "type": "empty",
+     "missing": 0,
+     "unique": 0
+    },
+    {
+     "index": 2,
+     "name": "c",
+     "type": "empty",
+     "missing": 0,
+     "unique": 0
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "headerOnly",
+  "header": false,
+  "profile": {
+   "rowCount": 1,
+   "columnCount": 3,
+   "columns": [
+    {
+     "index": 0,
+     "name": "Column 1",
+     "type": "text",
+     "missing": 0,
+     "unique": 1
+    },
+    {
+     "index": 1,
+     "name": "Column 2",
+     "type": "text",
+     "missing": 0,
+     "unique": 1
+    },
+    {
+     "index": 2,
+     "name": "Column 3",
+     "type": "text",
+     "missing": 0,
+     "unique": 1
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "empty",
+  "header": true,
+  "profile": {
+   "rowCount": 0,
+   "columnCount": 0,
+   "columns": [],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "empty",
+  "header": false,
+  "profile": {
+   "rowCount": 0,
+   "columnCount": 0,
+   "columns": [],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "whitespaceOnly",
+  "header": true,
+  "profile": {
+   "rowCount": 0,
+   "columnCount": 0,
+   "columns": [],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "whitespaceOnly",
+  "header": false,
+  "profile": {
+   "rowCount": 0,
+   "columnCount": 0,
+   "columns": [],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "onlyDelims",
+  "header": true,
+  "profile": {
+   "rowCount": 1,
+   "columnCount": 2,
+   "columns": [
+    {
+     "index": 0,
+     "name": "a",
+     "type": "integer",
+     "missing": 0,
+     "unique": 1
+    },
+    {
+     "index": 1,
+     "name": "b",
+     "type": "integer",
+     "missing": 0,
+     "unique": 1
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "onlyDelims",
+  "header": false,
+  "profile": {
+   "rowCount": 2,
+   "columnCount": 2,
+   "columns": [
+    {
+     "index": 0,
+     "name": "Column 1",
+     "type": "text",
+     "missing": 0,
+     "unique": 2
+    },
+    {
+     "index": 1,
+     "name": "Column 2",
+     "type": "text",
+     "missing": 0,
+     "unique": 2
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "blankLines",
+  "header": true,
+  "profile": {
+   "rowCount": 2,
+   "columnCount": 2,
+   "columns": [
+    {
+     "index": 0,
+     "name": "a",
+     "type": "integer",
+     "missing": 0,
+     "unique": 2
+    },
+    {
+     "index": 1,
+     "name": "b",
+     "type": "integer",
+     "missing": 0,
+     "unique": 2
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "blankLines",
+  "header": false,
+  "profile": {
+   "rowCount": 3,
+   "columnCount": 2,
+   "columns": [
+    {
+     "index": 0,
+     "name": "Column 1",
+     "type": "text",
+     "missing": 0,
+     "unique": 3
+    },
+    {
+     "index": 1,
+     "name": "Column 2",
+     "type": "text",
+     "missing": 0,
+     "unique": 3
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "unterminated",
+  "header": true,
+  "profile": {
+   "rowCount": 1,
+   "columnCount": 2,
+   "columns": [
+    {
+     "index": 0,
+     "name": "a",
+     "type": "integer",
+     "missing": 0,
+     "unique": 1
+    },
+    {
+     "index": 1,
+     "name": "b",
+     "type": "text",
+     "missing": 0,
+     "unique": 1
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "unterminated",
+  "header": false,
+  "profile": {
+   "rowCount": 2,
+   "columnCount": 2,
+   "columns": [
+    {
+     "index": 0,
+     "name": "Column 1",
+     "type": "text",
+     "missing": 0,
+     "unique": 2
+    },
+    {
+     "index": 1,
+     "name": "Column 2",
+     "type": "text",
+     "missing": 0,
+     "unique": 2
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "malformed",
+  "header": true,
+  "profile": {
+   "rowCount": 3,
+   "columnCount": 2,
+   "columns": [
+    {
+     "index": 0,
+     "name": "a",
+     "type": "text",
+     "missing": 0,
+     "unique": 3
+    },
+    {
+     "index": 1,
+     "name": "b",
+     "type": "integer",
+     "missing": 1,
+     "unique": 2
+    }
+   ],
+   "missingCells": 1,
+   "missingRatio": "0.16666666666666666",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "malformed",
+  "header": false,
+  "profile": {
+   "rowCount": 4,
+   "columnCount": 2,
+   "columns": [
+    {
+     "index": 0,
+     "name": "Column 1",
+     "type": "text",
+     "missing": 0,
+     "unique": 4
+    },
+    {
+     "index": 1,
+     "name": "Column 2",
+     "type": "text",
+     "missing": 1,
+     "unique": 3
+    }
+   ],
+   "missingCells": 1,
+   "missingRatio": "0.125",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "quoteEnd",
+  "header": true,
+  "profile": {
+   "rowCount": 1,
+   "columnCount": 2,
+   "columns": [
+    {
+     "index": 0,
+     "name": "a",
+     "type": "integer",
+     "missing": 0,
+     "unique": 1
+    },
+    {
+     "index": 1,
+     "name": "b",
+     "type": "text",
+     "missing": 0,
+     "unique": 1
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "quoteEnd",
+  "header": false,
+  "profile": {
+   "rowCount": 2,
+   "columnCount": 2,
+   "columns": [
+    {
+     "index": 0,
+     "name": "Column 1",
+     "type": "text",
+     "missing": 0,
+     "unique": 2
+    },
+    {
+     "index": 1,
+     "name": "Column 2",
+     "type": "text",
+     "missing": 0,
+     "unique": 2
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "noTrailingNewline",
+  "header": true,
+  "profile": {
+   "rowCount": 2,
+   "columnCount": 2,
+   "columns": [
+    {
+     "index": 0,
+     "name": "a",
+     "type": "integer",
+     "missing": 0,
+     "unique": 2
+    },
+    {
+     "index": 1,
+     "name": "b",
+     "type": "integer",
+     "missing": 0,
+     "unique": 2
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "noTrailingNewline",
+  "header": false,
+  "profile": {
+   "rowCount": 3,
+   "columnCount": 2,
+   "columns": [
+    {
+     "index": 0,
+     "name": "Column 1",
+     "type": "text",
+     "missing": 0,
+     "unique": 3
+    },
+    {
+     "index": 1,
+     "name": "Column 2",
+     "type": "text",
+     "missing": 0,
+     "unique": 3
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "unicode",
+  "header": true,
+  "profile": {
+   "rowCount": 3,
+   "columnCount": 3,
+   "columns": [
+    {
+     "index": 0,
+     "name": "名前",
+     "type": "text",
+     "missing": 0,
+     "unique": 3
+    },
+    {
+     "index": 1,
+     "name": "emoji",
+     "type": "text",
+     "missing": 0,
+     "unique": 3
+    },
+    {
+     "index": 2,
+     "name": "accent",
+     "type": "text",
+     "missing": 0,
+     "unique": 3
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "unicode",
+  "header": false,
+  "profile": {
+   "rowCount": 4,
+   "columnCount": 3,
+   "columns": [
+    {
+     "index": 0,
+     "name": "Column 1",
+     "type": "text",
+     "missing": 0,
+     "unique": 4
+    },
+    {
+     "index": 1,
+     "name": "Column 2",
+     "type": "text",
+     "missing": 0,
+     "unique": 4
+    },
+    {
+     "index": 2,
+     "name": "Column 3",
+     "type": "text",
+     "missing": 0,
+     "unique": 4
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "spaces",
+  "header": true,
+  "profile": {
+   "rowCount": 2,
+   "columnCount": 3,
+   "columns": [
+    {
+     "index": 0,
+     "name": "first",
+     "type": "text",
+     "missing": 0,
+     "unique": 2
+    },
+    {
+     "index": 1,
+     "name": "second",
+     "type": "text",
+     "missing": 0,
+     "unique": 2
+    },
+    {
+     "index": 2,
+     "name": "third",
+     "type": "text",
+     "missing": 0,
+     "unique": 2
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "spaces",
+  "header": false,
+  "profile": {
+   "rowCount": 3,
+   "columnCount": 3,
+   "columns": [
+    {
+     "index": 0,
+     "name": "Column 1",
+     "type": "text",
+     "missing": 0,
+     "unique": 3
+    },
+    {
+     "index": 1,
+     "name": "Column 2",
+     "type": "text",
+     "missing": 0,
+     "unique": 3
+    },
+    {
+     "index": 2,
+     "name": "Column 3",
+     "type": "text",
+     "missing": 0,
+     "unique": 3
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "dupRows",
+  "header": true,
+  "profile": {
+   "rowCount": 7,
+   "columnCount": 2,
+   "columns": [
+    {
+     "index": 0,
+     "name": "a",
+     "type": "integer",
+     "missing": 0,
+     "unique": 3
+    },
+    {
+     "index": 1,
+     "name": "b",
+     "type": "integer",
+     "missing": 0,
+     "unique": 4
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 3,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "dupRows",
+  "header": false,
+  "profile": {
+   "rowCount": 8,
+   "columnCount": 2,
+   "columns": [
+    {
+     "index": 0,
+     "name": "Column 1",
+     "type": "text",
+     "missing": 0,
+     "unique": 4
+    },
+    {
+     "index": 1,
+     "name": "Column 2",
+     "type": "text",
+     "missing": 0,
+     "unique": 5
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 3,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "typeThreshold",
+  "header": true,
+  "profile": {
+   "rowCount": 20,
+   "columnCount": 3,
+   "columns": [
+    {
+     "index": 0,
+     "name": "n90",
+     "type": "integer",
+     "missing": 0,
+     "unique": 19
+    },
+    {
+     "index": 1,
+     "name": "n80",
+     "type": "text",
+     "missing": 0,
+     "unique": 17
+    },
+    {
+     "index": 2,
+     "name": "b90",
+     "type": "boolean",
+     "missing": 0,
+     "unique": 2
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 1,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "typeThreshold",
+  "header": false,
+  "profile": {
+   "rowCount": 21,
+   "columnCount": 3,
+   "columns": [
+    {
+     "index": 0,
+     "name": "Column 1",
+     "type": "text",
+     "missing": 0,
+     "unique": 20
+    },
+    {
+     "index": 1,
+     "name": "Column 2",
+     "type": "text",
+     "missing": 0,
+     "unique": 18
+    },
+    {
+     "index": 2,
+     "name": "Column 3",
+     "type": "text",
+     "missing": 0,
+     "unique": 3
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 1,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "sales",
+  "header": true,
+  "profile": {
+   "rowCount": 266,
+   "columnCount": 10,
+   "columns": [
+    {
+     "index": 0,
+     "name": "id",
+     "type": "integer",
+     "missing": 0,
+     "unique": 260
+    },
+    {
+     "index": 1,
+     "name": "date",
+     "type": "date",
+     "missing": 0,
+     "unique": 219
+    },
+    {
+     "index": 2,
+     "name": "region",
+     "type": "text",
+     "missing": 0,
+     "unique": 12
+    },
+    {
+     "index": 3,
+     "name": "product",
+     "type": "text",
+     "missing": 0,
+     "unique": 40
+    },
+    {
+     "index": 4,
+     "name": "qty",
+     "type": "integer",
+     "missing": 0,
+     "unique": 43
+    },
+    {
+     "index": 5,
+     "name": "price",
+     "type": "number",
+     "missing": 0,
+     "unique": 259
+    },
+    {
+     "index": 6,
+     "name": "discount",
+     "type": "number",
+     "missing": 51,
+     "unique": 31
+    },
+    {
+     "index": 7,
+     "name": "active",
+     "type": "boolean",
+     "missing": 0,
+     "unique": 5
+    },
+    {
+     "index": 8,
+     "name": "note",
+     "type": "text",
+     "missing": 29,
+     "unique": 38
+    },
+    {
+     "index": 9,
+     "name": "revenue",
+     "type": "integer",
+     "missing": 0,
+     "unique": 82
+    }
+   ],
+   "missingCells": 80,
+   "missingRatio": "0.03007518796992481",
+   "duplicateRows": 6,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "sales",
+  "header": false,
+  "profile": {
+   "rowCount": 267,
+   "columnCount": 10,
+   "columns": [
+    {
+     "index": 0,
+     "name": "Column 1",
+     "type": "integer",
+     "missing": 0,
+     "unique": 261
+    },
+    {
+     "index": 1,
+     "name": "Column 2",
+     "type": "date",
+     "missing": 0,
+     "unique": 220
+    },
+    {
+     "index": 2,
+     "name": "Column 3",
+     "type": "text",
+     "missing": 0,
+     "unique": 13
+    },
+    {
+     "index": 3,
+     "name": "Column 4",
+     "type": "text",
+     "missing": 0,
+     "unique": 41
+    },
+    {
+     "index": 4,
+     "name": "Column 5",
+     "type": "integer",
+     "missing": 0,
+     "unique": 44
+    },
+    {
+     "index": 5,
+     "name": "Column 6",
+     "type": "number",
+     "missing": 0,
+     "unique": 260
+    },
+    {
+     "index": 6,
+     "name": "Column 7",
+     "type": "number",
+     "missing": 51,
+     "unique": 32
+    },
+    {
+     "index": 7,
+     "name": "Column 8",
+     "type": "boolean",
+     "missing": 0,
+     "unique": 6
+    },
+    {
+     "index": 8,
+     "name": "Column 9",
+     "type": "text",
+     "missing": 29,
+     "unique": 39
+    },
+    {
+     "index": 9,
+     "name": "Column 10",
+     "type": "integer",
+     "missing": 0,
+     "unique": 83
+    }
+   ],
+   "missingCells": 80,
+   "missingRatio": "0.0299625468164794",
+   "duplicateRows": 6,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "pivot",
+  "header": true,
+  "profile": {
+   "rowCount": 2,
+   "columnCount": 7,
+   "columns": [
+    {
+     "index": 0,
+     "name": "item",
+     "type": "text",
+     "missing": 0,
+     "unique": 2
+    },
+    {
+     "index": 1,
+     "name": "2021",
+     "type": "integer",
+     "missing": 0,
+     "unique": 2
+    },
+    {
+     "index": 2,
+     "name": "2020",
+     "type": "integer",
+     "missing": 1,
+     "unique": 1
+    },
+    {
+     "index": 3,
+     "name": "10",
+     "type": "integer",
+     "missing": 0,
+     "unique": 2
+    },
+    {
+     "index": 4,
+     "name": "2",
+     "type": "integer",
+     "missing": 0,
+     "unique": 2
+    },
+    {
+     "index": 5,
+     "name": "__proto__",
+     "type": "integer",
+     "missing": 0,
+     "unique": 2
+    },
+    {
+     "index": 6,
+     "name": "constructor",
+     "type": "integer",
+     "missing": 0,
+     "unique": 2
+    }
+   ],
+   "missingCells": 1,
+   "missingRatio": "0.07142857142857142",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "pivot",
+  "header": false,
+  "profile": {
+   "rowCount": 3,
+   "columnCount": 7,
+   "columns": [
+    {
+     "index": 0,
+     "name": "Column 1",
+     "type": "text",
+     "missing": 0,
+     "unique": 3
+    },
+    {
+     "index": 1,
+     "name": "Column 2",
+     "type": "integer",
+     "missing": 0,
+     "unique": 3
+    },
+    {
+     "index": 2,
+     "name": "Column 3",
+     "type": "integer",
+     "missing": 1,
+     "unique": 2
+    },
+    {
+     "index": 3,
+     "name": "Column 4",
+     "type": "integer",
+     "missing": 0,
+     "unique": 3
+    },
+    {
+     "index": 4,
+     "name": "Column 5",
+     "type": "integer",
+     "missing": 0,
+     "unique": 3
+    },
+    {
+     "index": 5,
+     "name": "Column 6",
+     "type": "text",
+     "missing": 0,
+     "unique": 3
+    },
+    {
+     "index": 6,
+     "name": "Column 7",
+     "type": "text",
+     "missing": 0,
+     "unique": 3
+    }
+   ],
+   "missingCells": 1,
+   "missingRatio": "0.047619047619047616",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "longGroups",
+  "header": true,
+  "profile": {
+   "rowCount": 45,
+   "columnCount": 2,
+   "columns": [
+    {
+     "index": 0,
+     "name": "cat",
+     "type": "text",
+     "missing": 0,
+     "unique": 37
+    },
+    {
+     "index": 1,
+     "name": "val",
+     "type": "integer",
+     "missing": 0,
+     "unique": 11
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "longGroups",
+  "header": false,
+  "profile": {
+   "rowCount": 46,
+   "columnCount": 2,
+   "columns": [
+    {
+     "index": 0,
+     "name": "Column 1",
+     "type": "text",
+     "missing": 0,
+     "unique": 38
+    },
+    {
+     "index": 1,
+     "name": "Column 2",
+     "type": "integer",
+     "missing": 0,
+     "unique": 12
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "sameValues",
+  "header": true,
+  "profile": {
+   "rowCount": 3,
+   "columnCount": 2,
+   "columns": [
+    {
+     "index": 0,
+     "name": "v",
+     "type": "integer",
+     "missing": 0,
+     "unique": 1
+    },
+    {
+     "index": 1,
+     "name": "w",
+     "type": "text",
+     "missing": 0,
+     "unique": 2
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 1,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "sameValues",
+  "header": false,
+  "profile": {
+   "rowCount": 4,
+   "columnCount": 2,
+   "columns": [
+    {
+     "index": 0,
+     "name": "Column 1",
+     "type": "text",
+     "missing": 0,
+     "unique": 2
+    },
+    {
+     "index": 1,
+     "name": "Column 2",
+     "type": "text",
+     "missing": 0,
+     "unique": 3
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 1,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "hugeNumbers",
+  "header": true,
+  "profile": {
+   "rowCount": 3,
+   "columnCount": 2,
+   "columns": [
+    {
+     "index": 0,
+     "name": "big",
+     "type": "number",
+     "missing": 0,
+     "unique": 3
+    },
+    {
+     "index": 1,
+     "name": "small",
+     "type": "number",
+     "missing": 0,
+     "unique": 3
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "hugeNumbers",
+  "header": false,
+  "profile": {
+   "rowCount": 4,
+   "columnCount": 2,
+   "columns": [
+    {
+     "index": 0,
+     "name": "Column 1",
+     "type": "text",
+     "missing": 0,
+     "unique": 4
+    },
+    {
+     "index": 1,
+     "name": "Column 2",
+     "type": "text",
+     "missing": 0,
+     "unique": 4
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "negativeStats",
+  "header": true,
+  "profile": {
+   "rowCount": 5,
+   "columnCount": 2,
+   "columns": [
+    {
+     "index": 0,
+     "name": "x",
+     "type": "integer",
+     "missing": 0,
+     "unique": 5
+    },
+    {
+     "index": 1,
+     "name": "y",
+     "type": "text",
+     "missing": 0,
+     "unique": 5
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "negativeStats",
+  "header": false,
+  "profile": {
+   "rowCount": 6,
+   "columnCount": 2,
+   "columns": [
+    {
+     "index": 0,
+     "name": "Column 1",
+     "type": "text",
+     "missing": 0,
+     "unique": 6
+    },
+    {
+     "index": 1,
+     "name": "Column 2",
+     "type": "text",
+     "missing": 0,
+     "unique": 6
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "hexAndText",
+  "header": true,
+  "profile": {
+   "rowCount": 4,
+   "columnCount": 2,
+   "columns": [
+    {
+     "index": 0,
+     "name": "code",
+     "type": "text",
+     "missing": 0,
+     "unique": 4
+    },
+    {
+     "index": 1,
+     "name": "label",
+     "type": "text",
+     "missing": 0,
+     "unique": 4
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "hexAndText",
+  "header": false,
+  "profile": {
+   "rowCount": 5,
+   "columnCount": 2,
+   "columns": [
+    {
+     "index": 0,
+     "name": "Column 1",
+     "type": "text",
+     "missing": 0,
+     "unique": 5
+    },
+    {
+     "index": 1,
+     "name": "Column 2",
+     "type": "text",
+     "missing": 0,
+     "unique": 5
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "lineChart",
+  "header": true,
+  "profile": {
+   "rowCount": 4,
+   "columnCount": 3,
+   "columns": [
+    {
+     "index": 0,
+     "name": "month",
+     "type": "text",
+     "missing": 0,
+     "unique": 3
+    },
+    {
+     "index": 1,
+     "name": "sales",
+     "type": "integer",
+     "missing": 0,
+     "unique": 4
+    },
+    {
+     "index": 2,
+     "name": "when",
+     "type": "date",
+     "missing": 0,
+     "unique": 3
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "lineChart",
+  "header": false,
+  "profile": {
+   "rowCount": 5,
+   "columnCount": 3,
+   "columns": [
+    {
+     "index": 0,
+     "name": "Column 1",
+     "type": "text",
+     "missing": 0,
+     "unique": 4
+    },
+    {
+     "index": 1,
+     "name": "Column 2",
+     "type": "text",
+     "missing": 0,
+     "unique": 5
+    },
+    {
+     "index": 2,
+     "name": "Column 3",
+     "type": "text",
+     "missing": 0,
+     "unique": 4
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "numericX",
+  "header": true,
+  "profile": {
+   "rowCount": 4,
+   "columnCount": 2,
+   "columns": [
+    {
+     "index": 0,
+     "name": "year",
+     "type": "integer",
+     "missing": 0,
+     "unique": 4
+    },
+    {
+     "index": 1,
+     "name": "value",
+     "type": "integer",
+     "missing": 0,
+     "unique": 4
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "numericX",
+  "header": false,
+  "profile": {
+   "rowCount": 5,
+   "columnCount": 2,
+   "columns": [
+    {
+     "index": 0,
+     "name": "Column 1",
+     "type": "text",
+     "missing": 0,
+     "unique": 5
+    },
+    {
+     "index": 1,
+     "name": "Column 2",
+     "type": "text",
+     "missing": 0,
+     "unique": 5
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "commaTsvMix",
+  "header": true,
+  "profile": {
+   "rowCount": 2,
+   "columnCount": 2,
+   "columns": [
+    {
+     "index": 0,
+     "name": "a\tb",
+     "type": "text",
+     "missing": 0,
+     "unique": 2
+    },
+    {
+     "index": 1,
+     "name": "c",
+     "type": "integer",
+     "missing": 0,
+     "unique": 2
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "commaTsvMix",
+  "header": false,
+  "profile": {
+   "rowCount": 3,
+   "columnCount": 2,
+   "columns": [
+    {
+     "index": 0,
+     "name": "Column 1",
+     "type": "text",
+     "missing": 0,
+     "unique": 3
+    },
+    {
+     "index": 1,
+     "name": "Column 2",
+     "type": "text",
+     "missing": 0,
+     "unique": 3
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ","
+  }
+ },
+ {
+  "name": "semicolonQuoted",
+  "header": true,
+  "profile": {
+   "rowCount": 2,
+   "columnCount": 2,
+   "columns": [
+    {
+     "index": 0,
+     "name": "x",
+     "type": "text",
+     "missing": 0,
+     "unique": 2
+    },
+    {
+     "index": 1,
+     "name": "y",
+     "type": "integer",
+     "missing": 0,
+     "unique": 2
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ";"
+  }
+ },
+ {
+  "name": "semicolonQuoted",
+  "header": false,
+  "profile": {
+   "rowCount": 3,
+   "columnCount": 2,
+   "columns": [
+    {
+     "index": 0,
+     "name": "Column 1",
+     "type": "text",
+     "missing": 0,
+     "unique": 3
+    },
+    {
+     "index": 1,
+     "name": "Column 2",
+     "type": "text",
+     "missing": 0,
+     "unique": 3
+    }
+   ],
+   "missingCells": 0,
+   "missingRatio": "0",
+   "duplicateRows": 0,
+   "delimiter": ";"
+  }
+ }
+]

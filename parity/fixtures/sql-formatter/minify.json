@@ -1,0 +1,446 @@
+[
+ {
+  "text": "select u.id, u.name, count(o.id) as orders, sum(o.total) as revenue from users u left join orders o on o.user_id = u.id and o.status = 'paid' where u.created_at >= '2026-01-01' and u.country in ('US','CA') group by u.id, u.name having count(o.id) > 2 order by revenue desc limit 50;",
+  "out": "select u.id,u.name,count(o.id)as orders,sum(o.total)as revenue from users u left join orders o on o.user_id=u.id and o.status='paid' where u.created_at>='2026-01-01' and u.country in('US','CA')group by u.id,u.name having count(o.id)>2 order by revenue desc limit 50;"
+ },
+ {
+  "text": "SELECT * FROM t",
+  "out": "SELECT*FROM t"
+ },
+ {
+  "text": "select a, b, c from t where a = 1",
+  "out": "select a,b,c from t where a=1"
+ },
+ {
+  "text": "select distinct a from t order by a",
+  "out": "select distinct a from t order by a"
+ },
+ {
+  "text": "SELECT a,b FROM t1 INNER JOIN t2 ON t1.id=t2.id LEFT OUTER JOIN t3 ON t3.x = t2.x CROSS JOIN t4",
+  "out": "SELECT a,b FROM t1 INNER JOIN t2 ON t1.id=t2.id LEFT OUTER JOIN t3 ON t3.x=t2.x CROSS JOIN t4"
+ },
+ {
+  "text": "with cte as (select id, name from users where active = true), other as (select 1 as x) select * from cte join other on true",
+  "out": "with cte as(select id,name from users where active=true),other as(select 1 as x)select*from cte join other on true"
+ },
+ {
+  "text": "select case when a > 0 then 'pos' when a < 0 then 'neg' else 'zero' end as sign, case b when 1 then 'one' end from t",
+  "out": "select case when a>0 then 'pos' when a<0 then 'neg' else 'zero' end as sign,case b when 1 then 'one' end from t"
+ },
+ {
+  "text": "select * from t where x between 1 and 10 and y not between 2 and 3 or z is not null",
+  "out": "select*from t where x between 1 and 10 and y not between 2 and 3 or z is not null"
+ },
+ {
+  "text": "insert into users (id, name, email) values (1, 'Ada', 'ada@example.com'), (2, 'Bob', 'bob@example.com');",
+  "out": "insert into users(id,name,email)values(1,'Ada','ada@example.com'),(2,'Bob','bob@example.com');"
+ },
+ {
+  "text": "update users set name = 'x', email = 'y' where id = 3;",
+  "out": "update users set name='x',email='y' where id=3;"
+ },
+ {
+  "text": "delete from users where id in (select user_id from bans);",
+  "out": "delete from users where id in(select user_id from bans);"
+ },
+ {
+  "text": "create table users (id int primary key, name varchar(100) not null, created_at timestamp default current_timestamp);",
+  "out": "create table users(id int primary key,name varchar(100)not null,created_at timestamp default current_timestamp);"
+ },
+ {
+  "text": "select count(*), sum(x) over (partition by y order by z rows between unbounded preceding and current row) from t",
+  "out": "select count(*),sum(x)over(partition by y order by z rows between unbounded preceding and current row)from t"
+ },
+ {
+  "text": "select a from t1 union all select a from t2 union select b from t3",
+  "out": "select a from t1 union all select a from t2 union select b from t3"
+ },
+ {
+  "text": "select * from (select a, b from t where c > (select max(c) from u)) sub where sub.a = 1",
+  "out": "select*from(select a,b from t where c>(select max(c)from u))sub where sub.a=1"
+ },
+ {
+  "text": "-- leading comment\nselect a, -- trailing comment\n  b /* inline */ from t\n/* block\n   comment */\nwhere c = 1",
+  "out": "select a,b from t where c=1"
+ },
+ {
+  "text": "/**\n * Doc comment\n * second line\n */\nselect 1",
+  "out": "select 1"
+ },
+ {
+  "text": "select 1; select 2; select 3",
+  "out": "select 1;select 2;select 3"
+ },
+ {
+  "text": "select a , b,c from t group by a , b having count( * ) > 1 order by 1 desc , 2 asc",
+  "out": "select a,b,c from t group by a,b having count(*)>1 order by 1 desc,2 asc"
+ },
+ {
+  "text": "SELECT very_long_column_name_one, very_long_column_name_two, very_long_column_name_three FROM some_table_with_a_long_name",
+  "out": "SELECT very_long_column_name_one,very_long_column_name_two,very_long_column_name_three FROM some_table_with_a_long_name"
+ },
+ {
+  "text": "select coalesce(a, b, c), nullif(x, 0), cast(y as varchar(20)), upper(trim(z)) from t",
+  "out": "select coalesce(a,b,c),nullif(x,0),cast(y as varchar(20)),upper(trim(z))from t"
+ },
+ {
+  "text": "select a from t where b like '%x%' and c in (1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20)",
+  "out": "select a from t where b like '%x%' and c in(1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20)"
+ },
+ {
+  "text": "select 'it''s', 'tab\\there', \"quoted id\", 1.5e10, .5, -3, 0x1F from t",
+  "out": "select 'it''s','tab\\there',\"quoted id\",1.5e10,.5,-3,0x1F from t"
+ },
+ {
+  "text": "select a+b-c*d/e, a<>b, a!=b, a<=b, a>=b, -x, - 5 from t",
+  "out": "select a+b-c*d/e,a<>b,a!=b,a<=b,a>=b,-x,-5 from t"
+ },
+ {
+  "text": "SELECT\n\n  a\n\n\nFROM\n\n\tt\n",
+  "out": "SELECT a FROM t"
+ },
+ {
+  "text": "select a from t where x = ? and y = ?",
+  "out": "select a from t where x=? and y=?"
+ },
+ {
+  "text": "Select A From T Where B = 'Mixed' And C Is Null Order By A Desc",
+  "out": "Select A From T Where B='Mixed' And C Is Null Order By A Desc"
+ },
+ {
+  "text": "select t.*, u.name from t join u using (id)",
+  "out": "select t.*,u.name from t join u using(id)"
+ },
+ {
+  "text": "select exists (select 1 from t where t.a = u.a) from u",
+  "out": "select exists(select 1 from t where t.a=u.a)from u"
+ },
+ {
+  "text": "select x from t limit 10 offset 20",
+  "out": "select x from t limit 10 offset 20"
+ },
+ {
+  "text": "select * from t where (a = 1 or b = 2) and (c = 3 or (d = 4 and e = 5))",
+  "out": "select*from t where(a=1 or b=2)and(c=3 or(d=4 and e=5))"
+ },
+ {
+  "text": "select max(a) as m from t where b = 'é ü 日本語 😀'",
+  "out": "select max(a)as m from t where b='é ü 日本語 😀'"
+ },
+ {
+  "text": "alter table users add column age int;",
+  "out": "alter table users add column age int;"
+ },
+ {
+  "text": "drop table if exists users;",
+  "out": "drop table if exists users;"
+ },
+ {
+  "text": "select a.b.c, a.\"b\".c from t",
+  "out": "select a.b.c,a.\"b\".c from t"
+ },
+ {
+  "text": "select",
+  "out": "select"
+ },
+ {
+  "text": "select (",
+  "out": "select("
+ },
+ {
+  "text": "select a from t where",
+  "out": "select a from t where"
+ },
+ {
+  "text": "select 'unterminated",
+  "out": "select 'unterminated"
+ },
+ {
+  "text": "select a from t ) x",
+  "out": "select a from t)x"
+ },
+ {
+  "text": "",
+  "out": ""
+ },
+ {
+  "text": "SELECT o.id, c.name, SUM(li.qty * li.price) AS total, COUNT(DISTINCT li.product_id) AS products FROM orders o JOIN customers c ON c.id = o.customer_id JOIN line_items li ON li.order_id = o.id WHERE o.created_at BETWEEN '2026-01-01' AND '2026-03-31' AND c.region IN ('EU', 'US') GROUP BY o.id, c.name HAVING SUM(li.qty * li.price) > 1000 ORDER BY total DESC, o.id;",
+  "out": "SELECT o.id,c.name,SUM(li.qty*li.price)AS total,COUNT(DISTINCT li.product_id)AS products FROM orders o JOIN customers c ON c.id=o.customer_id JOIN line_items li ON li.order_id=o.id WHERE o.created_at BETWEEN '2026-01-01' AND '2026-03-31' AND c.region IN('EU','US')GROUP BY o.id,c.name HAVING SUM(li.qty*li.price)>1000 ORDER BY total DESC,o.id;"
+ },
+ {
+  "text": "select id, row_number() over (partition by dept order by salary desc) as rn, lag(salary, 1) over w as prev from emp window w as (partition by dept order by hired)",
+  "out": "select id,row_number()over(partition by dept order by salary desc)as rn,lag(salary,1)over w as prev from emp window w as(partition by dept order by hired)"
+ },
+ {
+  "text": "insert into archive select * from events where ts < now() - interval '30 days';",
+  "out": "insert into archive select*from events where ts<now()-interval '30 days';"
+ },
+ {
+  "text": "update accounts a set balance = balance - 10 from transfers t where t.account_id = a.id and t.done = false;",
+  "out": "update accounts a set balance=balance-10 from transfers t where t.account_id=a.id and t.done=false;"
+ },
+ {
+  "text": "create view v as select a, b from t where c is not null;",
+  "out": "create view v as select a,b from t where c is not null;"
+ },
+ {
+  "text": "select a from t where x = 1 and (y = 2 or z = 3) and not exists (select 1 from u where u.id = t.id)",
+  "out": "select a from t where x=1 and(y=2 or z=3)and not exists(select 1 from u where u.id=t.id)"
+ },
+ {
+  "text": "select coalesce(max(price), 0) as top_price, min(price) filter (where price > 0) from products",
+  "out": "select coalesce(max(price),0)as top_price,min(price)filter(where price>0)from products"
+ },
+ {
+  "text": "select * from t order by a desc nulls first, b asc nulls last limit 5",
+  "out": "select*from t order by a desc nulls first,b asc nulls last limit 5"
+ },
+ {
+  "text": "select /* sql-formatter-disable */ a   ,   b /* sql-formatter-enable */ from t",
+  "out": "select a,b from t"
+ },
+ {
+  "text": "select 1e5, 1.5E-3, 1e5.5, 0b101, 0xDEADBEEF, 12abc from t",
+  "out": "select 1e5,1.5E-3,1e5.5,0b101,0xDEADBEEF,12abc from t"
+ },
+ {
+  "text": "select naïve_col, 名前, émoji_😀 from tbl",
+  "out": "select naïve_col,名前,émoji_😀 from tbl"
+ },
+ {
+  "text": "select a, b, c, d, e, f, g, h, i, j, k, l, m, n, o, p, q, r, s, t, u, v, w, x, y, z from alphabet",
+  "out": "select a,b,c,d,e,f,g,h,i,j,k,l,m,n,o,p,q,r,s,t,u,v,w,x,y,z from alphabet"
+ },
+ {
+  "text": "select func(a, b, c), other_func(very_long_argument_number_one, very_long_argument_number_two) from t",
+  "out": "select func(a,b,c),other_func(very_long_argument_number_one,very_long_argument_number_two)from t"
+ },
+ {
+  "text": "select * from t1, t2, t3 where t1.a = t2.a and t2.b = t3.b",
+  "out": "select*from t1,t2,t3 where t1.a=t2.a and t2.b=t3.b"
+ },
+ {
+  "text": "select a\n from t",
+  "out": "select a from t"
+ },
+ {
+  "text": "SELECT CASE WHEN EXISTS (SELECT 1 FROM t WHERE t.a = 1) THEN 'y' ELSE 'n' END",
+  "out": "SELECT CASE WHEN EXISTS(SELECT 1 FROM t WHERE t.a=1)THEN 'y' ELSE 'n' END"
+ },
+ {
+  "text": "select -1, +2, a - -3, b--comment\n from t",
+  "out": "select-1,+2,a--3,b from t"
+ },
+ {
+  "text": "select a::int, b::text[], c->>'key', d #> '{a,b}', e @> '{1}' from t where f ~* 'x' and g is distinct from h",
+  "out": "select a::int,b::text[],c->>'key',d"
+ },
+ {
+  "text": "create or replace function f(x int) returns int as $$ begin return x + 1; end; $$ language plpgsql;",
+  "out": "create or replace function f(x int)returns int as $$ begin return x+1;end;$$ language plpgsql;"
+ },
+ {
+  "text": "select $1, $2 from t where a = $1",
+  "out": "select $1,$2 from t where a=$1"
+ },
+ {
+  "text": "insert into t (a) values (1) on conflict (a) do update set b = excluded.b returning *;",
+  "out": "insert into t(a)values(1)on conflict(a)do update set b=excluded.b returning*;"
+ },
+ {
+  "text": "select arr[1], arr[1:2] from t",
+  "out": "select arr[1],arr[1:2] from t"
+ },
+ {
+  "text": "select E'esc\\'aped', U&'\\0041', B'101', X'FF' from t",
+  "out": "select E'esc\\'aped',U&'\\0041',B'101',X'FF' from t"
+ },
+ {
+  "text": "select 1_000_000, a OPERATOR(pg_catalog.+) b from t",
+  "out": "select 1_000_000,a OPERATOR(pg_catalog.+)b from t"
+ },
+ {
+  "text": "select * from t where a ilike 'x%' fetch first 10 rows only",
+  "out": "select*from t where a ilike 'x%' fetch first 10 rows only"
+ },
+ {
+  "text": "/* outer /* nested */ still comment */ select 1",
+  "out": "still comment*/select 1"
+ },
+ {
+  "text": "select @a := 1, @@session.sql_mode, @`quoted var` from t # hash comment\nwhere b = \"dq string\" and c = 'it\\'s'",
+  "out": "select @a :=1,@@session.sql_mode,@`quoted var` from t where b=\"dq string\" and c='it\\'s'"
+ },
+ {
+  "text": "select * from `my table` where `id` = 1 limit 5, 10",
+  "out": "select*from `my table` where `id`=1 limit 5,10"
+ },
+ {
+  "text": "insert into t (a, b) values (1, 2) on duplicate key update b = values(b);",
+  "out": "insert into t(a,b)values(1,2)on duplicate key update b=values(b);"
+ },
+ {
+  "text": "select a xor b, a <=> b, a ->> '$.x' from t",
+  "out": "select a xor b,a<=>b,a->>'$.x' from t"
+ },
+ {
+  "text": "update t set a = 1 where b = 2 order by c limit 1",
+  "out": "update t set a=1 where b=2 order by c limit 1"
+ },
+ {
+  "text": "select * from `t` where a = 1 limit 1",
+  "out": "select*from `t` where a=1 limit 1"
+ },
+ {
+  "text": "select @x, @@global.y from t",
+  "out": "select @x,@@global.y from t"
+ },
+ {
+  "text": "select * from [my table] where a = :name and b = @other and c = ?1 and d = $tcl::var(x)",
+  "out": "select*from [my table] where a=:name and b=@other and c=?1 and d=$tcl::var(x)"
+ },
+ {
+  "text": "create table t (id integer primary key autoincrement, name text) without rowid;",
+  "out": "create table t(id integer primary key autoincrement,name text)without rowid;"
+ },
+ {
+  "text": "select a == b, a || b from t",
+  "out": "select a==b,a || b from t"
+ },
+ {
+  "text": "select top 10 [name], @param from [dbo].[users] where id = @id",
+  "out": "select top 10 [name],@param from [dbo].[users] where id=@id"
+ },
+ {
+  "text": "declare @x int = 5; select @x;",
+  "out": "declare @x int=5;select @x;"
+ },
+ {
+  "text": "select a from t order by a offset 10 rows fetch next 5 rows only",
+  "out": "select a from t order by a offset 10 rows fetch next 5 rows only"
+ },
+ {
+  "text": "select N'unicode', {fn now()} from t",
+  "out": "select N'unicode',{fn now()} from t"
+ },
+ {
+  "text": "select a::b from t",
+  "out": "select a::b from t"
+ },
+ {
+  "text": "select q'[it's]', q'{x}', N'nstr' from dual where a = :1 and b = :name and c = &var",
+  "out": "select q'[it's]', q'{x}', N'nstr' from dual where a = :1 and b = :name and c = &var"
+ },
+ {
+  "text": "begin dbms_output.put_line('hi'); end;",
+  "out": "begin dbms_output.put_line('hi');end;"
+ },
+ {
+  "text": "select * from t start with a is null connect by prior id = parent_id",
+  "out": "select*from t start with a is null connect by prior id=parent_id"
+ },
+ {
+  "text": "select a from t where rownum <= 10 order by a nulls last",
+  "out": "select a from t where rownum<=10 order by a nulls last"
+ },
+ {
+  "text": "select * from `project.dataset.table` where _PARTITIONTIME > timestamp('2026-01-01')",
+  "out": "select*from `project.dataset.table` where _PARTITIONTIME>timestamp('2026-01-01')"
+ },
+ {
+  "text": "select struct<a int64, b string>(1, 'x'), array<int64>[1, 2], arr[offset(0)] from t",
+  "out": "select struct<a int64,b string>(1,'x'),array<int64>[1, 2],arr[offset(0)] from t"
+ },
+ {
+  "text": "select r'raw\\n', b'bytes', '''triple''', \"\"\"triple dq\"\"\", @param, @@error.message from t",
+  "out": "select r'raw\\n',b'bytes','''triple''',\"\"\"triple dq\"\"\",@param,@@error.message from t"
+ },
+ {
+  "text": "select * from t qualify row_number() over (partition by a order by b) = 1",
+  "out": "select*from t qualify row_number()over(partition by a order by b)=1"
+ },
+ {
+  "text": "select my-project.dataset.table.col from my-project.dataset.table",
+  "out": "select my-project.dataset.table.col from my-project.dataset.table"
+ },
+ {
+  "text": "select $1, $col, a:b.c, a::variant from @stage/path // slash comment\nwhere x = $$dollar string$$",
+  "out": "select $1,$col,a:b.c,a::variant from @stage/path//slash comment where x=$$dollar string$$"
+ },
+ {
+  "text": "create or replace table t (a number(10,2), b varchar) cluster by (a);",
+  "out": "create or replace table t(a number(10,2),b varchar)cluster by(a);"
+ },
+ {
+  "text": "select * from t, lateral flatten(input => t.arr) f",
+  "out": "select*from t,lateral flatten(input=>t.arr)f"
+ },
+ {
+  "text": "select a::int, #temp.x from #temp where b = $1",
+  "out": "select a::int,"
+ },
+ {
+  "text": "select listagg(a, ',') within group (order by a) from t",
+  "out": "select listagg(a,',')within group(order by a)from t"
+ },
+ {
+  "text": "select ${var}, `col` from t where a <=> b and r'raw' = X'0F'",
+  "out": "select ${var},`col` from t where a<=>b and r'raw'=X'0F'"
+ },
+ {
+  "text": "select window(ts, '5 minutes'), items from t lateral view explode(arr) as items",
+  "out": "select window(ts,'5 minutes'),items from t lateral view explode(arr)as items"
+ },
+ {
+  "text": "create table t (a int) row format delimited collection items terminated by ','",
+  "out": "create table t(a int)row format delimited collection items terminated by ','"
+ },
+ {
+  "text": "select {'a': 1}, [1, 2, 3], a // 2, a ** 2, $1, $name from t where b ~~ 'x%'",
+  "out": "select {'a': 1},[1, 2, 3],a//2,a**2,$1,$name from t where b ~~ 'x%'"
+ },
+ {
+  "text": "select * from read_csv_auto('file.csv') where 1_000 > a::int",
+  "out": "select*from read_csv_auto('file.csv')where 1_000>a::int"
+ },
+ {
+  "text": "select struct_pack(a := 1), list_value(1, 2) from t",
+  "out": "select struct_pack(a :=1),list_value(1,2)from t"
+ },
+ {
+  "text": "select a -> 'b', x => 1, map(array['a'], array[1]) from t",
+  "out": "select a->'b',x=>1,map(array['a'],array[1])from t"
+ },
+ {
+  "text": "select * from t tablesample bernoulli (10)",
+  "out": "select*from t tablesample bernoulli(10)"
+ },
+ {
+  "text": "select a -- c\n , b # h\n from /* x */ t ; ",
+  "out": "select a ,b from t;"
+ },
+ {
+  "text": "select 'a''b', \"c\"\"d\", `e`, [f g], x.y, 1.5e3, 0xFF, :p, $1, @v, ? from t",
+  "out": "select 'a''b',\"c\"\"d\",`e`,[f g],x.y,1.5e3,0xFF,:p,$1,@v,? from t"
+ },
+ {
+  "text": "select\t\n\r a from t",
+  "out": "select a from t"
+ },
+ {
+  "text": "select 'unterminated",
+  "out": "select 'unterminated"
+ },
+ {
+  "text": "/* never closed",
+  "out": ""
+ },
+ {
+  "text": "a  +  b  -  c",
+  "out": "a+b-c"
+ },
+ {
+  "text": "select é from ü",
+  "out": "select é from ü"
+ }
+]

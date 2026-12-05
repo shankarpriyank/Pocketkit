@@ -1,0 +1,4692 @@
+[
+ {
+  "text": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><catalog><book id=\"bk101\" lang=\"en\"><author>Gambardella, Matthew</author><title>XML Developer's Guide</title><price currency=\"USD\">44.95</price></book><book id=\"bk102\"><author>Ralls, Kim</author><title>Midnight Rain</title><price currency=\"USD\">5.95</price><!-- on sale --></book></catalog>",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<catalog>\n  <book id=\"bk101\" lang=\"en\">\n    <author>Gambardella, Matthew</author>\n    <title>XML Developer's Guide</title>\n    <price currency=\"USD\">44.95</price>\n  </book>\n  <book id=\"bk102\">\n    <author>Ralls, Kim</author>\n    <title>Midnight Rain</title>\n    <price currency=\"USD\">5.95</price>\n    <!-- on sale -->\n  </book>\n</catalog>",
+   "error": null,
+   "stats": {
+    "elements": 9,
+    "attributes": 5,
+    "depth": 3
+   }
+  }
+ },
+ {
+  "text": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><catalog><book id=\"bk101\" lang=\"en\"><author>Gambardella, Matthew</author><title>XML Developer's Guide</title><price currency=\"USD\">44.95</price></book><book id=\"bk102\"><author>Ralls, Kim</author><title>Midnight Rain</title><price currency=\"USD\">5.95</price><!-- on sale --></book></catalog>",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<catalog>\n    <book id=\"bk101\" lang=\"en\">\n        <author>Gambardella, Matthew</author>\n        <title>XML Developer's Guide</title>\n        <price currency=\"USD\">44.95</price>\n    </book>\n    <book id=\"bk102\">\n        <author>Ralls, Kim</author>\n        <title>Midnight Rain</title>\n        <price currency=\"USD\">5.95</price>\n        <!-- on sale -->\n    </book>\n</catalog>",
+   "error": null,
+   "stats": {
+    "elements": 9,
+    "attributes": 5,
+    "depth": 3
+   }
+  }
+ },
+ {
+  "text": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><catalog><book id=\"bk101\" lang=\"en\"><author>Gambardella, Matthew</author><title>XML Developer's Guide</title><price currency=\"USD\">44.95</price></book><book id=\"bk102\"><author>Ralls, Kim</author><title>Midnight Rain</title><price currency=\"USD\">5.95</price><!-- on sale --></book></catalog>",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<catalog>\n\t<book id=\"bk101\" lang=\"en\">\n\t\t<author>Gambardella, Matthew</author>\n\t\t<title>XML Developer's Guide</title>\n\t\t<price currency=\"USD\">44.95</price>\n\t</book>\n\t<book id=\"bk102\">\n\t\t<author>Ralls, Kim</author>\n\t\t<title>Midnight Rain</title>\n\t\t<price currency=\"USD\">5.95</price>\n\t\t<!-- on sale -->\n\t</book>\n</catalog>",
+   "error": null,
+   "stats": {
+    "elements": 9,
+    "attributes": 5,
+    "depth": 3
+   }
+  }
+ },
+ {
+  "text": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><catalog><book id=\"bk101\" lang=\"en\"><author>Gambardella, Matthew</author><title>XML Developer's Guide</title><price currency=\"USD\">44.95</price></book><book id=\"bk102\"><author>Ralls, Kim</author><title>Midnight Rain</title><price currency=\"USD\">5.95</price><!-- on sale --></book></catalog>",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><catalog><book id=\"bk101\" lang=\"en\"><author>Gambardella, Matthew</author><title>XML Developer's Guide</title><price currency=\"USD\">44.95</price></book><book id=\"bk102\"><author>Ralls, Kim</author><title>Midnight Rain</title><price currency=\"USD\">5.95</price></book></catalog>",
+   "error": null,
+   "stats": {
+    "elements": 9,
+    "attributes": 5,
+    "depth": 3
+   }
+  }
+ },
+ {
+  "text": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><catalog><book id=\"bk101\" lang=\"en\"><author>Gambardella, Matthew</author><title>XML Developer's Guide</title><price currency=\"USD\">44.95</price></book><book id=\"bk102\"><author>Ralls, Kim</author><title>Midnight Rain</title><price currency=\"USD\">5.95</price><!-- on sale --></book></catalog>",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "✓ Well-formed XML",
+   "error": null,
+   "stats": {
+    "elements": 9,
+    "attributes": 5,
+    "depth": 3
+   }
+  }
+ },
+ {
+  "text": "<a/>",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "<a/>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 0
+   }
+  }
+ },
+ {
+  "text": "<a/>",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "<a/>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 0
+   }
+  }
+ },
+ {
+  "text": "<a/>",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "<a/>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 0
+   }
+  }
+ },
+ {
+  "text": "<a/>",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "<a/>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 0
+   }
+  }
+ },
+ {
+  "text": "<a/>",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "✓ Well-formed XML",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 0
+   }
+  }
+ },
+ {
+  "text": "<a></a>",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "<a></a>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<a></a>",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "<a></a>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<a></a>",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "<a></a>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<a></a>",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "<a></a>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<a></a>",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "✓ Well-formed XML",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<a>text</a>",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "<a>text</a>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<a>text</a>",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "<a>text</a>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<a>text</a>",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "<a>text</a>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<a>text</a>",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "<a>text</a>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<a>text</a>",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "✓ Well-formed XML",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<a>  spaced   text  </a>",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "<a>spaced   text</a>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<a>  spaced   text  </a>",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "<a>spaced   text</a>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<a>  spaced   text  </a>",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "<a>spaced   text</a>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<a>  spaced   text  </a>",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "<a>spaced text</a>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<a>  spaced   text  </a>",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "✓ Well-formed XML",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<a>line\nbreak</a>",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "<a>\n  line break\n</a>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<a>line\nbreak</a>",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "<a>\n    line break\n</a>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<a>line\nbreak</a>",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "<a>\n\tline break\n</a>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<a>line\nbreak</a>",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "<a>line break</a>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<a>line\nbreak</a>",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "✓ Well-formed XML",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<root>\n  <child attr='1'>x</child>\n  <empty />\n  <self/>\n</root>\n",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "<root>\n  <child attr='1'>x</child>\n  <empty/>\n  <self/>\n</root>",
+   "error": null,
+   "stats": {
+    "elements": 4,
+    "attributes": 1,
+    "depth": 2
+   }
+  }
+ },
+ {
+  "text": "<root>\n  <child attr='1'>x</child>\n  <empty />\n  <self/>\n</root>\n",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "<root>\n    <child attr='1'>x</child>\n    <empty/>\n    <self/>\n</root>",
+   "error": null,
+   "stats": {
+    "elements": 4,
+    "attributes": 1,
+    "depth": 2
+   }
+  }
+ },
+ {
+  "text": "<root>\n  <child attr='1'>x</child>\n  <empty />\n  <self/>\n</root>\n",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "<root>\n\t<child attr='1'>x</child>\n\t<empty/>\n\t<self/>\n</root>",
+   "error": null,
+   "stats": {
+    "elements": 4,
+    "attributes": 1,
+    "depth": 2
+   }
+  }
+ },
+ {
+  "text": "<root>\n  <child attr='1'>x</child>\n  <empty />\n  <self/>\n</root>\n",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "<root><child attr='1'>x</child><empty /><self/></root>",
+   "error": null,
+   "stats": {
+    "elements": 4,
+    "attributes": 1,
+    "depth": 2
+   }
+  }
+ },
+ {
+  "text": "<root>\n  <child attr='1'>x</child>\n  <empty />\n  <self/>\n</root>\n",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "✓ Well-formed XML",
+   "error": null,
+   "stats": {
+    "elements": 4,
+    "attributes": 1,
+    "depth": 2
+   }
+  }
+ },
+ {
+  "text": "<root xmlns:x=\"urn:x\"><x:item x:id=\"1\">v</x:item><x:item/></root>",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "<root xmlns:x=\"urn:x\">\n  <x:item x:id=\"1\">v</x:item>\n  <x:item/>\n</root>",
+   "error": null,
+   "stats": {
+    "elements": 3,
+    "attributes": 2,
+    "depth": 2
+   }
+  }
+ },
+ {
+  "text": "<root xmlns:x=\"urn:x\"><x:item x:id=\"1\">v</x:item><x:item/></root>",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "<root xmlns:x=\"urn:x\">\n    <x:item x:id=\"1\">v</x:item>\n    <x:item/>\n</root>",
+   "error": null,
+   "stats": {
+    "elements": 3,
+    "attributes": 2,
+    "depth": 2
+   }
+  }
+ },
+ {
+  "text": "<root xmlns:x=\"urn:x\"><x:item x:id=\"1\">v</x:item><x:item/></root>",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "<root xmlns:x=\"urn:x\">\n\t<x:item x:id=\"1\">v</x:item>\n\t<x:item/>\n</root>",
+   "error": null,
+   "stats": {
+    "elements": 3,
+    "attributes": 2,
+    "depth": 2
+   }
+  }
+ },
+ {
+  "text": "<root xmlns:x=\"urn:x\"><x:item x:id=\"1\">v</x:item><x:item/></root>",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "<root xmlns:x=\"urn:x\"><x:item x:id=\"1\">v</x:item><x:item/></root>",
+   "error": null,
+   "stats": {
+    "elements": 3,
+    "attributes": 2,
+    "depth": 2
+   }
+  }
+ },
+ {
+  "text": "<root xmlns:x=\"urn:x\"><x:item x:id=\"1\">v</x:item><x:item/></root>",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "✓ Well-formed XML",
+   "error": null,
+   "stats": {
+    "elements": 3,
+    "attributes": 2,
+    "depth": 2
+   }
+  }
+ },
+ {
+  "text": "<?xml version=\"1.0\"?>\n<!DOCTYPE note [\n  <!ENTITY writer \"Me\">\n  <!ELEMENT note (#PCDATA)>\n]>\n<note>&writer;</note>",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "<?xml version=\"1.0\"?>\n<!DOCTYPE note [\n  <!ENTITY writer \"Me\">\n  <!ELEMENT note (#PCDATA)>\n]>\n<note>&writer;</note>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<?xml version=\"1.0\"?>\n<!DOCTYPE note [\n  <!ENTITY writer \"Me\">\n  <!ELEMENT note (#PCDATA)>\n]>\n<note>&writer;</note>",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "<?xml version=\"1.0\"?>\n<!DOCTYPE note [\n  <!ENTITY writer \"Me\">\n  <!ELEMENT note (#PCDATA)>\n]>\n<note>&writer;</note>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<?xml version=\"1.0\"?>\n<!DOCTYPE note [\n  <!ENTITY writer \"Me\">\n  <!ELEMENT note (#PCDATA)>\n]>\n<note>&writer;</note>",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "<?xml version=\"1.0\"?>\n<!DOCTYPE note [\n  <!ENTITY writer \"Me\">\n  <!ELEMENT note (#PCDATA)>\n]>\n<note>&writer;</note>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<?xml version=\"1.0\"?>\n<!DOCTYPE note [\n  <!ENTITY writer \"Me\">\n  <!ELEMENT note (#PCDATA)>\n]>\n<note>&writer;</note>",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "<?xml version=\"1.0\"?><!DOCTYPE note [ <!ENTITY writer \"Me\"> <!ELEMENT note (#PCDATA)> ]><note>&writer;</note>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<?xml version=\"1.0\"?>\n<!DOCTYPE note [\n  <!ENTITY writer \"Me\">\n  <!ELEMENT note (#PCDATA)>\n]>\n<note>&writer;</note>",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "✓ Well-formed XML",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<!DOCTYPE html><html><body><p>Hi</p></body></html>",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "<!DOCTYPE html>\n<html>\n  <body>\n    <p>Hi</p>\n  </body>\n</html>",
+   "error": null,
+   "stats": {
+    "elements": 3,
+    "attributes": 0,
+    "depth": 3
+   }
+  }
+ },
+ {
+  "text": "<!DOCTYPE html><html><body><p>Hi</p></body></html>",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "<!DOCTYPE html>\n<html>\n    <body>\n        <p>Hi</p>\n    </body>\n</html>",
+   "error": null,
+   "stats": {
+    "elements": 3,
+    "attributes": 0,
+    "depth": 3
+   }
+  }
+ },
+ {
+  "text": "<!DOCTYPE html><html><body><p>Hi</p></body></html>",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "<!DOCTYPE html>\n<html>\n\t<body>\n\t\t<p>Hi</p>\n\t</body>\n</html>",
+   "error": null,
+   "stats": {
+    "elements": 3,
+    "attributes": 0,
+    "depth": 3
+   }
+  }
+ },
+ {
+  "text": "<!DOCTYPE html><html><body><p>Hi</p></body></html>",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "<!DOCTYPE html><html><body><p>Hi</p></body></html>",
+   "error": null,
+   "stats": {
+    "elements": 3,
+    "attributes": 0,
+    "depth": 3
+   }
+  }
+ },
+ {
+  "text": "<!DOCTYPE html><html><body><p>Hi</p></body></html>",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "✓ Well-formed XML",
+   "error": null,
+   "stats": {
+    "elements": 3,
+    "attributes": 0,
+    "depth": 3
+   }
+  }
+ },
+ {
+  "text": "<a><![CDATA[ <not> a tag & stuff ]]></a>",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "<a>\n  <![CDATA[ <not> a tag & stuff ]]>\n</a>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<a><![CDATA[ <not> a tag & stuff ]]></a>",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "<a>\n    <![CDATA[ <not> a tag & stuff ]]>\n</a>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<a><![CDATA[ <not> a tag & stuff ]]></a>",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "<a>\n\t<![CDATA[ <not> a tag & stuff ]]>\n</a>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<a><![CDATA[ <not> a tag & stuff ]]></a>",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "<a><![CDATA[ <not> a tag & stuff ]]></a>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<a><![CDATA[ <not> a tag & stuff ]]></a>",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "✓ Well-formed XML",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<a><!-- comment --><b>1</b><!--\n multi\n line\n--></a>",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "<a>\n  <!-- comment -->\n  <b>1</b>\n  <!--\n multi\n line\n-->\n</a>",
+   "error": null,
+   "stats": {
+    "elements": 2,
+    "attributes": 0,
+    "depth": 2
+   }
+  }
+ },
+ {
+  "text": "<a><!-- comment --><b>1</b><!--\n multi\n line\n--></a>",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "<a>\n    <!-- comment -->\n    <b>1</b>\n    <!--\n multi\n line\n-->\n</a>",
+   "error": null,
+   "stats": {
+    "elements": 2,
+    "attributes": 0,
+    "depth": 2
+   }
+  }
+ },
+ {
+  "text": "<a><!-- comment --><b>1</b><!--\n multi\n line\n--></a>",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "<a>\n\t<!-- comment -->\n\t<b>1</b>\n\t<!--\n multi\n line\n-->\n</a>",
+   "error": null,
+   "stats": {
+    "elements": 2,
+    "attributes": 0,
+    "depth": 2
+   }
+  }
+ },
+ {
+  "text": "<a><!-- comment --><b>1</b><!--\n multi\n line\n--></a>",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "<a><b>1</b></a>",
+   "error": null,
+   "stats": {
+    "elements": 2,
+    "attributes": 0,
+    "depth": 2
+   }
+  }
+ },
+ {
+  "text": "<a><!-- comment --><b>1</b><!--\n multi\n line\n--></a>",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "✓ Well-formed XML",
+   "error": null,
+   "stats": {
+    "elements": 2,
+    "attributes": 0,
+    "depth": 2
+   }
+  }
+ },
+ {
+  "text": "<a><?php echo 1; ?><b/></a>",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "<a>\n  <?php echo 1; ?>\n  <b/>\n</a>",
+   "error": null,
+   "stats": {
+    "elements": 2,
+    "attributes": 0,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<a><?php echo 1; ?><b/></a>",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "<a>\n    <?php echo 1; ?>\n    <b/>\n</a>",
+   "error": null,
+   "stats": {
+    "elements": 2,
+    "attributes": 0,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<a><?php echo 1; ?><b/></a>",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "<a>\n\t<?php echo 1; ?>\n\t<b/>\n</a>",
+   "error": null,
+   "stats": {
+    "elements": 2,
+    "attributes": 0,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<a><?php echo 1; ?><b/></a>",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "<a><?php echo 1; ?><b/></a>",
+   "error": null,
+   "stats": {
+    "elements": 2,
+    "attributes": 0,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<a><?php echo 1; ?><b/></a>",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "✓ Well-formed XML",
+   "error": null,
+   "stats": {
+    "elements": 2,
+    "attributes": 0,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<a   x = \"1\"   y='2'\n   z=\"3\"  >t</a>",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "<a   x = \"1\"   y='2'\n   z=\"3\"  >t</a>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 3,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<a   x = \"1\"   y='2'\n   z=\"3\"  >t</a>",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "<a   x = \"1\"   y='2'\n   z=\"3\"  >t</a>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 3,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<a   x = \"1\"   y='2'\n   z=\"3\"  >t</a>",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "<a   x = \"1\"   y='2'\n   z=\"3\"  >t</a>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 3,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<a   x = \"1\"   y='2'\n   z=\"3\"  >t</a>",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "<a x = \"1\" y='2' z=\"3\" >t</a>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 3,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<a   x = \"1\"   y='2'\n   z=\"3\"  >t</a>",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "✓ Well-formed XML",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 3,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<a title=\"has > inside\" other='and < too'>v</a>",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "<a title=\"has > inside\" other='and < too'>v</a>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 2,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<a title=\"has > inside\" other='and < too'>v</a>",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "<a title=\"has > inside\" other='and < too'>v</a>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 2,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<a title=\"has > inside\" other='and < too'>v</a>",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "<a title=\"has > inside\" other='and < too'>v</a>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 2,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<a title=\"has > inside\" other='and < too'>v</a>",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "<a title=\"has > inside\" other='and < too'>v</a>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 2,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<a title=\"has > inside\" other='and < too'>v</a>",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "✓ Well-formed XML",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 2,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<a>\n\n\n<b>\n\n</b>\n\n</a>",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "<a>\n  <b>\n  </b>\n</a>",
+   "error": null,
+   "stats": {
+    "elements": 2,
+    "attributes": 0,
+    "depth": 2
+   }
+  }
+ },
+ {
+  "text": "<a>\n\n\n<b>\n\n</b>\n\n</a>",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "<a>\n    <b>\n    </b>\n</a>",
+   "error": null,
+   "stats": {
+    "elements": 2,
+    "attributes": 0,
+    "depth": 2
+   }
+  }
+ },
+ {
+  "text": "<a>\n\n\n<b>\n\n</b>\n\n</a>",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "<a>\n\t<b>\n\t</b>\n</a>",
+   "error": null,
+   "stats": {
+    "elements": 2,
+    "attributes": 0,
+    "depth": 2
+   }
+  }
+ },
+ {
+  "text": "<a>\n\n\n<b>\n\n</b>\n\n</a>",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "<a><b></b></a>",
+   "error": null,
+   "stats": {
+    "elements": 2,
+    "attributes": 0,
+    "depth": 2
+   }
+  }
+ },
+ {
+  "text": "<a>\n\n\n<b>\n\n</b>\n\n</a>",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "✓ Well-formed XML",
+   "error": null,
+   "stats": {
+    "elements": 2,
+    "attributes": 0,
+    "depth": 2
+   }
+  }
+ },
+ {
+  "text": "<a><b><c><d><e>deep</e></d></c></b></a>",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "<a>\n  <b>\n    <c>\n      <d>\n        <e>deep</e>\n      </d>\n    </c>\n  </b>\n</a>",
+   "error": null,
+   "stats": {
+    "elements": 5,
+    "attributes": 0,
+    "depth": 5
+   }
+  }
+ },
+ {
+  "text": "<a><b><c><d><e>deep</e></d></c></b></a>",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "<a>\n    <b>\n        <c>\n            <d>\n                <e>deep</e>\n            </d>\n        </c>\n    </b>\n</a>",
+   "error": null,
+   "stats": {
+    "elements": 5,
+    "attributes": 0,
+    "depth": 5
+   }
+  }
+ },
+ {
+  "text": "<a><b><c><d><e>deep</e></d></c></b></a>",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "<a>\n\t<b>\n\t\t<c>\n\t\t\t<d>\n\t\t\t\t<e>deep</e>\n\t\t\t</d>\n\t\t</c>\n\t</b>\n</a>",
+   "error": null,
+   "stats": {
+    "elements": 5,
+    "attributes": 0,
+    "depth": 5
+   }
+  }
+ },
+ {
+  "text": "<a><b><c><d><e>deep</e></d></c></b></a>",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "<a><b><c><d><e>deep</e></d></c></b></a>",
+   "error": null,
+   "stats": {
+    "elements": 5,
+    "attributes": 0,
+    "depth": 5
+   }
+  }
+ },
+ {
+  "text": "<a><b><c><d><e>deep</e></d></c></b></a>",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "✓ Well-formed XML",
+   "error": null,
+   "stats": {
+    "elements": 5,
+    "attributes": 0,
+    "depth": 5
+   }
+  }
+ },
+ {
+  "text": "<a>mixed <b>bold</b> and <i>italic</i> text</a>",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "<a>\n  mixed\n  <b>bold</b>\n  and\n  <i>italic</i>\n  text\n</a>",
+   "error": null,
+   "stats": {
+    "elements": 3,
+    "attributes": 0,
+    "depth": 2
+   }
+  }
+ },
+ {
+  "text": "<a>mixed <b>bold</b> and <i>italic</i> text</a>",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "<a>\n    mixed\n    <b>bold</b>\n    and\n    <i>italic</i>\n    text\n</a>",
+   "error": null,
+   "stats": {
+    "elements": 3,
+    "attributes": 0,
+    "depth": 2
+   }
+  }
+ },
+ {
+  "text": "<a>mixed <b>bold</b> and <i>italic</i> text</a>",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "<a>\n\tmixed\n\t<b>bold</b>\n\tand\n\t<i>italic</i>\n\ttext\n</a>",
+   "error": null,
+   "stats": {
+    "elements": 3,
+    "attributes": 0,
+    "depth": 2
+   }
+  }
+ },
+ {
+  "text": "<a>mixed <b>bold</b> and <i>italic</i> text</a>",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "<a>mixed<b>bold</b>and<i>italic</i>text</a>",
+   "error": null,
+   "stats": {
+    "elements": 3,
+    "attributes": 0,
+    "depth": 2
+   }
+  }
+ },
+ {
+  "text": "<a>mixed <b>bold</b> and <i>italic</i> text</a>",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "✓ Well-formed XML",
+   "error": null,
+   "stats": {
+    "elements": 3,
+    "attributes": 0,
+    "depth": 2
+   }
+  }
+ },
+ {
+  "text": "<a>é ü 日本語 😀</a>",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "<a>é ü 日本語 😀</a>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<a>é ü 日本語 😀</a>",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "<a>é ü 日本語 😀</a>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<a>é ü 日本語 😀</a>",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "<a>é ü 日本語 😀</a>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<a>é ü 日本語 😀</a>",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "<a>é ü 日本語 😀</a>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<a>é ü 日本語 😀</a>",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "✓ Well-formed XML",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<rss version=\"2.0\"><channel><title>Feed</title><item><title>One</title><link>https://x.test/1</link></item></channel></rss>",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "<rss version=\"2.0\">\n  <channel>\n    <title>Feed</title>\n    <item>\n      <title>One</title>\n      <link>https://x.test/1</link>\n    </item>\n  </channel>\n</rss>",
+   "error": null,
+   "stats": {
+    "elements": 6,
+    "attributes": 1,
+    "depth": 4
+   }
+  }
+ },
+ {
+  "text": "<rss version=\"2.0\"><channel><title>Feed</title><item><title>One</title><link>https://x.test/1</link></item></channel></rss>",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "<rss version=\"2.0\">\n    <channel>\n        <title>Feed</title>\n        <item>\n            <title>One</title>\n            <link>https://x.test/1</link>\n        </item>\n    </channel>\n</rss>",
+   "error": null,
+   "stats": {
+    "elements": 6,
+    "attributes": 1,
+    "depth": 4
+   }
+  }
+ },
+ {
+  "text": "<rss version=\"2.0\"><channel><title>Feed</title><item><title>One</title><link>https://x.test/1</link></item></channel></rss>",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "<rss version=\"2.0\">\n\t<channel>\n\t\t<title>Feed</title>\n\t\t<item>\n\t\t\t<title>One</title>\n\t\t\t<link>https://x.test/1</link>\n\t\t</item>\n\t</channel>\n</rss>",
+   "error": null,
+   "stats": {
+    "elements": 6,
+    "attributes": 1,
+    "depth": 4
+   }
+  }
+ },
+ {
+  "text": "<rss version=\"2.0\"><channel><title>Feed</title><item><title>One</title><link>https://x.test/1</link></item></channel></rss>",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "<rss version=\"2.0\"><channel><title>Feed</title><item><title>One</title><link>https://x.test/1</link></item></channel></rss>",
+   "error": null,
+   "stats": {
+    "elements": 6,
+    "attributes": 1,
+    "depth": 4
+   }
+  }
+ },
+ {
+  "text": "<rss version=\"2.0\"><channel><title>Feed</title><item><title>One</title><link>https://x.test/1</link></item></channel></rss>",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "✓ Well-formed XML",
+   "error": null,
+   "stats": {
+    "elements": 6,
+    "attributes": 1,
+    "depth": 4
+   }
+  }
+ },
+ {
+  "text": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>https://example.com/</loc><lastmod>2026-01-01</lastmod></url></urlset>",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n  <url>\n    <loc>https://example.com/</loc>\n    <lastmod>2026-01-01</lastmod>\n  </url>\n</urlset>",
+   "error": null,
+   "stats": {
+    "elements": 4,
+    "attributes": 1,
+    "depth": 3
+   }
+  }
+ },
+ {
+  "text": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>https://example.com/</loc><lastmod>2026-01-01</lastmod></url></urlset>",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n    <url>\n        <loc>https://example.com/</loc>\n        <lastmod>2026-01-01</lastmod>\n    </url>\n</urlset>",
+   "error": null,
+   "stats": {
+    "elements": 4,
+    "attributes": 1,
+    "depth": 3
+   }
+  }
+ },
+ {
+  "text": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>https://example.com/</loc><lastmod>2026-01-01</lastmod></url></urlset>",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n\t<url>\n\t\t<loc>https://example.com/</loc>\n\t\t<lastmod>2026-01-01</lastmod>\n\t</url>\n</urlset>",
+   "error": null,
+   "stats": {
+    "elements": 4,
+    "attributes": 1,
+    "depth": 3
+   }
+  }
+ },
+ {
+  "text": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>https://example.com/</loc><lastmod>2026-01-01</lastmod></url></urlset>",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>https://example.com/</loc><lastmod>2026-01-01</lastmod></url></urlset>",
+   "error": null,
+   "stats": {
+    "elements": 4,
+    "attributes": 1,
+    "depth": 3
+   }
+  }
+ },
+ {
+  "text": "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>https://example.com/</loc><lastmod>2026-01-01</lastmod></url></urlset>",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "✓ Well-formed XML",
+   "error": null,
+   "stats": {
+    "elements": 4,
+    "attributes": 1,
+    "depth": 3
+   }
+  }
+ },
+ {
+  "text": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 10 10\"><path d=\"M0 0 L10 10\"/><g><rect x=\"1\" y=\"1\" width=\"2\" height=\"2\"/></g></svg>",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 10 10\">\n  <path d=\"M0 0 L10 10\"/>\n  <g>\n    <rect x=\"1\" y=\"1\" width=\"2\" height=\"2\"/>\n  </g>\n</svg>",
+   "error": null,
+   "stats": {
+    "elements": 4,
+    "attributes": 7,
+    "depth": 2
+   }
+  }
+ },
+ {
+  "text": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 10 10\"><path d=\"M0 0 L10 10\"/><g><rect x=\"1\" y=\"1\" width=\"2\" height=\"2\"/></g></svg>",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 10 10\">\n    <path d=\"M0 0 L10 10\"/>\n    <g>\n        <rect x=\"1\" y=\"1\" width=\"2\" height=\"2\"/>\n    </g>\n</svg>",
+   "error": null,
+   "stats": {
+    "elements": 4,
+    "attributes": 7,
+    "depth": 2
+   }
+  }
+ },
+ {
+  "text": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 10 10\"><path d=\"M0 0 L10 10\"/><g><rect x=\"1\" y=\"1\" width=\"2\" height=\"2\"/></g></svg>",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 10 10\">\n\t<path d=\"M0 0 L10 10\"/>\n\t<g>\n\t\t<rect x=\"1\" y=\"1\" width=\"2\" height=\"2\"/>\n\t</g>\n</svg>",
+   "error": null,
+   "stats": {
+    "elements": 4,
+    "attributes": 7,
+    "depth": 2
+   }
+  }
+ },
+ {
+  "text": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 10 10\"><path d=\"M0 0 L10 10\"/><g><rect x=\"1\" y=\"1\" width=\"2\" height=\"2\"/></g></svg>",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 10 10\"><path d=\"M0 0 L10 10\"/><g><rect x=\"1\" y=\"1\" width=\"2\" height=\"2\"/></g></svg>",
+   "error": null,
+   "stats": {
+    "elements": 4,
+    "attributes": 7,
+    "depth": 2
+   }
+  }
+ },
+ {
+  "text": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 10 10\"><path d=\"M0 0 L10 10\"/><g><rect x=\"1\" y=\"1\" width=\"2\" height=\"2\"/></g></svg>",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "✓ Well-formed XML",
+   "error": null,
+   "stats": {
+    "elements": 4,
+    "attributes": 7,
+    "depth": 2
+   }
+  }
+ },
+ {
+  "text": "﻿<a/>",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "<a/>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 0
+   }
+  }
+ },
+ {
+  "text": "﻿<a/>",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "<a/>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 0
+   }
+  }
+ },
+ {
+  "text": "﻿<a/>",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "<a/>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 0
+   }
+  }
+ },
+ {
+  "text": "﻿<a/>",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "<a/>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 0
+   }
+  }
+ },
+ {
+  "text": "﻿<a/>",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "✓ Well-formed XML",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 0
+   }
+  }
+ },
+ {
+  "text": "  <a>x</a>  ",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "<a>x</a>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "  <a>x</a>  ",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "<a>x</a>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "  <a>x</a>  ",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "<a>x</a>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "  <a>x</a>  ",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "<a>x</a>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "  <a>x</a>  ",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "✓ Well-formed XML",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<a>\t<b>tab</b>\t</a>",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "<a>\n  <b>tab</b>\n</a>",
+   "error": null,
+   "stats": {
+    "elements": 2,
+    "attributes": 0,
+    "depth": 2
+   }
+  }
+ },
+ {
+  "text": "<a>\t<b>tab</b>\t</a>",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "<a>\n    <b>tab</b>\n</a>",
+   "error": null,
+   "stats": {
+    "elements": 2,
+    "attributes": 0,
+    "depth": 2
+   }
+  }
+ },
+ {
+  "text": "<a>\t<b>tab</b>\t</a>",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "<a>\n\t<b>tab</b>\n</a>",
+   "error": null,
+   "stats": {
+    "elements": 2,
+    "attributes": 0,
+    "depth": 2
+   }
+  }
+ },
+ {
+  "text": "<a>\t<b>tab</b>\t</a>",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "<a><b>tab</b></a>",
+   "error": null,
+   "stats": {
+    "elements": 2,
+    "attributes": 0,
+    "depth": 2
+   }
+  }
+ },
+ {
+  "text": "<a>\t<b>tab</b>\t</a>",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "✓ Well-formed XML",
+   "error": null,
+   "stats": {
+    "elements": 2,
+    "attributes": 0,
+    "depth": 2
+   }
+  }
+ },
+ {
+  "text": "<a.b-c_d:e f.g-h_i:j=\"1\"/>",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "<a.b-c_d:e f.g-h_i:j=\"1\"/>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 1,
+    "depth": 0
+   }
+  }
+ },
+ {
+  "text": "<a.b-c_d:e f.g-h_i:j=\"1\"/>",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "<a.b-c_d:e f.g-h_i:j=\"1\"/>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 1,
+    "depth": 0
+   }
+  }
+ },
+ {
+  "text": "<a.b-c_d:e f.g-h_i:j=\"1\"/>",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "<a.b-c_d:e f.g-h_i:j=\"1\"/>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 1,
+    "depth": 0
+   }
+  }
+ },
+ {
+  "text": "<a.b-c_d:e f.g-h_i:j=\"1\"/>",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "<a.b-c_d:e f.g-h_i:j=\"1\"/>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 1,
+    "depth": 0
+   }
+  }
+ },
+ {
+  "text": "<a.b-c_d:e f.g-h_i:j=\"1\"/>",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "✓ Well-formed XML",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 1,
+    "depth": 0
+   }
+  }
+ },
+ {
+  "text": "<_x/>",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "<_x/>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 0
+   }
+  }
+ },
+ {
+  "text": "<_x/>",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "<_x/>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 0
+   }
+  }
+ },
+ {
+  "text": "<_x/>",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "<_x/>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 0
+   }
+  }
+ },
+ {
+  "text": "<_x/>",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "<_x/>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 0
+   }
+  }
+ },
+ {
+  "text": "<_x/>",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "✓ Well-formed XML",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 0
+   }
+  }
+ },
+ {
+  "text": "<a></b  >",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 4: Expected </a> but found </b>",
+   "message": "Expected </a> but found </b>",
+   "line": 1,
+   "column": 4,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a></b  >",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 4: Expected </a> but found </b>",
+   "message": "Expected </a> but found </b>",
+   "line": 1,
+   "column": 4,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a></b  >",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 4: Expected </a> but found </b>",
+   "message": "Expected </a> but found </b>",
+   "line": 1,
+   "column": 4,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a></b  >",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 4: Expected </a> but found </b>",
+   "message": "Expected </a> but found </b>",
+   "line": 1,
+   "column": 4,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a></b  >",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 4: Expected </a> but found </b>",
+   "message": "Expected </a> but found </b>",
+   "line": 1,
+   "column": 4,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a>x</a >",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "<a>x</a >",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<a>x</a >",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "<a>x</a >",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<a>x</a >",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "<a>x</a >",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<a>x</a >",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "<a>x</a >",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<a>x</a >",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "✓ Well-formed XML",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<a b='1' c='2' d='3' e='4'/>",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "<a b='1' c='2' d='3' e='4'/>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 4,
+    "depth": 0
+   }
+  }
+ },
+ {
+  "text": "<a b='1' c='2' d='3' e='4'/>",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "<a b='1' c='2' d='3' e='4'/>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 4,
+    "depth": 0
+   }
+  }
+ },
+ {
+  "text": "<a b='1' c='2' d='3' e='4'/>",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "<a b='1' c='2' d='3' e='4'/>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 4,
+    "depth": 0
+   }
+  }
+ },
+ {
+  "text": "<a b='1' c='2' d='3' e='4'/>",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "<a b='1' c='2' d='3' e='4'/>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 4,
+    "depth": 0
+   }
+  }
+ },
+ {
+  "text": "<a b='1' c='2' d='3' e='4'/>",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "✓ Well-formed XML",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 4,
+    "depth": 0
+   }
+  }
+ },
+ {
+  "text": "<a><b/>text<c/></a>",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "<a>\n  <b/>\n  text\n  <c/>\n</a>",
+   "error": null,
+   "stats": {
+    "elements": 3,
+    "attributes": 0,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<a><b/>text<c/></a>",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "<a>\n    <b/>\n    text\n    <c/>\n</a>",
+   "error": null,
+   "stats": {
+    "elements": 3,
+    "attributes": 0,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<a><b/>text<c/></a>",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "<a>\n\t<b/>\n\ttext\n\t<c/>\n</a>",
+   "error": null,
+   "stats": {
+    "elements": 3,
+    "attributes": 0,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<a><b/>text<c/></a>",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "<a><b/>text<c/></a>",
+   "error": null,
+   "stats": {
+    "elements": 3,
+    "attributes": 0,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<a><b/>text<c/></a>",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "✓ Well-formed XML",
+   "error": null,
+   "stats": {
+    "elements": 3,
+    "attributes": 0,
+    "depth": 1
+   }
+  }
+ },
+ {
+  "text": "<a><b>one</b><b>two</b></a>",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "<a>\n  <b>one</b>\n  <b>two</b>\n</a>",
+   "error": null,
+   "stats": {
+    "elements": 3,
+    "attributes": 0,
+    "depth": 2
+   }
+  }
+ },
+ {
+  "text": "<a><b>one</b><b>two</b></a>",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "<a>\n    <b>one</b>\n    <b>two</b>\n</a>",
+   "error": null,
+   "stats": {
+    "elements": 3,
+    "attributes": 0,
+    "depth": 2
+   }
+  }
+ },
+ {
+  "text": "<a><b>one</b><b>two</b></a>",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "<a>\n\t<b>one</b>\n\t<b>two</b>\n</a>",
+   "error": null,
+   "stats": {
+    "elements": 3,
+    "attributes": 0,
+    "depth": 2
+   }
+  }
+ },
+ {
+  "text": "<a><b>one</b><b>two</b></a>",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "<a><b>one</b><b>two</b></a>",
+   "error": null,
+   "stats": {
+    "elements": 3,
+    "attributes": 0,
+    "depth": 2
+   }
+  }
+ },
+ {
+  "text": "<a><b>one</b><b>two</b></a>",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "✓ Well-formed XML",
+   "error": null,
+   "stats": {
+    "elements": 3,
+    "attributes": 0,
+    "depth": 2
+   }
+  }
+ },
+ {
+  "text": "<a>\r\n  <b>crlf</b>\r\n</a>",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "<a>\n  <b>crlf</b>\n</a>",
+   "error": null,
+   "stats": {
+    "elements": 2,
+    "attributes": 0,
+    "depth": 2
+   }
+  }
+ },
+ {
+  "text": "<a>\r\n  <b>crlf</b>\r\n</a>",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "<a>\n    <b>crlf</b>\n</a>",
+   "error": null,
+   "stats": {
+    "elements": 2,
+    "attributes": 0,
+    "depth": 2
+   }
+  }
+ },
+ {
+  "text": "<a>\r\n  <b>crlf</b>\r\n</a>",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "<a>\n\t<b>crlf</b>\n</a>",
+   "error": null,
+   "stats": {
+    "elements": 2,
+    "attributes": 0,
+    "depth": 2
+   }
+  }
+ },
+ {
+  "text": "<a>\r\n  <b>crlf</b>\r\n</a>",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "<a><b>crlf</b></a>",
+   "error": null,
+   "stats": {
+    "elements": 2,
+    "attributes": 0,
+    "depth": 2
+   }
+  }
+ },
+ {
+  "text": "<a>\r\n  <b>crlf</b>\r\n</a>",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "✓ Well-formed XML",
+   "error": null,
+   "stats": {
+    "elements": 2,
+    "attributes": 0,
+    "depth": 2
+   }
+  }
+ },
+ {
+  "text": "<?pi?><a/><!-- after -->",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "<?pi?>\n<a/>\n<!-- after -->",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 0
+   }
+  }
+ },
+ {
+  "text": "<?pi?><a/><!-- after -->",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "<?pi?>\n<a/>\n<!-- after -->",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 0
+   }
+  }
+ },
+ {
+  "text": "<?pi?><a/><!-- after -->",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "<?pi?>\n<a/>\n<!-- after -->",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 0
+   }
+  }
+ },
+ {
+  "text": "<?pi?><a/><!-- after -->",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "<?pi?><a/>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 0
+   }
+  }
+ },
+ {
+  "text": "<?pi?><a/><!-- after -->",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "✓ Well-formed XML",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 0
+   }
+  }
+ },
+ {
+  "text": "<a/><?pi trailing?>",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "<a/>\n<?pi trailing?>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 0
+   }
+  }
+ },
+ {
+  "text": "<a/><?pi trailing?>",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "<a/>\n<?pi trailing?>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 0
+   }
+  }
+ },
+ {
+  "text": "<a/><?pi trailing?>",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "<a/>\n<?pi trailing?>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 0
+   }
+  }
+ },
+ {
+  "text": "<a/><?pi trailing?>",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "<a/><?pi trailing?>",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 0
+   }
+  }
+ },
+ {
+  "text": "<a/><?pi trailing?>",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "✓ Well-formed XML",
+   "error": null,
+   "stats": {
+    "elements": 1,
+    "attributes": 0,
+    "depth": 0
+   }
+  }
+ },
+ {
+  "text": "<a>",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: <a> is never closed",
+   "message": "<a> is never closed",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a>",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: <a> is never closed",
+   "message": "<a> is never closed",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a>",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: <a> is never closed",
+   "message": "<a> is never closed",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a>",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: <a> is never closed",
+   "message": "<a> is never closed",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a>",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: <a> is never closed",
+   "message": "<a> is never closed",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "</a>",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: Closing tag </a> has no matching opening tag",
+   "message": "Closing tag </a> has no matching opening tag",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "</a>",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: Closing tag </a> has no matching opening tag",
+   "message": "Closing tag </a> has no matching opening tag",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "</a>",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: Closing tag </a> has no matching opening tag",
+   "message": "Closing tag </a> has no matching opening tag",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "</a>",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: Closing tag </a> has no matching opening tag",
+   "message": "Closing tag </a> has no matching opening tag",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "</a>",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: Closing tag </a> has no matching opening tag",
+   "message": "Closing tag </a> has no matching opening tag",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a></b>",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 4: Expected </a> but found </b>",
+   "message": "Expected </a> but found </b>",
+   "line": 1,
+   "column": 4,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a></b>",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 4: Expected </a> but found </b>",
+   "message": "Expected </a> but found </b>",
+   "line": 1,
+   "column": 4,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a></b>",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 4: Expected </a> but found </b>",
+   "message": "Expected </a> but found </b>",
+   "line": 1,
+   "column": 4,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a></b>",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 4: Expected </a> but found </b>",
+   "message": "Expected </a> but found </b>",
+   "line": 1,
+   "column": 4,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a></b>",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 4: Expected </a> but found </b>",
+   "message": "Expected </a> but found </b>",
+   "line": 1,
+   "column": 4,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a><b></a></b>",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 7: Expected </b> but found </a>",
+   "message": "Expected </b> but found </a>",
+   "line": 1,
+   "column": 7,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a><b></a></b>",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 7: Expected </b> but found </a>",
+   "message": "Expected </b> but found </a>",
+   "line": 1,
+   "column": 7,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a><b></a></b>",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 7: Expected </b> but found </a>",
+   "message": "Expected </b> but found </a>",
+   "line": 1,
+   "column": 7,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a><b></a></b>",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 7: Expected </b> but found </a>",
+   "message": "Expected </b> but found </a>",
+   "line": 1,
+   "column": 7,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a><b></a></b>",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 7: Expected </b> but found </a>",
+   "message": "Expected </b> but found </a>",
+   "line": 1,
+   "column": 7,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a/><b/>",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: XML documents must have exactly one root element",
+   "message": "XML documents must have exactly one root element",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a/><b/>",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: XML documents must have exactly one root element",
+   "message": "XML documents must have exactly one root element",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a/><b/>",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: XML documents must have exactly one root element",
+   "message": "XML documents must have exactly one root element",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a/><b/>",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: XML documents must have exactly one root element",
+   "message": "XML documents must have exactly one root element",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a/><b/>",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: XML documents must have exactly one root element",
+   "message": "XML documents must have exactly one root element",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "text only",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: Text outside the root element",
+   "message": "Text outside the root element",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "text only",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: Text outside the root element",
+   "message": "Text outside the root element",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "text only",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: Text outside the root element",
+   "message": "Text outside the root element",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "text only",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: Text outside the root element",
+   "message": "Text outside the root element",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "text only",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: Text outside the root element",
+   "message": "Text outside the root element",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a/>text",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 5: Text outside the root element",
+   "message": "Text outside the root element",
+   "line": 1,
+   "column": 5,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a/>text",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 5: Text outside the root element",
+   "message": "Text outside the root element",
+   "line": 1,
+   "column": 5,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a/>text",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 5: Text outside the root element",
+   "message": "Text outside the root element",
+   "line": 1,
+   "column": 5,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a/>text",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 5: Text outside the root element",
+   "message": "Text outside the root element",
+   "line": 1,
+   "column": 5,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a/>text",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 5: Text outside the root element",
+   "message": "Text outside the root element",
+   "line": 1,
+   "column": 5,
+   "stats": null
+  }
+ },
+ {
+  "text": "<!-- no root -->",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: No root element found",
+   "message": "No root element found",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "<!-- no root -->",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: No root element found",
+   "message": "No root element found",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "<!-- no root -->",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: No root element found",
+   "message": "No root element found",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "<!-- no root -->",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: No root element found",
+   "message": "No root element found",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "<!-- no root -->",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: No root element found",
+   "message": "No root element found",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a><!-- unclosed </a>",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 4: Comment is never closed (missing -->)",
+   "message": "Comment is never closed (missing -->)",
+   "line": 1,
+   "column": 4,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a><!-- unclosed </a>",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 4: Comment is never closed (missing -->)",
+   "message": "Comment is never closed (missing -->)",
+   "line": 1,
+   "column": 4,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a><!-- unclosed </a>",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 4: Comment is never closed (missing -->)",
+   "message": "Comment is never closed (missing -->)",
+   "line": 1,
+   "column": 4,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a><!-- unclosed </a>",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 4: Comment is never closed (missing -->)",
+   "message": "Comment is never closed (missing -->)",
+   "line": 1,
+   "column": 4,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a><!-- unclosed </a>",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 4: Comment is never closed (missing -->)",
+   "message": "Comment is never closed (missing -->)",
+   "line": 1,
+   "column": 4,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a><![CDATA[ unclosed </a>",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 4: CDATA section is never closed (missing ]]>)",
+   "message": "CDATA section is never closed (missing ]]>)",
+   "line": 1,
+   "column": 4,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a><![CDATA[ unclosed </a>",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 4: CDATA section is never closed (missing ]]>)",
+   "message": "CDATA section is never closed (missing ]]>)",
+   "line": 1,
+   "column": 4,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a><![CDATA[ unclosed </a>",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 4: CDATA section is never closed (missing ]]>)",
+   "message": "CDATA section is never closed (missing ]]>)",
+   "line": 1,
+   "column": 4,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a><![CDATA[ unclosed </a>",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 4: CDATA section is never closed (missing ]]>)",
+   "message": "CDATA section is never closed (missing ]]>)",
+   "line": 1,
+   "column": 4,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a><![CDATA[ unclosed </a>",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 4: CDATA section is never closed (missing ]]>)",
+   "message": "CDATA section is never closed (missing ]]>)",
+   "line": 1,
+   "column": 4,
+   "stats": null
+  }
+ },
+ {
+  "text": "<?xml version='1.0' <a/>",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: Processing instruction is never closed (missing ?>)",
+   "message": "Processing instruction is never closed (missing ?>)",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "<?xml version='1.0' <a/>",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: Processing instruction is never closed (missing ?>)",
+   "message": "Processing instruction is never closed (missing ?>)",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "<?xml version='1.0' <a/>",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: Processing instruction is never closed (missing ?>)",
+   "message": "Processing instruction is never closed (missing ?>)",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "<?xml version='1.0' <a/>",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: Processing instruction is never closed (missing ?>)",
+   "message": "Processing instruction is never closed (missing ?>)",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "<?xml version='1.0' <a/>",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: Processing instruction is never closed (missing ?>)",
+   "message": "Processing instruction is never closed (missing ?>)",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "<!DOCTYPE a [ <!ENTITY x 'y'> <a/>",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: Declaration is never closed",
+   "message": "Declaration is never closed",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "<!DOCTYPE a [ <!ENTITY x 'y'> <a/>",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: Declaration is never closed",
+   "message": "Declaration is never closed",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "<!DOCTYPE a [ <!ENTITY x 'y'> <a/>",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: Declaration is never closed",
+   "message": "Declaration is never closed",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "<!DOCTYPE a [ <!ENTITY x 'y'> <a/>",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: Declaration is never closed",
+   "message": "Declaration is never closed",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "<!DOCTYPE a [ <!ENTITY x 'y'> <a/>",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: Declaration is never closed",
+   "message": "Declaration is never closed",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a <b>",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 4: Unexpected “<” inside a tag",
+   "message": "Unexpected “<” inside a tag",
+   "line": 1,
+   "column": 4,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a <b>",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 4: Unexpected “<” inside a tag",
+   "message": "Unexpected “<” inside a tag",
+   "line": 1,
+   "column": 4,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a <b>",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 4: Unexpected “<” inside a tag",
+   "message": "Unexpected “<” inside a tag",
+   "line": 1,
+   "column": 4,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a <b>",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 4: Unexpected “<” inside a tag",
+   "message": "Unexpected “<” inside a tag",
+   "line": 1,
+   "column": 4,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a <b>",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 4: Unexpected “<” inside a tag",
+   "message": "Unexpected “<” inside a tag",
+   "line": 1,
+   "column": 4,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: Tag is never closed (missing >)",
+   "message": "Tag is never closed (missing >)",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: Tag is never closed (missing >)",
+   "message": "Tag is never closed (missing >)",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: Tag is never closed (missing >)",
+   "message": "Tag is never closed (missing >)",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: Tag is never closed (missing >)",
+   "message": "Tag is never closed (missing >)",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: Tag is never closed (missing >)",
+   "message": "Tag is never closed (missing >)",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a b=\"unclosed></a>",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: Tag is never closed (missing >)",
+   "message": "Tag is never closed (missing >)",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a b=\"unclosed></a>",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: Tag is never closed (missing >)",
+   "message": "Tag is never closed (missing >)",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a b=\"unclosed></a>",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: Tag is never closed (missing >)",
+   "message": "Tag is never closed (missing >)",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a b=\"unclosed></a>",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: Tag is never closed (missing >)",
+   "message": "Tag is never closed (missing >)",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a b=\"unclosed></a>",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: Tag is never closed (missing >)",
+   "message": "Tag is never closed (missing >)",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "<1a/>",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: Invalid tag “<1a/>”",
+   "message": "Invalid tag “<1a/>”",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "<1a/>",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: Invalid tag “<1a/>”",
+   "message": "Invalid tag “<1a/>”",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "<1a/>",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: Invalid tag “<1a/>”",
+   "message": "Invalid tag “<1a/>”",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "<1a/>",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: Invalid tag “<1a/>”",
+   "message": "Invalid tag “<1a/>”",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "<1a/>",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: Invalid tag “<1a/>”",
+   "message": "Invalid tag “<1a/>”",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "< a/>",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: Invalid tag “< a/>”",
+   "message": "Invalid tag “< a/>”",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "< a/>",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: Invalid tag “< a/>”",
+   "message": "Invalid tag “< a/>”",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "< a/>",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: Invalid tag “< a/>”",
+   "message": "Invalid tag “< a/>”",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "< a/>",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: Invalid tag “< a/>”",
+   "message": "Invalid tag “< a/>”",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "< a/>",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: Invalid tag “< a/>”",
+   "message": "Invalid tag “< a/>”",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "</ a>",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: Closing tag </a> has no matching opening tag",
+   "message": "Closing tag </a> has no matching opening tag",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "</ a>",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: Closing tag </a> has no matching opening tag",
+   "message": "Closing tag </a> has no matching opening tag",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "</ a>",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: Closing tag </a> has no matching opening tag",
+   "message": "Closing tag </a> has no matching opening tag",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "</ a>",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: Closing tag </a> has no matching opening tag",
+   "message": "Closing tag </a> has no matching opening tag",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "</ a>",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: Closing tag </a> has no matching opening tag",
+   "message": "Closing tag </a> has no matching opening tag",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a></1a>",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 4: Invalid closing tag “</1a>”",
+   "message": "Invalid closing tag “</1a>”",
+   "line": 1,
+   "column": 4,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a></1a>",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 4: Invalid closing tag “</1a>”",
+   "message": "Invalid closing tag “</1a>”",
+   "line": 1,
+   "column": 4,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a></1a>",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 4: Invalid closing tag “</1a>”",
+   "message": "Invalid closing tag “</1a>”",
+   "line": 1,
+   "column": 4,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a></1a>",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 4: Invalid closing tag “</1a>”",
+   "message": "Invalid closing tag “</1a>”",
+   "line": 1,
+   "column": 4,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a></1a>",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 4: Invalid closing tag “</1a>”",
+   "message": "Invalid closing tag “</1a>”",
+   "line": 1,
+   "column": 4,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a b=1/>",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 3: Malformed attribute in <a>",
+   "message": "Malformed attribute in <a>",
+   "line": 1,
+   "column": 3,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a b=1/>",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 3: Malformed attribute in <a>",
+   "message": "Malformed attribute in <a>",
+   "line": 1,
+   "column": 3,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a b=1/>",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 3: Malformed attribute in <a>",
+   "message": "Malformed attribute in <a>",
+   "line": 1,
+   "column": 3,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a b=1/>",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 3: Malformed attribute in <a>",
+   "message": "Malformed attribute in <a>",
+   "line": 1,
+   "column": 3,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a b=1/>",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 3: Malformed attribute in <a>",
+   "message": "Malformed attribute in <a>",
+   "line": 1,
+   "column": 3,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a b/>",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 3: Malformed attribute in <a>",
+   "message": "Malformed attribute in <a>",
+   "line": 1,
+   "column": 3,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a b/>",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 3: Malformed attribute in <a>",
+   "message": "Malformed attribute in <a>",
+   "line": 1,
+   "column": 3,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a b/>",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 3: Malformed attribute in <a>",
+   "message": "Malformed attribute in <a>",
+   "line": 1,
+   "column": 3,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a b/>",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 3: Malformed attribute in <a>",
+   "message": "Malformed attribute in <a>",
+   "line": 1,
+   "column": 3,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a b/>",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 3: Malformed attribute in <a>",
+   "message": "Malformed attribute in <a>",
+   "line": 1,
+   "column": 3,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a b=\"1\" b=\"2\"/>",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: Duplicate attribute “b” in <a>",
+   "message": "Duplicate attribute “b” in <a>",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a b=\"1\" b=\"2\"/>",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: Duplicate attribute “b” in <a>",
+   "message": "Duplicate attribute “b” in <a>",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a b=\"1\" b=\"2\"/>",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: Duplicate attribute “b” in <a>",
+   "message": "Duplicate attribute “b” in <a>",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a b=\"1\" b=\"2\"/>",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: Duplicate attribute “b” in <a>",
+   "message": "Duplicate attribute “b” in <a>",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a b=\"1\" b=\"2\"/>",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: Duplicate attribute “b” in <a>",
+   "message": "Duplicate attribute “b” in <a>",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a b=\"1\"c=\"2\"/>",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 9: Malformed attribute in <a>",
+   "message": "Malformed attribute in <a>",
+   "line": 1,
+   "column": 9,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a b=\"1\"c=\"2\"/>",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 9: Malformed attribute in <a>",
+   "message": "Malformed attribute in <a>",
+   "line": 1,
+   "column": 9,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a b=\"1\"c=\"2\"/>",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 9: Malformed attribute in <a>",
+   "message": "Malformed attribute in <a>",
+   "line": 1,
+   "column": 9,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a b=\"1\"c=\"2\"/>",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 9: Malformed attribute in <a>",
+   "message": "Malformed attribute in <a>",
+   "line": 1,
+   "column": 9,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a b=\"1\"c=\"2\"/>",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 9: Malformed attribute in <a>",
+   "message": "Malformed attribute in <a>",
+   "line": 1,
+   "column": 9,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a b = '1' ? />",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 11: Malformed attribute in <a>",
+   "message": "Malformed attribute in <a>",
+   "line": 1,
+   "column": 11,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a b = '1' ? />",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 11: Malformed attribute in <a>",
+   "message": "Malformed attribute in <a>",
+   "line": 1,
+   "column": 11,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a b = '1' ? />",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 11: Malformed attribute in <a>",
+   "message": "Malformed attribute in <a>",
+   "line": 1,
+   "column": 11,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a b = '1' ? />",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 11: Malformed attribute in <a>",
+   "message": "Malformed attribute in <a>",
+   "line": 1,
+   "column": 11,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a b = '1' ? />",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 11: Malformed attribute in <a>",
+   "message": "Malformed attribute in <a>",
+   "line": 1,
+   "column": 11,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a>\n  <b>\n    <c>\n  </b>\n</a>",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 4, column 3: Expected </c> but found </b>",
+   "message": "Expected </c> but found </b>",
+   "line": 4,
+   "column": 3,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a>\n  <b>\n    <c>\n  </b>\n</a>",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "",
+   "error": "Line 4, column 3: Expected </c> but found </b>",
+   "message": "Expected </c> but found </b>",
+   "line": 4,
+   "column": 3,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a>\n  <b>\n    <c>\n  </b>\n</a>",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "",
+   "error": "Line 4, column 3: Expected </c> but found </b>",
+   "message": "Expected </c> but found </b>",
+   "line": 4,
+   "column": 3,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a>\n  <b>\n    <c>\n  </b>\n</a>",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 4, column 3: Expected </c> but found </b>",
+   "message": "Expected </c> but found </b>",
+   "line": 4,
+   "column": 3,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a>\n  <b>\n    <c>\n  </b>\n</a>",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 4, column 3: Expected </c> but found </b>",
+   "message": "Expected </c> but found </b>",
+   "line": 4,
+   "column": 3,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a>\n<b></c>\n</a>",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 2, column 4: Expected </b> but found </c>",
+   "message": "Expected </b> but found </c>",
+   "line": 2,
+   "column": 4,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a>\n<b></c>\n</a>",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "",
+   "error": "Line 2, column 4: Expected </b> but found </c>",
+   "message": "Expected </b> but found </c>",
+   "line": 2,
+   "column": 4,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a>\n<b></c>\n</a>",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "",
+   "error": "Line 2, column 4: Expected </b> but found </c>",
+   "message": "Expected </b> but found </c>",
+   "line": 2,
+   "column": 4,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a>\n<b></c>\n</a>",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 2, column 4: Expected </b> but found </c>",
+   "message": "Expected </b> but found </c>",
+   "line": 2,
+   "column": 4,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a>\n<b></c>\n</a>",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 2, column 4: Expected </b> but found </c>",
+   "message": "Expected </b> but found </c>",
+   "line": 2,
+   "column": 4,
+   "stats": null
+  }
+ },
+ {
+  "text": "",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": null,
+   "stats": null
+  }
+ },
+ {
+  "text": "",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "",
+   "error": null,
+   "stats": null
+  }
+ },
+ {
+  "text": "",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "",
+   "error": null,
+   "stats": null
+  }
+ },
+ {
+  "text": "",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": null,
+   "stats": null
+  }
+ },
+ {
+  "text": "",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": null,
+   "stats": null
+  }
+ },
+ {
+  "text": "   ",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": null,
+   "stats": null
+  }
+ },
+ {
+  "text": "   ",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "",
+   "error": null,
+   "stats": null
+  }
+ },
+ {
+  "text": "   ",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "",
+   "error": null,
+   "stats": null
+  }
+ },
+ {
+  "text": "   ",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": null,
+   "stats": null
+  }
+ },
+ {
+  "text": "   ",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": null,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a>x</a>\n<b>y</b>",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: XML documents must have exactly one root element",
+   "message": "XML documents must have exactly one root element",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a>x</a>\n<b>y</b>",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: XML documents must have exactly one root element",
+   "message": "XML documents must have exactly one root element",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a>x</a>\n<b>y</b>",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: XML documents must have exactly one root element",
+   "message": "XML documents must have exactly one root element",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a>x</a>\n<b>y</b>",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: XML documents must have exactly one root element",
+   "message": "XML documents must have exactly one root element",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a>x</a>\n<b>y</b>",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: XML documents must have exactly one root element",
+   "message": "XML documents must have exactly one root element",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "x<a/>",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: Text outside the root element",
+   "message": "Text outside the root element",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "x<a/>",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: Text outside the root element",
+   "message": "Text outside the root element",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "x<a/>",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: Text outside the root element",
+   "message": "Text outside the root element",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "x<a/>",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: Text outside the root element",
+   "message": "Text outside the root element",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "x<a/>",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: Text outside the root element",
+   "message": "Text outside the root element",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a></a></a>",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 8: Closing tag </a> has no matching opening tag",
+   "message": "Closing tag </a> has no matching opening tag",
+   "line": 1,
+   "column": 8,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a></a></a>",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 8: Closing tag </a> has no matching opening tag",
+   "message": "Closing tag </a> has no matching opening tag",
+   "line": 1,
+   "column": 8,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a></a></a>",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 8: Closing tag </a> has no matching opening tag",
+   "message": "Closing tag </a> has no matching opening tag",
+   "line": 1,
+   "column": 8,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a></a></a>",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 8: Closing tag </a> has no matching opening tag",
+   "message": "Closing tag </a> has no matching opening tag",
+   "line": 1,
+   "column": 8,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a></a></a>",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 8: Closing tag </a> has no matching opening tag",
+   "message": "Closing tag </a> has no matching opening tag",
+   "line": 1,
+   "column": 8,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a/></a>",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 5: Closing tag </a> has no matching opening tag",
+   "message": "Closing tag </a> has no matching opening tag",
+   "line": 1,
+   "column": 5,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a/></a>",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 5: Closing tag </a> has no matching opening tag",
+   "message": "Closing tag </a> has no matching opening tag",
+   "line": 1,
+   "column": 5,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a/></a>",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 5: Closing tag </a> has no matching opening tag",
+   "message": "Closing tag </a> has no matching opening tag",
+   "line": 1,
+   "column": 5,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a/></a>",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 5: Closing tag </a> has no matching opening tag",
+   "message": "Closing tag </a> has no matching opening tag",
+   "line": 1,
+   "column": 5,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a/></a>",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 5: Closing tag </a> has no matching opening tag",
+   "message": "Closing tag </a> has no matching opening tag",
+   "line": 1,
+   "column": 5,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a><b/></a>extra",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 12: Text outside the root element",
+   "message": "Text outside the root element",
+   "line": 1,
+   "column": 12,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a><b/></a>extra",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 12: Text outside the root element",
+   "message": "Text outside the root element",
+   "line": 1,
+   "column": 12,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a><b/></a>extra",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 12: Text outside the root element",
+   "message": "Text outside the root element",
+   "line": 1,
+   "column": 12,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a><b/></a>extra",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 12: Text outside the root element",
+   "message": "Text outside the root element",
+   "line": 1,
+   "column": 12,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a><b/></a>extra",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 12: Text outside the root element",
+   "message": "Text outside the root element",
+   "line": 1,
+   "column": 12,
+   "stats": null
+  }
+ },
+ {
+  "text": "<!DOCTYPE a>",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: No root element found",
+   "message": "No root element found",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "<!DOCTYPE a>",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: No root element found",
+   "message": "No root element found",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "<!DOCTYPE a>",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: No root element found",
+   "message": "No root element found",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "<!DOCTYPE a>",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: No root element found",
+   "message": "No root element found",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "<!DOCTYPE a>",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 1: No root element found",
+   "message": "No root element found",
+   "line": 1,
+   "column": 1,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a>😀<b></a>",
+  "mode": "format",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 9: Expected </b> but found </a>",
+   "message": "Expected </b> but found </a>",
+   "line": 1,
+   "column": 9,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a>😀<b></a>",
+  "mode": "format",
+  "indent": "4",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 9: Expected </b> but found </a>",
+   "message": "Expected </b> but found </a>",
+   "line": 1,
+   "column": 9,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a>😀<b></a>",
+  "mode": "format",
+  "indent": "tab",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 9: Expected </b> but found </a>",
+   "message": "Expected </b> but found </a>",
+   "line": 1,
+   "column": 9,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a>😀<b></a>",
+  "mode": "minify",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 9: Expected </b> but found </a>",
+   "message": "Expected </b> but found </a>",
+   "line": 1,
+   "column": 9,
+   "stats": null
+  }
+ },
+ {
+  "text": "<a>😀<b></a>",
+  "mode": "validate",
+  "indent": "2",
+  "result": {
+   "out": "",
+   "error": "Line 1, column 9: Expected </b> but found </a>",
+   "message": "Expected </b> but found </a>",
+   "line": 1,
+   "column": 9,
+   "stats": null
+  }
+ }
+]

@@ -1,0 +1,4172 @@
+[
+ {
+  "x": "0",
+  "formatNumber": "0",
+  "formatNumber4": "0",
+  "formatPercent": "0.0%",
+  "chartLabel": "0",
+  "histogramLabel": "0",
+  "localeString": "0"
+ },
+ {
+  "x": "1",
+  "formatNumber": "1",
+  "formatNumber4": "1",
+  "formatPercent": "100.0%",
+  "chartLabel": "1",
+  "histogramLabel": "1",
+  "localeString": "1"
+ },
+ {
+  "x": "-1",
+  "formatNumber": "-1",
+  "formatNumber4": "-1",
+  "formatPercent": "-100.0%",
+  "chartLabel": "-1",
+  "histogramLabel": "-1",
+  "localeString": "-1"
+ },
+ {
+  "x": "0.5",
+  "formatNumber": "0.5",
+  "formatNumber4": "0.5",
+  "formatPercent": "50.0%",
+  "chartLabel": "0.5",
+  "histogramLabel": "0.5",
+  "localeString": "0.5"
+ },
+ {
+  "x": "0.125",
+  "formatNumber": "0.13",
+  "formatNumber4": "0.125",
+  "formatPercent": "12.5%",
+  "chartLabel": "0.125",
+  "histogramLabel": "0.125",
+  "localeString": "0.125"
+ },
+ {
+  "x": "0.1235",
+  "formatNumber": "0.12",
+  "formatNumber4": "0.1235",
+  "formatPercent": "12.3%",
+  "chartLabel": "0.124",
+  "histogramLabel": "0.124",
+  "localeString": "0.124"
+ },
+ {
+  "x": "1.005",
+  "formatNumber": "1.01",
+  "formatNumber4": "1.005",
+  "formatPercent": "100.5%",
+  "chartLabel": "1.005",
+  "histogramLabel": "1.005",
+  "localeString": "1.005"
+ },
+ {
+  "x": "2.5",
+  "formatNumber": "2.5",
+  "formatNumber4": "2.5",
+  "formatPercent": "250.0%",
+  "chartLabel": "2.5",
+  "histogramLabel": "2.5",
+  "localeString": "2.5"
+ },
+ {
+  "x": "3.14159265",
+  "formatNumber": "3.14",
+  "formatNumber4": "3.1416",
+  "formatPercent": "314.2%",
+  "chartLabel": "3.142",
+  "histogramLabel": "3.142",
+  "localeString": "3.142"
+ },
+ {
+  "x": "12.3456",
+  "formatNumber": "12.35",
+  "formatNumber4": "12.3456",
+  "formatPercent": "1234.6%",
+  "chartLabel": "12.35",
+  "histogramLabel": "12.35",
+  "localeString": "12.346"
+ },
+ {
+  "x": "999.95",
+  "formatNumber": "999.95",
+  "formatNumber4": "999.95",
+  "formatPercent": "99995.0%",
+  "chartLabel": "1,000",
+  "histogramLabel": "1,000",
+  "localeString": "999.95"
+ },
+ {
+  "x": "1234.5678",
+  "formatNumber": "1,234.57",
+  "formatNumber4": "1,234.5678",
+  "formatPercent": "123456.8%",
+  "chartLabel": "1,235",
+  "histogramLabel": "1,235",
+  "localeString": "1,234.568"
+ },
+ {
+  "x": "9999.5",
+  "formatNumber": "9,999.5",
+  "formatNumber4": "9,999.5",
+  "formatPercent": "999950.0%",
+  "chartLabel": "10,000",
+  "histogramLabel": "10,000",
+  "localeString": "9,999.5"
+ },
+ {
+  "x": "10000",
+  "formatNumber": "10,000",
+  "formatNumber4": "10,000",
+  "formatPercent": "1000000.0%",
+  "chartLabel": "10k",
+  "histogramLabel": "10,000",
+  "localeString": "10,000"
+ },
+ {
+  "x": "12345.678",
+  "formatNumber": "12,345.68",
+  "formatNumber4": "12,345.678",
+  "formatPercent": "1234567.8%",
+  "chartLabel": "12k",
+  "histogramLabel": "12,350",
+  "localeString": "12,345.678"
+ },
+ {
+  "x": "99999",
+  "formatNumber": "99,999",
+  "formatNumber4": "99,999",
+  "formatPercent": "9999900.0%",
+  "chartLabel": "100k",
+  "histogramLabel": "100,000",
+  "localeString": "99,999"
+ },
+ {
+  "x": "999999",
+  "formatNumber": "999,999",
+  "formatNumber4": "999,999",
+  "formatPercent": "99999900.0%",
+  "chartLabel": "1000k",
+  "histogramLabel": "1,000,000",
+  "localeString": "999,999"
+ },
+ {
+  "x": "1000000",
+  "formatNumber": "1,000,000",
+  "formatNumber4": "1,000,000",
+  "formatPercent": "100000000.0%",
+  "chartLabel": "1.0M",
+  "histogramLabel": "1,000,000",
+  "localeString": "1,000,000"
+ },
+ {
+  "x": "1234567.89",
+  "formatNumber": "1,234,567.89",
+  "formatNumber4": "1,234,567.89",
+  "formatPercent": "123456789.0%",
+  "chartLabel": "1.2M",
+  "histogramLabel": "1,235,000",
+  "localeString": "1,234,567.89"
+ },
+ {
+  "x": "-1234567.89",
+  "formatNumber": "-1,234,567.89",
+  "formatNumber4": "-1,234,567.89",
+  "formatPercent": "-123456789.0%",
+  "chartLabel": "-1.2M",
+  "histogramLabel": "-1,235,000",
+  "localeString": "-1,234,567.89"
+ },
+ {
+  "x": "1000000000",
+  "formatNumber": "1,000,000,000",
+  "formatNumber4": "1,000,000,000",
+  "formatPercent": "100000000000.0%",
+  "chartLabel": "1.0B",
+  "histogramLabel": "1,000,000,000",
+  "localeString": "1,000,000,000"
+ },
+ {
+  "x": "2500000000",
+  "formatNumber": "2,500,000,000",
+  "formatNumber4": "2,500,000,000",
+  "formatPercent": "250000000000.0%",
+  "chartLabel": "2.5B",
+  "histogramLabel": "2,500,000,000",
+  "localeString": "2,500,000,000"
+ },
+ {
+  "x": "-3000000000",
+  "formatNumber": "-3,000,000,000",
+  "formatNumber4": "-3,000,000,000",
+  "formatPercent": "-300000000000.0%",
+  "chartLabel": "-3.0B",
+  "histogramLabel": "-3,000,000,000",
+  "localeString": "-3,000,000,000"
+ },
+ {
+  "x": "1000000000000",
+  "formatNumber": "1,000,000,000,000",
+  "formatNumber4": "1,000,000,000,000",
+  "formatPercent": "100000000000000.0%",
+  "chartLabel": "1000.0B",
+  "histogramLabel": "1,000,000,000,000",
+  "localeString": "1,000,000,000,000"
+ },
+ {
+  "x": "1e+21",
+  "formatNumber": "1,000,000,000,000,000,000,000",
+  "formatNumber4": "1,000,000,000,000,000,000,000",
+  "formatPercent": "1e+23%",
+  "chartLabel": "1000000000000.0B",
+  "histogramLabel": "1,000,000,000,000,000,000,000",
+  "localeString": "1,000,000,000,000,000,000,000"
+ },
+ {
+  "x": "1e-7",
+  "formatNumber": "0",
+  "formatNumber4": "0",
+  "formatPercent": "0.0%",
+  "chartLabel": "0",
+  "histogramLabel": "0",
+  "localeString": "0"
+ },
+ {
+  "x": "0.00012345",
+  "formatNumber": "0",
+  "formatNumber4": "0.0001",
+  "formatPercent": "0.0%",
+  "chartLabel": "0",
+  "histogramLabel": "0",
+  "localeString": "0"
+ },
+ {
+  "x": "123456789.123",
+  "formatNumber": "123,456,789.12",
+  "formatNumber4": "123,456,789.123",
+  "formatPercent": "12345678912.3%",
+  "chartLabel": "123.5M",
+  "histogramLabel": "123,500,000",
+  "localeString": "123,456,789.123"
+ },
+ {
+  "x": "0.3333333333333333",
+  "formatNumber": "0.33",
+  "formatNumber4": "0.3333",
+  "formatPercent": "33.3%",
+  "chartLabel": "0.333",
+  "histogramLabel": "0.333",
+  "localeString": "0.333"
+ },
+ {
+  "x": "0.6666666666666666",
+  "formatNumber": "0.67",
+  "formatNumber4": "0.6667",
+  "formatPercent": "66.7%",
+  "chartLabel": "0.667",
+  "histogramLabel": "0.667",
+  "localeString": "0.667"
+ },
+ {
+  "x": "0.14285714285714285",
+  "formatNumber": "0.14",
+  "formatNumber4": "0.1429",
+  "formatPercent": "14.3%",
+  "chartLabel": "0.143",
+  "histogramLabel": "0.143",
+  "localeString": "0.143"
+ },
+ {
+  "x": "1e-10",
+  "formatNumber": "0",
+  "formatNumber4": "0",
+  "formatPercent": "0.0%",
+  "chartLabel": "0",
+  "histogramLabel": "0",
+  "localeString": "0"
+ },
+ {
+  "x": "5e-324",
+  "formatNumber": "0",
+  "formatNumber4": "0",
+  "formatPercent": "0.0%",
+  "chartLabel": "0",
+  "histogramLabel": "0",
+  "localeString": "0"
+ },
+ {
+  "x": "1.7976931348623157e+308",
+  "formatNumber": "179,769,313,486,231,570,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000",
+  "formatNumber4": "179,769,313,486,231,570,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000",
+  "formatPercent": "Infinity%",
+  "chartLabel": "1.7976931348623156e+299B",
+  "histogramLabel": "∞",
+  "localeString": "179,769,313,486,231,570,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000"
+ },
+ {
+  "x": "NaN",
+  "formatNumber": "-",
+  "formatNumber4": "-",
+  "formatPercent": "-",
+  "localeString": "NaN"
+ },
+ {
+  "x": "Infinity",
+  "formatNumber": "-",
+  "formatNumber4": "-",
+  "formatPercent": "-",
+  "localeString": "∞"
+ },
+ {
+  "x": "-Infinity",
+  "formatNumber": "-",
+  "formatNumber4": "-",
+  "formatPercent": "-",
+  "localeString": "-∞"
+ },
+ {
+  "x": "0.045",
+  "formatNumber": "0.05",
+  "formatNumber4": "0.045",
+  "formatPercent": "4.5%",
+  "chartLabel": "0.045",
+  "histogramLabel": "0.045",
+  "localeString": "0.045"
+ },
+ {
+  "x": "0.0005",
+  "formatNumber": "0",
+  "formatNumber4": "0.0005",
+  "formatPercent": "0.1%",
+  "chartLabel": "0.001",
+  "histogramLabel": "0.001",
+  "localeString": "0.001"
+ },
+ {
+  "x": "1.1902761016972362e-7",
+  "formatNumber": "0",
+  "formatNumber4": "0",
+  "formatPercent": "0.0%",
+  "chartLabel": "0",
+  "histogramLabel": "0",
+  "localeString": "0"
+ },
+ {
+  "x": "23994.649131782353",
+  "formatNumber": "23,994.65",
+  "formatNumber4": "23,994.6491",
+  "formatPercent": "2399464.9%",
+  "chartLabel": "24k",
+  "histogramLabel": "23,990",
+  "localeString": "23,994.649"
+ },
+ {
+  "x": "-2.6822707802057266",
+  "formatNumber": "-2.68",
+  "formatNumber4": "-2.6823",
+  "formatPercent": "-268.2%",
+  "chartLabel": "-2.682",
+  "histogramLabel": "-2.682",
+  "localeString": "-2.682"
+ },
+ {
+  "x": "-8115.488127805293",
+  "formatNumber": "-8,115.49",
+  "formatNumber4": "-8,115.4881",
+  "formatPercent": "-811548.8%",
+  "chartLabel": "-8,115",
+  "histogramLabel": "-8,115",
+  "localeString": "-8,115.488"
+ },
+ {
+  "x": "-0.00036038645752705636",
+  "formatNumber": "-0",
+  "formatNumber4": "-0.0004",
+  "formatPercent": "-0.0%",
+  "chartLabel": "-0",
+  "histogramLabel": "-0",
+  "localeString": "-0"
+ },
+ {
+  "x": "122912.18689642847",
+  "formatNumber": "122,912.19",
+  "formatNumber4": "122,912.1869",
+  "formatPercent": "12291218.7%",
+  "chartLabel": "123k",
+  "histogramLabel": "122,900",
+  "localeString": "122,912.187"
+ },
+ {
+  "x": "0.00000921170290093869",
+  "formatNumber": "0",
+  "formatNumber4": "0",
+  "formatPercent": "0.0%",
+  "chartLabel": "0",
+  "histogramLabel": "0",
+  "localeString": "0"
+ },
+ {
+  "x": "105908.30841101706",
+  "formatNumber": "105,908.31",
+  "formatNumber4": "105,908.3084",
+  "formatPercent": "10590830.8%",
+  "chartLabel": "106k",
+  "histogramLabel": "105,900",
+  "localeString": "105,908.308"
+ },
+ {
+  "x": "-8.096242952160537e-8",
+  "formatNumber": "-0",
+  "formatNumber4": "-0",
+  "formatPercent": "-0.0%",
+  "chartLabel": "-0",
+  "histogramLabel": "-0",
+  "localeString": "-0"
+ },
+ {
+  "x": "210734.23931375146",
+  "formatNumber": "210,734.24",
+  "formatNumber4": "210,734.2393",
+  "formatPercent": "21073423.9%",
+  "chartLabel": "211k",
+  "histogramLabel": "210,700",
+  "localeString": "210,734.239"
+ },
+ {
+  "x": "-0.0042635150719434025",
+  "formatNumber": "-0",
+  "formatNumber4": "-0.0043",
+  "formatPercent": "-0.4%",
+  "chartLabel": "-0.004",
+  "histogramLabel": "-0.004",
+  "localeString": "-0.004"
+ },
+ {
+  "x": "0.00004439442977309227",
+  "formatNumber": "0",
+  "formatNumber4": "0",
+  "formatPercent": "0.0%",
+  "chartLabel": "0",
+  "histogramLabel": "0",
+  "localeString": "0"
+ },
+ {
+  "x": "0.0289083372335881",
+  "formatNumber": "0.03",
+  "formatNumber4": "0.0289",
+  "formatPercent": "2.9%",
+  "chartLabel": "0.029",
+  "histogramLabel": "0.029",
+  "localeString": "0.029"
+ },
+ {
+  "x": "460618854.50035334",
+  "formatNumber": "460,618,854.5",
+  "formatNumber4": "460,618,854.5004",
+  "formatPercent": "46061885450.0%",
+  "chartLabel": "460.6M",
+  "histogramLabel": "460,600,000",
+  "localeString": "460,618,854.5"
+ },
+ {
+  "x": "-1.756853510159999e-7",
+  "formatNumber": "-0",
+  "formatNumber4": "-0",
+  "formatPercent": "-0.0%",
+  "chartLabel": "-0",
+  "histogramLabel": "-0",
+  "localeString": "-0"
+ },
+ {
+  "x": "-2344553.6964572966",
+  "formatNumber": "-2,344,553.7",
+  "formatNumber4": "-2,344,553.6965",
+  "formatPercent": "-234455369.6%",
+  "chartLabel": "-2.3M",
+  "histogramLabel": "-2,345,000",
+  "localeString": "-2,344,553.696"
+ },
+ {
+  "x": "1247349.1951823235",
+  "formatNumber": "1,247,349.2",
+  "formatNumber4": "1,247,349.1952",
+  "formatPercent": "124734919.5%",
+  "chartLabel": "1.2M",
+  "histogramLabel": "1,247,000",
+  "localeString": "1,247,349.195"
+ },
+ {
+  "x": "671.103207860142",
+  "formatNumber": "671.1",
+  "formatNumber4": "671.1032",
+  "formatPercent": "67110.3%",
+  "chartLabel": "671.1",
+  "histogramLabel": "671.1",
+  "localeString": "671.103"
+ },
+ {
+  "x": "-29136806.051246822",
+  "formatNumber": "-29,136,806.05",
+  "formatNumber4": "-29,136,806.0512",
+  "formatPercent": "-2913680605.1%",
+  "chartLabel": "-29.1M",
+  "histogramLabel": "-29,140,000",
+  "localeString": "-29,136,806.051"
+ },
+ {
+  "x": "-30.612900131382048",
+  "formatNumber": "-30.61",
+  "formatNumber4": "-30.6129",
+  "formatPercent": "-3061.3%",
+  "chartLabel": "-30.61",
+  "histogramLabel": "-30.61",
+  "localeString": "-30.613"
+ },
+ {
+  "x": "-0.0004990784039255232",
+  "formatNumber": "-0",
+  "formatNumber4": "-0.0005",
+  "formatPercent": "-0.0%",
+  "chartLabel": "-0",
+  "histogramLabel": "-0",
+  "localeString": "-0"
+ },
+ {
+  "x": "1427945280.4476023",
+  "formatNumber": "1,427,945,280.45",
+  "formatNumber4": "1,427,945,280.4476",
+  "formatPercent": "142794528044.8%",
+  "chartLabel": "1.4B",
+  "histogramLabel": "1,428,000,000",
+  "localeString": "1,427,945,280.448"
+ },
+ {
+  "x": "-0.00009253445616923272",
+  "formatNumber": "-0",
+  "formatNumber4": "-0.0001",
+  "formatPercent": "-0.0%",
+  "chartLabel": "-0",
+  "histogramLabel": "-0",
+  "localeString": "-0"
+ },
+ {
+  "x": "-472943370.6961572",
+  "formatNumber": "-472,943,370.7",
+  "formatNumber4": "-472,943,370.6962",
+  "formatPercent": "-47294337069.6%",
+  "chartLabel": "-472.9M",
+  "histogramLabel": "-472,900,000",
+  "localeString": "-472,943,370.696"
+ },
+ {
+  "x": "-2221.1720794439316",
+  "formatNumber": "-2,221.17",
+  "formatNumber4": "-2,221.1721",
+  "formatPercent": "-222117.2%",
+  "chartLabel": "-2,221",
+  "histogramLabel": "-2,221",
+  "localeString": "-2,221.172"
+ },
+ {
+  "x": "-0.04838600077200681",
+  "formatNumber": "-0.05",
+  "formatNumber4": "-0.0484",
+  "formatPercent": "-4.8%",
+  "chartLabel": "-0.048",
+  "histogramLabel": "-0.048",
+  "localeString": "-0.048"
+ },
+ {
+  "x": "0.035167016088962555",
+  "formatNumber": "0.04",
+  "formatNumber4": "0.0352",
+  "formatPercent": "3.5%",
+  "chartLabel": "0.035",
+  "histogramLabel": "0.035",
+  "localeString": "0.035"
+ },
+ {
+  "x": "-2.593749067746103",
+  "formatNumber": "-2.59",
+  "formatNumber4": "-2.5937",
+  "formatPercent": "-259.4%",
+  "chartLabel": "-2.594",
+  "histogramLabel": "-2.594",
+  "localeString": "-2.594"
+ },
+ {
+  "x": "-0.0000019893540581688284",
+  "formatNumber": "-0",
+  "formatNumber4": "-0",
+  "formatPercent": "-0.0%",
+  "chartLabel": "-0",
+  "histogramLabel": "-0",
+  "localeString": "-0"
+ },
+ {
+  "x": "217438000254.333",
+  "formatNumber": "217,438,000,254.33",
+  "formatNumber4": "217,438,000,254.333",
+  "formatPercent": "21743800025433.3%",
+  "chartLabel": "217.4B",
+  "histogramLabel": "217,400,000,000",
+  "localeString": "217,438,000,254.333"
+ },
+ {
+  "x": "390540.4955148697",
+  "formatNumber": "390,540.5",
+  "formatNumber4": "390,540.4955",
+  "formatPercent": "39054049.6%",
+  "chartLabel": "391k",
+  "histogramLabel": "390,500",
+  "localeString": "390,540.496"
+ },
+ {
+  "x": "-187.80173920094967",
+  "formatNumber": "-187.8",
+  "formatNumber4": "-187.8017",
+  "formatPercent": "-18780.2%",
+  "chartLabel": "-187.8",
+  "histogramLabel": "-187.8",
+  "localeString": "-187.802"
+ },
+ {
+  "x": "-0.04816140467301011",
+  "formatNumber": "-0.05",
+  "formatNumber4": "-0.0482",
+  "formatPercent": "-4.8%",
+  "chartLabel": "-0.048",
+  "histogramLabel": "-0.048",
+  "localeString": "-0.048"
+ },
+ {
+  "x": "4220.138082746416",
+  "formatNumber": "4,220.14",
+  "formatNumber4": "4,220.1381",
+  "formatPercent": "422013.8%",
+  "chartLabel": "4,220",
+  "histogramLabel": "4,220",
+  "localeString": "4,220.138"
+ },
+ {
+  "x": "25698793.632909656",
+  "formatNumber": "25,698,793.63",
+  "formatNumber4": "25,698,793.6329",
+  "formatPercent": "2569879363.3%",
+  "chartLabel": "25.7M",
+  "histogramLabel": "25,700,000",
+  "localeString": "25,698,793.633"
+ },
+ {
+  "x": "0.0000032524219993501904",
+  "formatNumber": "0",
+  "formatNumber4": "0",
+  "formatPercent": "0.0%",
+  "chartLabel": "0",
+  "histogramLabel": "0",
+  "localeString": "0"
+ },
+ {
+  "x": "2688660.9150096774",
+  "formatNumber": "2,688,660.92",
+  "formatNumber4": "2,688,660.915",
+  "formatPercent": "268866091.5%",
+  "chartLabel": "2.7M",
+  "histogramLabel": "2,689,000",
+  "localeString": "2,688,660.915"
+ },
+ {
+  "x": "4110095258.8021755",
+  "formatNumber": "4,110,095,258.8",
+  "formatNumber4": "4,110,095,258.8022",
+  "formatPercent": "411009525880.2%",
+  "chartLabel": "4.1B",
+  "histogramLabel": "4,110,000,000",
+  "localeString": "4,110,095,258.802"
+ },
+ {
+  "x": "-3896788.8825573027",
+  "formatNumber": "-3,896,788.88",
+  "formatNumber4": "-3,896,788.8826",
+  "formatPercent": "-389678888.3%",
+  "chartLabel": "-3.9M",
+  "histogramLabel": "-3,897,000",
+  "localeString": "-3,896,788.883"
+ },
+ {
+  "x": "-530929.0485456586",
+  "formatNumber": "-530,929.05",
+  "formatNumber4": "-530,929.0485",
+  "formatPercent": "-53092904.9%",
+  "chartLabel": "-531k",
+  "histogramLabel": "-530,900",
+  "localeString": "-530,929.049"
+ },
+ {
+  "x": "0.02639968062285334",
+  "formatNumber": "0.03",
+  "formatNumber4": "0.0264",
+  "formatPercent": "2.6%",
+  "chartLabel": "0.026",
+  "histogramLabel": "0.026",
+  "localeString": "0.026"
+ },
+ {
+  "x": "-230.802146717906",
+  "formatNumber": "-230.8",
+  "formatNumber4": "-230.8021",
+  "formatPercent": "-23080.2%",
+  "chartLabel": "-230.8",
+  "histogramLabel": "-230.8",
+  "localeString": "-230.802"
+ },
+ {
+  "x": "-44303.829432465136",
+  "formatNumber": "-44,303.83",
+  "formatNumber4": "-44,303.8294",
+  "formatPercent": "-4430382.9%",
+  "chartLabel": "-44k",
+  "histogramLabel": "-44,300",
+  "localeString": "-44,303.829"
+ },
+ {
+  "x": "-240723891.18373394",
+  "formatNumber": "-240,723,891.18",
+  "formatNumber4": "-240,723,891.1837",
+  "formatPercent": "-24072389118.4%",
+  "chartLabel": "-240.7M",
+  "histogramLabel": "-240,700,000",
+  "localeString": "-240,723,891.184"
+ },
+ {
+  "x": "0.00039412044966593386",
+  "formatNumber": "0",
+  "formatNumber4": "0.0004",
+  "formatPercent": "0.0%",
+  "chartLabel": "0",
+  "histogramLabel": "0",
+  "localeString": "0"
+ },
+ {
+  "x": "-4.3089098786003887e-7",
+  "formatNumber": "-0",
+  "formatNumber4": "-0",
+  "formatPercent": "-0.0%",
+  "chartLabel": "-0",
+  "histogramLabel": "-0",
+  "localeString": "-0"
+ },
+ {
+  "x": "-0.42236931854858994",
+  "formatNumber": "-0.42",
+  "formatNumber4": "-0.4224",
+  "formatPercent": "-42.2%",
+  "chartLabel": "-0.422",
+  "histogramLabel": "-0.422",
+  "localeString": "-0.422"
+ },
+ {
+  "x": "33085235953.330994",
+  "formatNumber": "33,085,235,953.33",
+  "formatNumber4": "33,085,235,953.331",
+  "formatPercent": "3308523595333.1%",
+  "chartLabel": "33.1B",
+  "histogramLabel": "33,090,000,000",
+  "localeString": "33,085,235,953.331"
+ },
+ {
+  "x": "478626509.8955482",
+  "formatNumber": "478,626,509.9",
+  "formatNumber4": "478,626,509.8955",
+  "formatPercent": "47862650989.6%",
+  "chartLabel": "478.6M",
+  "histogramLabel": "478,600,000",
+  "localeString": "478,626,509.896"
+ },
+ {
+  "x": "23611751967.10974",
+  "formatNumber": "23,611,751,967.11",
+  "formatNumber4": "23,611,751,967.1097",
+  "formatPercent": "2361175196711.0%",
+  "chartLabel": "23.6B",
+  "histogramLabel": "23,610,000,000",
+  "localeString": "23,611,751,967.11"
+ },
+ {
+  "x": "-1908769.8310613632",
+  "formatNumber": "-1,908,769.83",
+  "formatNumber4": "-1,908,769.8311",
+  "formatPercent": "-190876983.1%",
+  "chartLabel": "-1.9M",
+  "histogramLabel": "-1,909,000",
+  "localeString": "-1,908,769.831"
+ },
+ {
+  "x": "-833.4141783416271",
+  "formatNumber": "-833.41",
+  "formatNumber4": "-833.4142",
+  "formatPercent": "-83341.4%",
+  "chartLabel": "-833.4",
+  "histogramLabel": "-833.4",
+  "localeString": "-833.414"
+ },
+ {
+  "x": "-29074.618057347834",
+  "formatNumber": "-29,074.62",
+  "formatNumber4": "-29,074.6181",
+  "formatPercent": "-2907461.8%",
+  "chartLabel": "-29k",
+  "histogramLabel": "-29,070",
+  "localeString": "-29,074.618"
+ },
+ {
+  "x": "-0.00026452708640135826",
+  "formatNumber": "-0",
+  "formatNumber4": "-0.0003",
+  "formatPercent": "-0.0%",
+  "chartLabel": "-0",
+  "histogramLabel": "-0",
+  "localeString": "-0"
+ },
+ {
+  "x": "3487337061.6696777",
+  "formatNumber": "3,487,337,061.67",
+  "formatNumber4": "3,487,337,061.6697",
+  "formatPercent": "348733706167.0%",
+  "chartLabel": "3.5B",
+  "histogramLabel": "3,487,000,000",
+  "localeString": "3,487,337,061.67"
+ },
+ {
+  "x": "274870.3653924167",
+  "formatNumber": "274,870.37",
+  "formatNumber4": "274,870.3654",
+  "formatPercent": "27487036.5%",
+  "chartLabel": "275k",
+  "histogramLabel": "274,900",
+  "localeString": "274,870.365"
+ },
+ {
+  "x": "-0.0035905496613122525",
+  "formatNumber": "-0",
+  "formatNumber4": "-0.0036",
+  "formatPercent": "-0.4%",
+  "chartLabel": "-0.004",
+  "histogramLabel": "-0.004",
+  "localeString": "-0.004"
+ },
+ {
+  "x": "30930684.530176222",
+  "formatNumber": "30,930,684.53",
+  "formatNumber4": "30,930,684.5302",
+  "formatPercent": "3093068453.0%",
+  "chartLabel": "30.9M",
+  "histogramLabel": "30,930,000",
+  "localeString": "30,930,684.53"
+ },
+ {
+  "x": "-3296572966.5011168",
+  "formatNumber": "-3,296,572,966.5",
+  "formatNumber4": "-3,296,572,966.5011",
+  "formatPercent": "-329657296650.1%",
+  "chartLabel": "-3.3B",
+  "histogramLabel": "-3,297,000,000",
+  "localeString": "-3,296,572,966.501"
+ },
+ {
+  "x": "-2509325756.691396",
+  "formatNumber": "-2,509,325,756.69",
+  "formatNumber4": "-2,509,325,756.6914",
+  "formatPercent": "-250932575669.1%",
+  "chartLabel": "-2.5B",
+  "histogramLabel": "-2,509,000,000",
+  "localeString": "-2,509,325,756.691"
+ },
+ {
+  "x": "-145382.2050243616",
+  "formatNumber": "-145,382.21",
+  "formatNumber4": "-145,382.205",
+  "formatPercent": "-14538220.5%",
+  "chartLabel": "-145k",
+  "histogramLabel": "-145,400",
+  "localeString": "-145,382.205"
+ },
+ {
+  "x": "-0.00009163051028735935",
+  "formatNumber": "-0",
+  "formatNumber4": "-0.0001",
+  "formatPercent": "-0.0%",
+  "chartLabel": "-0",
+  "histogramLabel": "-0",
+  "localeString": "-0"
+ },
+ {
+  "x": "-0.44589448464103043",
+  "formatNumber": "-0.45",
+  "formatNumber4": "-0.4459",
+  "formatPercent": "-44.6%",
+  "chartLabel": "-0.446",
+  "histogramLabel": "-0.446",
+  "localeString": "-0.446"
+ },
+ {
+  "x": "-8676637.685857713",
+  "formatNumber": "-8,676,637.69",
+  "formatNumber4": "-8,676,637.6859",
+  "formatPercent": "-867663768.6%",
+  "chartLabel": "-8.7M",
+  "histogramLabel": "-8,677,000",
+  "localeString": "-8,676,637.686"
+ },
+ {
+  "x": "-341532562160.8645",
+  "formatNumber": "-341,532,562,160.86",
+  "formatNumber4": "-341,532,562,160.8645",
+  "formatPercent": "-34153256216086.4%",
+  "chartLabel": "-341.5B",
+  "histogramLabel": "-341,500,000,000",
+  "localeString": "-341,532,562,160.865"
+ },
+ {
+  "x": "-0.00048627604241482914",
+  "formatNumber": "-0",
+  "formatNumber4": "-0.0005",
+  "formatPercent": "-0.0%",
+  "chartLabel": "-0",
+  "histogramLabel": "-0",
+  "localeString": "-0"
+ },
+ {
+  "x": "5232716561.295092",
+  "formatNumber": "5,232,716,561.3",
+  "formatNumber4": "5,232,716,561.2951",
+  "formatPercent": "523271656129.5%",
+  "chartLabel": "5.2B",
+  "histogramLabel": "5,233,000,000",
+  "localeString": "5,232,716,561.295"
+ },
+ {
+  "x": "22788945306.0925",
+  "formatNumber": "22,788,945,306.09",
+  "formatNumber4": "22,788,945,306.0925",
+  "formatPercent": "2278894530609.3%",
+  "chartLabel": "22.8B",
+  "histogramLabel": "22,790,000,000",
+  "localeString": "22,788,945,306.093"
+ },
+ {
+  "x": "-46.72645248938352",
+  "formatNumber": "-46.73",
+  "formatNumber4": "-46.7265",
+  "formatPercent": "-4672.6%",
+  "chartLabel": "-46.73",
+  "histogramLabel": "-46.73",
+  "localeString": "-46.726"
+ },
+ {
+  "x": "0.00037799250707030296",
+  "formatNumber": "0",
+  "formatNumber4": "0.0004",
+  "formatPercent": "0.0%",
+  "chartLabel": "0",
+  "histogramLabel": "0",
+  "localeString": "0"
+ },
+ {
+  "x": "-482430713.94972503",
+  "formatNumber": "-482,430,713.95",
+  "formatNumber4": "-482,430,713.9497",
+  "formatPercent": "-48243071395.0%",
+  "chartLabel": "-482.4M",
+  "histogramLabel": "-482,400,000",
+  "localeString": "-482,430,713.95"
+ },
+ {
+  "x": "-44.09376278053969",
+  "formatNumber": "-44.09",
+  "formatNumber4": "-44.0938",
+  "formatPercent": "-4409.4%",
+  "chartLabel": "-44.09",
+  "histogramLabel": "-44.09",
+  "localeString": "-44.094"
+ },
+ {
+  "x": "0.000029592205164954067",
+  "formatNumber": "0",
+  "formatNumber4": "0",
+  "formatPercent": "0.0%",
+  "chartLabel": "0",
+  "histogramLabel": "0",
+  "localeString": "0"
+ },
+ {
+  "x": "0.00025582760106772183",
+  "formatNumber": "0",
+  "formatNumber4": "0.0003",
+  "formatPercent": "0.0%",
+  "chartLabel": "0",
+  "histogramLabel": "0",
+  "localeString": "0"
+ },
+ {
+  "x": "116549859754.7412",
+  "formatNumber": "116,549,859,754.74",
+  "formatNumber4": "116,549,859,754.7412",
+  "formatPercent": "11654985975474.1%",
+  "chartLabel": "116.5B",
+  "histogramLabel": "116,500,000,000",
+  "localeString": "116,549,859,754.741"
+ },
+ {
+  "x": "393206.0357183218",
+  "formatNumber": "393,206.04",
+  "formatNumber4": "393,206.0357",
+  "formatPercent": "39320603.6%",
+  "chartLabel": "393k",
+  "histogramLabel": "393,200",
+  "localeString": "393,206.036"
+ },
+ {
+  "x": "-8.198404032737017",
+  "formatNumber": "-8.2",
+  "formatNumber4": "-8.1984",
+  "formatPercent": "-819.8%",
+  "chartLabel": "-8.198",
+  "histogramLabel": "-8.198",
+  "localeString": "-8.198"
+ },
+ {
+  "x": "31211631791.66615",
+  "formatNumber": "31,211,631,791.67",
+  "formatNumber4": "31,211,631,791.6662",
+  "formatPercent": "3121163179166.6%",
+  "chartLabel": "31.2B",
+  "histogramLabel": "31,210,000,000",
+  "localeString": "31,211,631,791.666"
+ },
+ {
+  "x": "-2116258319.0016448",
+  "formatNumber": "-2,116,258,319",
+  "formatNumber4": "-2,116,258,319.0016",
+  "formatPercent": "-211625831900.2%",
+  "chartLabel": "-2.1B",
+  "histogramLabel": "-2,116,000,000",
+  "localeString": "-2,116,258,319.002"
+ },
+ {
+  "x": "37.05949515569955",
+  "formatNumber": "37.06",
+  "formatNumber4": "37.0595",
+  "formatPercent": "3705.9%",
+  "chartLabel": "37.06",
+  "histogramLabel": "37.06",
+  "localeString": "37.059"
+ },
+ {
+  "x": "0.26999950502067804",
+  "formatNumber": "0.27",
+  "formatNumber4": "0.27",
+  "formatPercent": "27.0%",
+  "chartLabel": "0.27",
+  "histogramLabel": "0.27",
+  "localeString": "0.27"
+ },
+ {
+  "x": "-3.54580023791641",
+  "formatNumber": "-3.55",
+  "formatNumber4": "-3.5458",
+  "formatPercent": "-354.6%",
+  "chartLabel": "-3.546",
+  "histogramLabel": "-3.546",
+  "localeString": "-3.546"
+ },
+ {
+  "x": "-2502211537.2121334",
+  "formatNumber": "-2,502,211,537.21",
+  "formatNumber4": "-2,502,211,537.2121",
+  "formatPercent": "-250221153721.2%",
+  "chartLabel": "-2.5B",
+  "histogramLabel": "-2,502,000,000",
+  "localeString": "-2,502,211,537.212"
+ },
+ {
+  "x": "4058692466.93328",
+  "formatNumber": "4,058,692,466.93",
+  "formatNumber4": "4,058,692,466.9333",
+  "formatPercent": "405869246693.3%",
+  "chartLabel": "4.1B",
+  "histogramLabel": "4,059,000,000",
+  "localeString": "4,058,692,466.933"
+ },
+ {
+  "x": "2733429032.3778987",
+  "formatNumber": "2,733,429,032.38",
+  "formatNumber4": "2,733,429,032.3779",
+  "formatPercent": "273342903237.8%",
+  "chartLabel": "2.7B",
+  "histogramLabel": "2,733,000,000",
+  "localeString": "2,733,429,032.378"
+ },
+ {
+  "x": "4.670880013145506",
+  "formatNumber": "4.67",
+  "formatNumber4": "4.6709",
+  "formatPercent": "467.1%",
+  "chartLabel": "4.671",
+  "histogramLabel": "4.671",
+  "localeString": "4.671"
+ },
+ {
+  "x": "-320664.1022115946",
+  "formatNumber": "-320,664.1",
+  "formatNumber4": "-320,664.1022",
+  "formatPercent": "-32066410.2%",
+  "chartLabel": "-321k",
+  "histogramLabel": "-320,700",
+  "localeString": "-320,664.102"
+ },
+ {
+  "x": "7.193626812659203e-8",
+  "formatNumber": "0",
+  "formatNumber4": "0",
+  "formatPercent": "0.0%",
+  "chartLabel": "0",
+  "histogramLabel": "0",
+  "localeString": "0"
+ },
+ {
+  "x": "3.0584949534386395e-7",
+  "formatNumber": "0",
+  "formatNumber4": "0",
+  "formatPercent": "0.0%",
+  "chartLabel": "0",
+  "histogramLabel": "0",
+  "localeString": "0"
+ },
+ {
+  "x": "-3866.1467423662543",
+  "formatNumber": "-3,866.15",
+  "formatNumber4": "-3,866.1467",
+  "formatPercent": "-386614.7%",
+  "chartLabel": "-3,866",
+  "histogramLabel": "-3,866",
+  "localeString": "-3,866.147"
+ },
+ {
+  "x": "0.0001306341215968132",
+  "formatNumber": "0",
+  "formatNumber4": "0.0001",
+  "formatPercent": "0.0%",
+  "chartLabel": "0",
+  "histogramLabel": "0",
+  "localeString": "0"
+ },
+ {
+  "x": "-373.46568214707077",
+  "formatNumber": "-373.47",
+  "formatNumber4": "-373.4657",
+  "formatPercent": "-37346.6%",
+  "chartLabel": "-373.5",
+  "histogramLabel": "-373.5",
+  "localeString": "-373.466"
+ },
+ {
+  "x": "-120.56472455151379",
+  "formatNumber": "-120.56",
+  "formatNumber4": "-120.5647",
+  "formatPercent": "-12056.5%",
+  "chartLabel": "-120.6",
+  "histogramLabel": "-120.6",
+  "localeString": "-120.565"
+ },
+ {
+  "x": "15159956.901334226",
+  "formatNumber": "15,159,956.9",
+  "formatNumber4": "15,159,956.9013",
+  "formatPercent": "1515995690.1%",
+  "chartLabel": "15.2M",
+  "histogramLabel": "15,160,000",
+  "localeString": "15,159,956.901"
+ },
+ {
+  "x": "497806.27293512225",
+  "formatNumber": "497,806.27",
+  "formatNumber4": "497,806.2729",
+  "formatPercent": "49780627.3%",
+  "chartLabel": "498k",
+  "histogramLabel": "497,800",
+  "localeString": "497,806.273"
+ },
+ {
+  "x": "426.12415039911866",
+  "formatNumber": "426.12",
+  "formatNumber4": "426.1242",
+  "formatPercent": "42612.4%",
+  "chartLabel": "426.1",
+  "histogramLabel": "426.1",
+  "localeString": "426.124"
+ },
+ {
+  "x": "-7504563.173279166",
+  "formatNumber": "-7,504,563.17",
+  "formatNumber4": "-7,504,563.1733",
+  "formatPercent": "-750456317.3%",
+  "chartLabel": "-7.5M",
+  "histogramLabel": "-7,505,000",
+  "localeString": "-7,504,563.173"
+ },
+ {
+  "x": "0.1170166649390012",
+  "formatNumber": "0.12",
+  "formatNumber4": "0.117",
+  "formatPercent": "11.7%",
+  "chartLabel": "0.117",
+  "histogramLabel": "0.117",
+  "localeString": "0.117"
+ },
+ {
+  "x": "-0.001082771176006645",
+  "formatNumber": "-0",
+  "formatNumber4": "-0.0011",
+  "formatPercent": "-0.1%",
+  "chartLabel": "-0.001",
+  "histogramLabel": "-0.001",
+  "localeString": "-0.001"
+ },
+ {
+  "x": "464153950.56828856",
+  "formatNumber": "464,153,950.57",
+  "formatNumber4": "464,153,950.5683",
+  "formatPercent": "46415395056.8%",
+  "chartLabel": "464.2M",
+  "histogramLabel": "464,200,000",
+  "localeString": "464,153,950.568"
+ },
+ {
+  "x": "59293558122.59019",
+  "formatNumber": "59,293,558,122.59",
+  "formatNumber4": "59,293,558,122.5902",
+  "formatPercent": "5929355812259.0%",
+  "chartLabel": "59.3B",
+  "histogramLabel": "59,290,000,000",
+  "localeString": "59,293,558,122.59"
+ },
+ {
+  "x": "-466997695.62110305",
+  "formatNumber": "-466,997,695.62",
+  "formatNumber4": "-466,997,695.6211",
+  "formatPercent": "-46699769562.1%",
+  "chartLabel": "-467.0M",
+  "histogramLabel": "-467,000,000",
+  "localeString": "-466,997,695.621"
+ },
+ {
+  "x": "0.000004604531994555146",
+  "formatNumber": "0",
+  "formatNumber4": "0",
+  "formatPercent": "0.0%",
+  "chartLabel": "0",
+  "histogramLabel": "0",
+  "localeString": "0"
+ },
+ {
+  "x": "8.998189237900079e-7",
+  "formatNumber": "0",
+  "formatNumber4": "0",
+  "formatPercent": "0.0%",
+  "chartLabel": "0",
+  "histogramLabel": "0",
+  "localeString": "0"
+ },
+ {
+  "x": "-39616340049.54249",
+  "formatNumber": "-39,616,340,049.54",
+  "formatNumber4": "-39,616,340,049.5425",
+  "formatPercent": "-3961634004954.2%",
+  "chartLabel": "-39.6B",
+  "histogramLabel": "-39,620,000,000",
+  "localeString": "-39,616,340,049.542"
+ },
+ {
+  "x": "7.577260816469789e-7",
+  "formatNumber": "0",
+  "formatNumber4": "0",
+  "formatPercent": "0.0%",
+  "chartLabel": "0",
+  "histogramLabel": "0",
+  "localeString": "0"
+ },
+ {
+  "x": "379586.50127984583",
+  "formatNumber": "379,586.5",
+  "formatNumber4": "379,586.5013",
+  "formatPercent": "37958650.1%",
+  "chartLabel": "380k",
+  "histogramLabel": "379,600",
+  "localeString": "379,586.501"
+ },
+ {
+  "x": "0.3953314346726984",
+  "formatNumber": "0.4",
+  "formatNumber4": "0.3953",
+  "formatPercent": "39.5%",
+  "chartLabel": "0.395",
+  "histogramLabel": "0.395",
+  "localeString": "0.395"
+ },
+ {
+  "x": "-3488.4546347893775",
+  "formatNumber": "-3,488.45",
+  "formatNumber4": "-3,488.4546",
+  "formatPercent": "-348845.5%",
+  "chartLabel": "-3,488",
+  "histogramLabel": "-3,488",
+  "localeString": "-3,488.455"
+ },
+ {
+  "x": "-6.421490595676005e-7",
+  "formatNumber": "-0",
+  "formatNumber4": "-0",
+  "formatPercent": "-0.0%",
+  "chartLabel": "-0",
+  "histogramLabel": "-0",
+  "localeString": "-0"
+ },
+ {
+  "x": "0.02800390764605254",
+  "formatNumber": "0.03",
+  "formatNumber4": "0.028",
+  "formatPercent": "2.8%",
+  "chartLabel": "0.028",
+  "histogramLabel": "0.028",
+  "localeString": "0.028"
+ },
+ {
+  "x": "-492077.1752949804",
+  "formatNumber": "-492,077.18",
+  "formatNumber4": "-492,077.1753",
+  "formatPercent": "-49207717.5%",
+  "chartLabel": "-492k",
+  "histogramLabel": "-492,100",
+  "localeString": "-492,077.175"
+ },
+ {
+  "x": "-4.94807441951707e-7",
+  "formatNumber": "-0",
+  "formatNumber4": "-0",
+  "formatPercent": "-0.0%",
+  "chartLabel": "-0",
+  "histogramLabel": "-0",
+  "localeString": "-0"
+ },
+ {
+  "x": "34443.64781025797",
+  "formatNumber": "34,443.65",
+  "formatNumber4": "34,443.6478",
+  "formatPercent": "3444364.8%",
+  "chartLabel": "34k",
+  "histogramLabel": "34,440",
+  "localeString": "34,443.648"
+ },
+ {
+  "x": "-0.0003381460646633059",
+  "formatNumber": "-0",
+  "formatNumber4": "-0.0003",
+  "formatPercent": "-0.0%",
+  "chartLabel": "-0",
+  "histogramLabel": "-0",
+  "localeString": "-0"
+ },
+ {
+  "x": "169860527.15219557",
+  "formatNumber": "169,860,527.15",
+  "formatNumber4": "169,860,527.1522",
+  "formatPercent": "16986052715.2%",
+  "chartLabel": "169.9M",
+  "histogramLabel": "169,900,000",
+  "localeString": "169,860,527.152"
+ },
+ {
+  "x": "-0.039309525233693424",
+  "formatNumber": "-0.04",
+  "formatNumber4": "-0.0393",
+  "formatPercent": "-3.9%",
+  "chartLabel": "-0.039",
+  "histogramLabel": "-0.039",
+  "localeString": "-0.039"
+ },
+ {
+  "x": "136300.83575844765",
+  "formatNumber": "136,300.84",
+  "formatNumber4": "136,300.8358",
+  "formatPercent": "13630083.6%",
+  "chartLabel": "136k",
+  "histogramLabel": "136,300",
+  "localeString": "136,300.836"
+ },
+ {
+  "x": "-2.8995842928998172",
+  "formatNumber": "-2.9",
+  "formatNumber4": "-2.8996",
+  "formatPercent": "-290.0%",
+  "chartLabel": "-2.9",
+  "histogramLabel": "-2.9",
+  "localeString": "-2.9"
+ },
+ {
+  "x": "2929504478.815943",
+  "formatNumber": "2,929,504,478.82",
+  "formatNumber4": "2,929,504,478.8159",
+  "formatPercent": "292950447881.6%",
+  "chartLabel": "2.9B",
+  "histogramLabel": "2,930,000,000",
+  "localeString": "2,929,504,478.816"
+ },
+ {
+  "x": "-0.02207388821989298",
+  "formatNumber": "-0.02",
+  "formatNumber4": "-0.0221",
+  "formatPercent": "-2.2%",
+  "chartLabel": "-0.022",
+  "histogramLabel": "-0.022",
+  "localeString": "-0.022"
+ },
+ {
+  "x": "0.00004000374076422304",
+  "formatNumber": "0",
+  "formatNumber4": "0",
+  "formatPercent": "0.0%",
+  "chartLabel": "0",
+  "histogramLabel": "0",
+  "localeString": "0"
+ },
+ {
+  "x": "-220026.30890347064",
+  "formatNumber": "-220,026.31",
+  "formatNumber4": "-220,026.3089",
+  "formatPercent": "-22002630.9%",
+  "chartLabel": "-220k",
+  "histogramLabel": "-220,000",
+  "localeString": "-220,026.309"
+ },
+ {
+  "x": "4.760673264972865e-7",
+  "formatNumber": "0",
+  "formatNumber4": "0",
+  "formatPercent": "0.0%",
+  "chartLabel": "0",
+  "histogramLabel": "0",
+  "localeString": "0"
+ },
+ {
+  "x": "0.00003652921044267714",
+  "formatNumber": "0",
+  "formatNumber4": "0",
+  "formatPercent": "0.0%",
+  "chartLabel": "0",
+  "histogramLabel": "0",
+  "localeString": "0"
+ },
+ {
+  "x": "-0.0000046080190106295055",
+  "formatNumber": "-0",
+  "formatNumber4": "-0",
+  "formatPercent": "-0.0%",
+  "chartLabel": "-0",
+  "histogramLabel": "-0",
+  "localeString": "-0"
+ },
+ {
+  "x": "-3.717811463866383",
+  "formatNumber": "-3.72",
+  "formatNumber4": "-3.7178",
+  "formatPercent": "-371.8%",
+  "chartLabel": "-3.718",
+  "histogramLabel": "-3.718",
+  "localeString": "-3.718"
+ },
+ {
+  "x": "-0.004980353573337197",
+  "formatNumber": "-0",
+  "formatNumber4": "-0.005",
+  "formatPercent": "-0.5%",
+  "chartLabel": "-0.005",
+  "histogramLabel": "-0.005",
+  "localeString": "-0.005"
+ },
+ {
+  "x": "-212.4510935973376",
+  "formatNumber": "-212.45",
+  "formatNumber4": "-212.4511",
+  "formatPercent": "-21245.1%",
+  "chartLabel": "-212.5",
+  "histogramLabel": "-212.5",
+  "localeString": "-212.451"
+ },
+ {
+  "x": "13916538190.096617",
+  "formatNumber": "13,916,538,190.1",
+  "formatNumber4": "13,916,538,190.0966",
+  "formatPercent": "1391653819009.7%",
+  "chartLabel": "13.9B",
+  "histogramLabel": "13,920,000,000",
+  "localeString": "13,916,538,190.097"
+ },
+ {
+  "x": "15.965307806618512",
+  "formatNumber": "15.97",
+  "formatNumber4": "15.9653",
+  "formatPercent": "1596.5%",
+  "chartLabel": "15.97",
+  "histogramLabel": "15.97",
+  "localeString": "15.965"
+ },
+ {
+  "x": "0.014519717218354345",
+  "formatNumber": "0.01",
+  "formatNumber4": "0.0145",
+  "formatPercent": "1.5%",
+  "chartLabel": "0.015",
+  "histogramLabel": "0.015",
+  "localeString": "0.015"
+ },
+ {
+  "x": "-1212.805868126452",
+  "formatNumber": "-1,212.81",
+  "formatNumber4": "-1,212.8059",
+  "formatPercent": "-121280.6%",
+  "chartLabel": "-1,213",
+  "histogramLabel": "-1,213",
+  "localeString": "-1,212.806"
+ },
+ {
+  "x": "4.212259429041296",
+  "formatNumber": "4.21",
+  "formatNumber4": "4.2123",
+  "formatPercent": "421.2%",
+  "chartLabel": "4.212",
+  "histogramLabel": "4.212",
+  "localeString": "4.212"
+ },
+ {
+  "x": "1.8040005350485446e-7",
+  "formatNumber": "0",
+  "formatNumber4": "0",
+  "formatPercent": "0.0%",
+  "chartLabel": "0",
+  "histogramLabel": "0",
+  "localeString": "0"
+ },
+ {
+  "x": "-0.0000017549696099013092",
+  "formatNumber": "-0",
+  "formatNumber4": "-0",
+  "formatPercent": "-0.0%",
+  "chartLabel": "-0",
+  "histogramLabel": "-0",
+  "localeString": "-0"
+ },
+ {
+  "x": "0.004658007088582963",
+  "formatNumber": "0",
+  "formatNumber4": "0.0047",
+  "formatPercent": "0.5%",
+  "chartLabel": "0.005",
+  "histogramLabel": "0.005",
+  "localeString": "0.005"
+ },
+ {
+  "x": "18624.67636819929",
+  "formatNumber": "18,624.68",
+  "formatNumber4": "18,624.6764",
+  "formatPercent": "1862467.6%",
+  "chartLabel": "19k",
+  "histogramLabel": "18,620",
+  "localeString": "18,624.676"
+ },
+ {
+  "x": "33.31229898612946",
+  "formatNumber": "33.31",
+  "formatNumber4": "33.3123",
+  "formatPercent": "3331.2%",
+  "chartLabel": "33.31",
+  "histogramLabel": "33.31",
+  "localeString": "33.312"
+ },
+ {
+  "x": "-6.110098282806576e-7",
+  "formatNumber": "-0",
+  "formatNumber4": "-0",
+  "formatPercent": "-0.0%",
+  "chartLabel": "-0",
+  "histogramLabel": "-0",
+  "localeString": "-0"
+ },
+ {
+  "x": "-1949.2694293148816",
+  "formatNumber": "-1,949.27",
+  "formatNumber4": "-1,949.2694",
+  "formatPercent": "-194926.9%",
+  "chartLabel": "-1,949",
+  "histogramLabel": "-1,949",
+  "localeString": "-1,949.269"
+ },
+ {
+  "x": "0.14869841886684299",
+  "formatNumber": "0.15",
+  "formatNumber4": "0.1487",
+  "formatPercent": "14.9%",
+  "chartLabel": "0.149",
+  "histogramLabel": "0.149",
+  "localeString": "0.149"
+ },
+ {
+  "x": "-381509725470.0959",
+  "formatNumber": "-381,509,725,470.1",
+  "formatNumber4": "-381,509,725,470.0959",
+  "formatPercent": "-38150972547009.6%",
+  "chartLabel": "-381.5B",
+  "histogramLabel": "-381,500,000,000",
+  "localeString": "-381,509,725,470.096"
+ },
+ {
+  "x": "-165709825232.625",
+  "formatNumber": "-165,709,825,232.63",
+  "formatNumber4": "-165,709,825,232.625",
+  "formatPercent": "-16570982523262.5%",
+  "chartLabel": "-165.7B",
+  "histogramLabel": "-165,700,000,000",
+  "localeString": "-165,709,825,232.625"
+ },
+ {
+  "x": "-624218652.9561877",
+  "formatNumber": "-624,218,652.96",
+  "formatNumber4": "-624,218,652.9562",
+  "formatPercent": "-62421865295.6%",
+  "chartLabel": "-624.2M",
+  "histogramLabel": "-624,200,000",
+  "localeString": "-624,218,652.956"
+ },
+ {
+  "x": "0.0000040870489110238856",
+  "formatNumber": "0",
+  "formatNumber4": "0",
+  "formatPercent": "0.0%",
+  "chartLabel": "0",
+  "histogramLabel": "0",
+  "localeString": "0"
+ },
+ {
+  "x": "-189676723.4429717",
+  "formatNumber": "-189,676,723.44",
+  "formatNumber4": "-189,676,723.443",
+  "formatPercent": "-18967672344.3%",
+  "chartLabel": "-189.7M",
+  "histogramLabel": "-189,700,000",
+  "localeString": "-189,676,723.443"
+ },
+ {
+  "x": "38.00895009189844",
+  "formatNumber": "38.01",
+  "formatNumber4": "38.009",
+  "formatPercent": "3800.9%",
+  "chartLabel": "38.01",
+  "histogramLabel": "38.01",
+  "localeString": "38.009"
+ },
+ {
+  "x": "-65925844945.01352",
+  "formatNumber": "-65,925,844,945.01",
+  "formatNumber4": "-65,925,844,945.0135",
+  "formatPercent": "-6592584494501.4%",
+  "chartLabel": "-65.9B",
+  "histogramLabel": "-65,930,000,000",
+  "localeString": "-65,925,844,945.014"
+ },
+ {
+  "x": "-0.000020051673357374967",
+  "formatNumber": "-0",
+  "formatNumber4": "-0",
+  "formatPercent": "-0.0%",
+  "chartLabel": "-0",
+  "histogramLabel": "-0",
+  "localeString": "-0"
+ },
+ {
+  "x": "-466762.47869618237",
+  "formatNumber": "-466,762.48",
+  "formatNumber4": "-466,762.4787",
+  "formatPercent": "-46676247.9%",
+  "chartLabel": "-467k",
+  "histogramLabel": "-466,800",
+  "localeString": "-466,762.479"
+ },
+ {
+  "x": "-46.19503626599908",
+  "formatNumber": "-46.2",
+  "formatNumber4": "-46.195",
+  "formatPercent": "-4619.5%",
+  "chartLabel": "-46.2",
+  "histogramLabel": "-46.2",
+  "localeString": "-46.195"
+ },
+ {
+  "x": "-0.00026832826039753857",
+  "formatNumber": "-0",
+  "formatNumber4": "-0.0003",
+  "formatPercent": "-0.0%",
+  "chartLabel": "-0",
+  "histogramLabel": "-0",
+  "localeString": "-0"
+ },
+ {
+  "x": "-51096.267299726605",
+  "formatNumber": "-51,096.27",
+  "formatNumber4": "-51,096.2673",
+  "formatPercent": "-5109626.7%",
+  "chartLabel": "-51k",
+  "histogramLabel": "-51,100",
+  "localeString": "-51,096.267"
+ },
+ {
+  "x": "707870.0023703277",
+  "formatNumber": "707,870",
+  "formatNumber4": "707,870.0024",
+  "formatPercent": "70787000.2%",
+  "chartLabel": "708k",
+  "histogramLabel": "707,900",
+  "localeString": "707,870.002"
+ },
+ {
+  "x": "46590.91776702553",
+  "formatNumber": "46,590.92",
+  "formatNumber4": "46,590.9178",
+  "formatPercent": "4659091.8%",
+  "chartLabel": "47k",
+  "histogramLabel": "46,590",
+  "localeString": "46,590.918"
+ },
+ {
+  "x": "-3571854981.128126",
+  "formatNumber": "-3,571,854,981.13",
+  "formatNumber4": "-3,571,854,981.1281",
+  "formatPercent": "-357185498112.8%",
+  "chartLabel": "-3.6B",
+  "histogramLabel": "-3,572,000,000",
+  "localeString": "-3,571,854,981.128"
+ },
+ {
+  "x": "-3.781650010496378",
+  "formatNumber": "-3.78",
+  "formatNumber4": "-3.7817",
+  "formatPercent": "-378.2%",
+  "chartLabel": "-3.782",
+  "histogramLabel": "-3.782",
+  "localeString": "-3.782"
+ },
+ {
+  "x": "2.5606770697049793e-7",
+  "formatNumber": "0",
+  "formatNumber4": "0",
+  "formatPercent": "0.0%",
+  "chartLabel": "0",
+  "histogramLabel": "0",
+  "localeString": "0"
+ },
+ {
+  "x": "-30.4140871623531",
+  "formatNumber": "-30.41",
+  "formatNumber4": "-30.4141",
+  "formatPercent": "-3041.4%",
+  "chartLabel": "-30.41",
+  "histogramLabel": "-30.41",
+  "localeString": "-30.414"
+ },
+ {
+  "x": "1.5338224964216352e-7",
+  "formatNumber": "0",
+  "formatNumber4": "0",
+  "formatPercent": "0.0%",
+  "chartLabel": "0",
+  "histogramLabel": "0",
+  "localeString": "0"
+ },
+ {
+  "x": "-4606812.703423202",
+  "formatNumber": "-4,606,812.7",
+  "formatNumber4": "-4,606,812.7034",
+  "formatPercent": "-460681270.3%",
+  "chartLabel": "-4.6M",
+  "histogramLabel": "-4,607,000",
+  "localeString": "-4,606,812.703"
+ },
+ {
+  "x": "-4.279190911911428e-7",
+  "formatNumber": "-0",
+  "formatNumber4": "-0",
+  "formatPercent": "-0.0%",
+  "chartLabel": "-0",
+  "histogramLabel": "-0",
+  "localeString": "-0"
+ },
+ {
+  "x": "-0.23249351838603616",
+  "formatNumber": "-0.23",
+  "formatNumber4": "-0.2325",
+  "formatPercent": "-23.2%",
+  "chartLabel": "-0.233",
+  "histogramLabel": "-0.233",
+  "localeString": "-0.232"
+ },
+ {
+  "x": "0.011711017065681518",
+  "formatNumber": "0.01",
+  "formatNumber4": "0.0117",
+  "formatPercent": "1.2%",
+  "chartLabel": "0.012",
+  "histogramLabel": "0.012",
+  "localeString": "0.012"
+ },
+ {
+  "x": "-0.000004842651053331793",
+  "formatNumber": "-0",
+  "formatNumber4": "-0",
+  "formatPercent": "-0.0%",
+  "chartLabel": "-0",
+  "histogramLabel": "-0",
+  "localeString": "-0"
+ },
+ {
+  "x": "4.7549409489147365e-7",
+  "formatNumber": "0",
+  "formatNumber4": "0",
+  "formatPercent": "0.0%",
+  "chartLabel": "0",
+  "histogramLabel": "0",
+  "localeString": "0"
+ },
+ {
+  "x": "-4.4065325055271393e-8",
+  "formatNumber": "-0",
+  "formatNumber4": "-0",
+  "formatPercent": "-0.0%",
+  "chartLabel": "-0",
+  "histogramLabel": "-0",
+  "localeString": "-0"
+ },
+ {
+  "x": "2701.923088170588",
+  "formatNumber": "2,701.92",
+  "formatNumber4": "2,701.9231",
+  "formatPercent": "270192.3%",
+  "chartLabel": "2,702",
+  "histogramLabel": "2,702",
+  "localeString": "2,701.923"
+ },
+ {
+  "x": "-0.00372083384077996",
+  "formatNumber": "-0",
+  "formatNumber4": "-0.0037",
+  "formatPercent": "-0.4%",
+  "chartLabel": "-0.004",
+  "histogramLabel": "-0.004",
+  "localeString": "-0.004"
+ },
+ {
+  "x": "-1.919699599966407e-7",
+  "formatNumber": "-0",
+  "formatNumber4": "-0",
+  "formatPercent": "-0.0%",
+  "chartLabel": "-0",
+  "histogramLabel": "-0",
+  "localeString": "-0"
+ },
+ {
+  "x": "-0.00003490300104022026",
+  "formatNumber": "-0",
+  "formatNumber4": "-0",
+  "formatPercent": "-0.0%",
+  "chartLabel": "-0",
+  "histogramLabel": "-0",
+  "localeString": "-0"
+ },
+ {
+  "x": "376891868.8874692",
+  "formatNumber": "376,891,868.89",
+  "formatNumber4": "376,891,868.8875",
+  "formatPercent": "37689186888.7%",
+  "chartLabel": "376.9M",
+  "histogramLabel": "376,900,000",
+  "localeString": "376,891,868.887"
+ },
+ {
+  "x": "3670827166.642994",
+  "formatNumber": "3,670,827,166.64",
+  "formatNumber4": "3,670,827,166.643",
+  "formatPercent": "367082716664.3%",
+  "chartLabel": "3.7B",
+  "histogramLabel": "3,671,000,000",
+  "localeString": "3,670,827,166.643"
+ },
+ {
+  "x": "2.4351137899793685e-7",
+  "formatNumber": "0",
+  "formatNumber4": "0",
+  "formatPercent": "0.0%",
+  "chartLabel": "0",
+  "histogramLabel": "0",
+  "localeString": "0"
+ },
+ {
+  "x": "2364123.1935471296",
+  "formatNumber": "2,364,123.19",
+  "formatNumber4": "2,364,123.1935",
+  "formatPercent": "236412319.4%",
+  "chartLabel": "2.4M",
+  "histogramLabel": "2,364,000",
+  "localeString": "2,364,123.194"
+ },
+ {
+  "x": "44.688239763490856",
+  "formatNumber": "44.69",
+  "formatNumber4": "44.6882",
+  "formatPercent": "4468.8%",
+  "chartLabel": "44.69",
+  "histogramLabel": "44.69",
+  "localeString": "44.688"
+ },
+ {
+  "x": "-794538.7135259807",
+  "formatNumber": "-794,538.71",
+  "formatNumber4": "-794,538.7135",
+  "formatPercent": "-79453871.4%",
+  "chartLabel": "-795k",
+  "histogramLabel": "-794,500",
+  "localeString": "-794,538.714"
+ },
+ {
+  "x": "-6.31657864432782e-7",
+  "formatNumber": "-0",
+  "formatNumber4": "-0",
+  "formatPercent": "-0.0%",
+  "chartLabel": "-0",
+  "histogramLabel": "-0",
+  "localeString": "-0"
+ },
+ {
+  "x": "-3.227887824177742",
+  "formatNumber": "-3.23",
+  "formatNumber4": "-3.2279",
+  "formatPercent": "-322.8%",
+  "chartLabel": "-3.228",
+  "histogramLabel": "-3.228",
+  "localeString": "-3.228"
+ },
+ {
+  "x": "-278.64490007050335",
+  "formatNumber": "-278.64",
+  "formatNumber4": "-278.6449",
+  "formatPercent": "-27864.5%",
+  "chartLabel": "-278.6",
+  "histogramLabel": "-278.6",
+  "localeString": "-278.645"
+ },
+ {
+  "x": "-225104413228.10947",
+  "formatNumber": "-225,104,413,228.11",
+  "formatNumber4": "-225,104,413,228.1095",
+  "formatPercent": "-22510441322810.9%",
+  "chartLabel": "-225.1B",
+  "histogramLabel": "-225,100,000,000",
+  "localeString": "-225,104,413,228.109"
+ },
+ {
+  "x": "-0.00021267696050927042",
+  "formatNumber": "-0",
+  "formatNumber4": "-0.0002",
+  "formatPercent": "-0.0%",
+  "chartLabel": "-0",
+  "histogramLabel": "-0",
+  "localeString": "-0"
+ },
+ {
+  "x": "-0.000003521055153105408",
+  "formatNumber": "-0",
+  "formatNumber4": "-0",
+  "formatPercent": "-0.0%",
+  "chartLabel": "-0",
+  "histogramLabel": "-0",
+  "localeString": "-0"
+ },
+ {
+  "x": "-3.9864153205417096e-7",
+  "formatNumber": "-0",
+  "formatNumber4": "-0",
+  "formatPercent": "-0.0%",
+  "chartLabel": "-0",
+  "histogramLabel": "-0",
+  "localeString": "-0"
+ },
+ {
+  "x": "-4.84377802349627e-8",
+  "formatNumber": "-0",
+  "formatNumber4": "-0",
+  "formatPercent": "-0.0%",
+  "chartLabel": "-0",
+  "histogramLabel": "-0",
+  "localeString": "-0"
+ },
+ {
+  "x": "23.312729503959417",
+  "formatNumber": "23.31",
+  "formatNumber4": "23.3127",
+  "formatPercent": "2331.3%",
+  "chartLabel": "23.31",
+  "histogramLabel": "23.31",
+  "localeString": "23.313"
+ },
+ {
+  "x": "-0.00027273978525772693",
+  "formatNumber": "-0",
+  "formatNumber4": "-0.0003",
+  "formatPercent": "-0.0%",
+  "chartLabel": "-0",
+  "histogramLabel": "-0",
+  "localeString": "-0"
+ },
+ {
+  "x": "-126.98776554316282",
+  "formatNumber": "-126.99",
+  "formatNumber4": "-126.9878",
+  "formatPercent": "-12698.8%",
+  "chartLabel": "-127",
+  "histogramLabel": "-127",
+  "localeString": "-126.988"
+ },
+ {
+  "x": "0.033061787905171516",
+  "formatNumber": "0.03",
+  "formatNumber4": "0.0331",
+  "formatPercent": "3.3%",
+  "chartLabel": "0.033",
+  "histogramLabel": "0.033",
+  "localeString": "0.033"
+ },
+ {
+  "x": "2299921268.131584",
+  "formatNumber": "2,299,921,268.13",
+  "formatNumber4": "2,299,921,268.1316",
+  "formatPercent": "229992126813.2%",
+  "chartLabel": "2.3B",
+  "histogramLabel": "2,300,000,000",
+  "localeString": "2,299,921,268.132"
+ },
+ {
+  "x": "0.37193050142377615",
+  "formatNumber": "0.37",
+  "formatNumber4": "0.3719",
+  "formatPercent": "37.2%",
+  "chartLabel": "0.372",
+  "histogramLabel": "0.372",
+  "localeString": "0.372"
+ },
+ {
+  "x": "-5422409.71699357",
+  "formatNumber": "-5,422,409.72",
+  "formatNumber4": "-5,422,409.717",
+  "formatPercent": "-542240971.7%",
+  "chartLabel": "-5.4M",
+  "histogramLabel": "-5,422,000",
+  "localeString": "-5,422,409.717"
+ },
+ {
+  "x": "299.34210679493845",
+  "formatNumber": "299.34",
+  "formatNumber4": "299.3421",
+  "formatPercent": "29934.2%",
+  "chartLabel": "299.3",
+  "histogramLabel": "299.3",
+  "localeString": "299.342"
+ },
+ {
+  "x": "232.9455476719886",
+  "formatNumber": "232.95",
+  "formatNumber4": "232.9455",
+  "formatPercent": "23294.6%",
+  "chartLabel": "232.9",
+  "histogramLabel": "232.9",
+  "localeString": "232.946"
+ },
+ {
+  "x": "-1.5164232370443642",
+  "formatNumber": "-1.52",
+  "formatNumber4": "-1.5164",
+  "formatPercent": "-151.6%",
+  "chartLabel": "-1.516",
+  "histogramLabel": "-1.516",
+  "localeString": "-1.516"
+ },
+ {
+  "x": "-361837.0296899229",
+  "formatNumber": "-361,837.03",
+  "formatNumber4": "-361,837.0297",
+  "formatPercent": "-36183703.0%",
+  "chartLabel": "-362k",
+  "histogramLabel": "-361,800",
+  "localeString": "-361,837.03"
+ },
+ {
+  "x": "0.04266368036624044",
+  "formatNumber": "0.04",
+  "formatNumber4": "0.0427",
+  "formatPercent": "4.3%",
+  "chartLabel": "0.043",
+  "histogramLabel": "0.043",
+  "localeString": "0.043"
+ },
+ {
+  "x": "0.00018228500219993294",
+  "formatNumber": "0",
+  "formatNumber4": "0.0002",
+  "formatPercent": "0.0%",
+  "chartLabel": "0",
+  "histogramLabel": "0",
+  "localeString": "0"
+ },
+ {
+  "x": "0.00022710116347298028",
+  "formatNumber": "0",
+  "formatNumber4": "0.0002",
+  "formatPercent": "0.0%",
+  "chartLabel": "0",
+  "histogramLabel": "0",
+  "localeString": "0"
+ },
+ {
+  "x": "48536.38664353639",
+  "formatNumber": "48,536.39",
+  "formatNumber4": "48,536.3866",
+  "formatPercent": "4853638.7%",
+  "chartLabel": "49k",
+  "histogramLabel": "48,540",
+  "localeString": "48,536.387"
+ },
+ {
+  "x": "-1478.9826143532991",
+  "formatNumber": "-1,478.98",
+  "formatNumber4": "-1,478.9826",
+  "formatPercent": "-147898.3%",
+  "chartLabel": "-1,479",
+  "histogramLabel": "-1,479",
+  "localeString": "-1,478.983"
+ },
+ {
+  "x": "230392139870.67343",
+  "formatNumber": "230,392,139,870.67",
+  "formatNumber4": "230,392,139,870.6734",
+  "formatPercent": "23039213987067.3%",
+  "chartLabel": "230.4B",
+  "histogramLabel": "230,400,000,000",
+  "localeString": "230,392,139,870.673"
+ },
+ {
+  "x": "0.000003413996985182166",
+  "formatNumber": "0",
+  "formatNumber4": "0",
+  "formatPercent": "0.0%",
+  "chartLabel": "0",
+  "histogramLabel": "0",
+  "localeString": "0"
+ },
+ {
+  "x": "1340929940.3429031",
+  "formatNumber": "1,340,929,940.34",
+  "formatNumber4": "1,340,929,940.3429",
+  "formatPercent": "134092994034.3%",
+  "chartLabel": "1.3B",
+  "histogramLabel": "1,341,000,000",
+  "localeString": "1,340,929,940.343"
+ },
+ {
+  "x": "-117.30778496712446",
+  "formatNumber": "-117.31",
+  "formatNumber4": "-117.3078",
+  "formatPercent": "-11730.8%",
+  "chartLabel": "-117.3",
+  "histogramLabel": "-117.3",
+  "localeString": "-117.308"
+ },
+ {
+  "x": "1376615420.449525",
+  "formatNumber": "1,376,615,420.45",
+  "formatNumber4": "1,376,615,420.4495",
+  "formatPercent": "137661542045.0%",
+  "chartLabel": "1.4B",
+  "histogramLabel": "1,377,000,000",
+  "localeString": "1,376,615,420.45"
+ },
+ {
+  "x": "-49.39718383830041",
+  "formatNumber": "-49.4",
+  "formatNumber4": "-49.3972",
+  "formatPercent": "-4939.7%",
+  "chartLabel": "-49.4",
+  "histogramLabel": "-49.4",
+  "localeString": "-49.397"
+ },
+ {
+  "x": "2.7423465461470187",
+  "formatNumber": "2.74",
+  "formatNumber4": "2.7423",
+  "formatPercent": "274.2%",
+  "chartLabel": "2.742",
+  "histogramLabel": "2.742",
+  "localeString": "2.742"
+ },
+ {
+  "x": "-2697.2248894162476",
+  "formatNumber": "-2,697.22",
+  "formatNumber4": "-2,697.2249",
+  "formatPercent": "-269722.5%",
+  "chartLabel": "-2,697",
+  "histogramLabel": "-2,697",
+  "localeString": "-2,697.225"
+ },
+ {
+  "x": "-0.0025418484676629307",
+  "formatNumber": "-0",
+  "formatNumber4": "-0.0025",
+  "formatPercent": "-0.3%",
+  "chartLabel": "-0.003",
+  "histogramLabel": "-0.003",
+  "localeString": "-0.003"
+ },
+ {
+  "x": "-0.6702479440718889",
+  "formatNumber": "-0.67",
+  "formatNumber4": "-0.6702",
+  "formatPercent": "-67.0%",
+  "chartLabel": "-0.67",
+  "histogramLabel": "-0.67",
+  "localeString": "-0.67"
+ },
+ {
+  "x": "2182.610158342868",
+  "formatNumber": "2,182.61",
+  "formatNumber4": "2,182.6102",
+  "formatPercent": "218261.0%",
+  "chartLabel": "2,183",
+  "histogramLabel": "2,183",
+  "localeString": "2,182.61"
+ },
+ {
+  "x": "-156531699001.7891",
+  "formatNumber": "-156,531,699,001.79",
+  "formatNumber4": "-156,531,699,001.7891",
+  "formatPercent": "-15653169900178.9%",
+  "chartLabel": "-156.5B",
+  "histogramLabel": "-156,500,000,000",
+  "localeString": "-156,531,699,001.789"
+ },
+ {
+  "x": "-0.0030816400772891938",
+  "formatNumber": "-0",
+  "formatNumber4": "-0.0031",
+  "formatPercent": "-0.3%",
+  "chartLabel": "-0.003",
+  "histogramLabel": "-0.003",
+  "localeString": "-0.003"
+ },
+ {
+  "x": "0.004175997695419938",
+  "formatNumber": "0",
+  "formatNumber4": "0.0042",
+  "formatPercent": "0.4%",
+  "chartLabel": "0.004",
+  "histogramLabel": "0.004",
+  "localeString": "0.004"
+ },
+ {
+  "x": "-452635.23212634027",
+  "formatNumber": "-452,635.23",
+  "formatNumber4": "-452,635.2321",
+  "formatPercent": "-45263523.2%",
+  "chartLabel": "-453k",
+  "histogramLabel": "-452,600",
+  "localeString": "-452,635.232"
+ },
+ {
+  "x": "-10690491.064451635",
+  "formatNumber": "-10,690,491.06",
+  "formatNumber4": "-10,690,491.0645",
+  "formatPercent": "-1069049106.4%",
+  "chartLabel": "-10.7M",
+  "histogramLabel": "-10,690,000",
+  "localeString": "-10,690,491.064"
+ },
+ {
+  "x": "-0.010402653645724059",
+  "formatNumber": "-0.01",
+  "formatNumber4": "-0.0104",
+  "formatPercent": "-1.0%",
+  "chartLabel": "-0.01",
+  "histogramLabel": "-0.01",
+  "localeString": "-0.01"
+ },
+ {
+  "x": "-49099.2117440328",
+  "formatNumber": "-49,099.21",
+  "formatNumber4": "-49,099.2117",
+  "formatPercent": "-4909921.2%",
+  "chartLabel": "-49k",
+  "histogramLabel": "-49,100",
+  "localeString": "-49,099.212"
+ },
+ {
+  "x": "0.42963860905729234",
+  "formatNumber": "0.43",
+  "formatNumber4": "0.4296",
+  "formatPercent": "43.0%",
+  "chartLabel": "0.43",
+  "histogramLabel": "0.43",
+  "localeString": "0.43"
+ },
+ {
+  "x": "3235683.946404606",
+  "formatNumber": "3,235,683.95",
+  "formatNumber4": "3,235,683.9464",
+  "formatPercent": "323568394.6%",
+  "chartLabel": "3.2M",
+  "histogramLabel": "3,236,000",
+  "localeString": "3,235,683.946"
+ },
+ {
+  "x": "2.745843494776636e-7",
+  "formatNumber": "0",
+  "formatNumber4": "0",
+  "formatPercent": "0.0%",
+  "chartLabel": "0",
+  "histogramLabel": "0",
+  "localeString": "0"
+ },
+ {
+  "x": "-30366718186.996876",
+  "formatNumber": "-30,366,718,187",
+  "formatNumber4": "-30,366,718,186.9969",
+  "formatPercent": "-3036671818699.7%",
+  "chartLabel": "-30.4B",
+  "histogramLabel": "-30,370,000,000",
+  "localeString": "-30,366,718,186.997"
+ },
+ {
+  "x": "-36213.195184245706",
+  "formatNumber": "-36,213.2",
+  "formatNumber4": "-36,213.1952",
+  "formatPercent": "-3621319.5%",
+  "chartLabel": "-36k",
+  "histogramLabel": "-36,210",
+  "localeString": "-36,213.195"
+ },
+ {
+  "x": "-210821003653.10907",
+  "formatNumber": "-210,821,003,653.11",
+  "formatNumber4": "-210,821,003,653.1091",
+  "formatPercent": "-21082100365310.9%",
+  "chartLabel": "-210.8B",
+  "histogramLabel": "-210,800,000,000",
+  "localeString": "-210,821,003,653.109"
+ },
+ {
+  "x": "-2134.6221328713",
+  "formatNumber": "-2,134.62",
+  "formatNumber4": "-2,134.6221",
+  "formatPercent": "-213462.2%",
+  "chartLabel": "-2,135",
+  "histogramLabel": "-2,135",
+  "localeString": "-2,134.622"
+ },
+ {
+  "x": "0.0016794909816235304",
+  "formatNumber": "0",
+  "formatNumber4": "0.0017",
+  "formatPercent": "0.2%",
+  "chartLabel": "0.002",
+  "histogramLabel": "0.002",
+  "localeString": "0.002"
+ },
+ {
+  "x": "4508.439672645181",
+  "formatNumber": "4,508.44",
+  "formatNumber4": "4,508.4397",
+  "formatPercent": "450844.0%",
+  "chartLabel": "4,508",
+  "histogramLabel": "4,508",
+  "localeString": "4,508.44"
+ },
+ {
+  "x": "312.4312364961952",
+  "formatNumber": "312.43",
+  "formatNumber4": "312.4312",
+  "formatPercent": "31243.1%",
+  "chartLabel": "312.4",
+  "histogramLabel": "312.4",
+  "localeString": "312.431"
+ },
+ {
+  "x": "-47226644586.77173",
+  "formatNumber": "-47,226,644,586.77",
+  "formatNumber4": "-47,226,644,586.7717",
+  "formatPercent": "-4722664458677.2%",
+  "chartLabel": "-47.2B",
+  "histogramLabel": "-47,230,000,000",
+  "localeString": "-47,226,644,586.772"
+ },
+ {
+  "x": "-0.0019342712732031942",
+  "formatNumber": "-0",
+  "formatNumber4": "-0.0019",
+  "formatPercent": "-0.2%",
+  "chartLabel": "-0.002",
+  "histogramLabel": "-0.002",
+  "localeString": "-0.002"
+ },
+ {
+  "x": "-31636511674.150826",
+  "formatNumber": "-31,636,511,674.15",
+  "formatNumber4": "-31,636,511,674.1508",
+  "formatPercent": "-3163651167415.1%",
+  "chartLabel": "-31.6B",
+  "histogramLabel": "-31,640,000,000",
+  "localeString": "-31,636,511,674.151"
+ },
+ {
+  "x": "-0.000045970307430252434",
+  "formatNumber": "-0",
+  "formatNumber4": "-0",
+  "formatPercent": "-0.0%",
+  "chartLabel": "-0",
+  "histogramLabel": "-0",
+  "localeString": "-0"
+ },
+ {
+  "x": "360094.34959851205",
+  "formatNumber": "360,094.35",
+  "formatNumber4": "360,094.3496",
+  "formatPercent": "36009435.0%",
+  "chartLabel": "360k",
+  "histogramLabel": "360,100",
+  "localeString": "360,094.35"
+ },
+ {
+  "x": "-30429417942.650616",
+  "formatNumber": "-30,429,417,942.65",
+  "formatNumber4": "-30,429,417,942.6506",
+  "formatPercent": "-3042941794265.1%",
+  "chartLabel": "-30.4B",
+  "histogramLabel": "-30,430,000,000",
+  "localeString": "-30,429,417,942.651"
+ },
+ {
+  "x": "297842.37151034176",
+  "formatNumber": "297,842.37",
+  "formatNumber4": "297,842.3715",
+  "formatPercent": "29784237.2%",
+  "chartLabel": "298k",
+  "histogramLabel": "297,800",
+  "localeString": "297,842.372"
+ },
+ {
+  "x": "-240722956.36869967",
+  "formatNumber": "-240,722,956.37",
+  "formatNumber4": "-240,722,956.3687",
+  "formatPercent": "-24072295636.9%",
+  "chartLabel": "-240.7M",
+  "histogramLabel": "-240,700,000",
+  "localeString": "-240,722,956.369"
+ },
+ {
+  "x": "-16141.880676150322",
+  "formatNumber": "-16,141.88",
+  "formatNumber4": "-16,141.8807",
+  "formatPercent": "-1614188.1%",
+  "chartLabel": "-16k",
+  "histogramLabel": "-16,140",
+  "localeString": "-16,141.881"
+ },
+ {
+  "x": "-0.5303481523878872",
+  "formatNumber": "-0.53",
+  "formatNumber4": "-0.5303",
+  "formatPercent": "-53.0%",
+  "chartLabel": "-0.53",
+  "histogramLabel": "-0.53",
+  "localeString": "-0.53"
+ },
+ {
+  "x": "14409.654214978218",
+  "formatNumber": "14,409.65",
+  "formatNumber4": "14,409.6542",
+  "formatPercent": "1440965.4%",
+  "chartLabel": "14k",
+  "histogramLabel": "14,410",
+  "localeString": "14,409.654"
+ },
+ {
+  "x": "-47364822216.331955",
+  "formatNumber": "-47,364,822,216.33",
+  "formatNumber4": "-47,364,822,216.332",
+  "formatPercent": "-4736482221633.2%",
+  "chartLabel": "-47.4B",
+  "histogramLabel": "-47,360,000,000",
+  "localeString": "-47,364,822,216.332"
+ },
+ {
+  "x": "0.0001360035282559693",
+  "formatNumber": "0",
+  "formatNumber4": "0.0001",
+  "formatPercent": "0.0%",
+  "chartLabel": "0",
+  "histogramLabel": "0",
+  "localeString": "0"
+ },
+ {
+  "x": "-4858.785425312817",
+  "formatNumber": "-4,858.79",
+  "formatNumber4": "-4,858.7854",
+  "formatPercent": "-485878.5%",
+  "chartLabel": "-4,859",
+  "histogramLabel": "-4,859",
+  "localeString": "-4,858.785"
+ },
+ {
+  "x": "4038439714.3498063",
+  "formatNumber": "4,038,439,714.35",
+  "formatNumber4": "4,038,439,714.3498",
+  "formatPercent": "403843971435.0%",
+  "chartLabel": "4.0B",
+  "histogramLabel": "4,038,000,000",
+  "localeString": "4,038,439,714.35"
+ },
+ {
+  "x": "-1130671.6478429735",
+  "formatNumber": "-1,130,671.65",
+  "formatNumber4": "-1,130,671.6478",
+  "formatPercent": "-113067164.8%",
+  "chartLabel": "-1.1M",
+  "histogramLabel": "-1,131,000",
+  "localeString": "-1,130,671.648"
+ },
+ {
+  "x": "0.000040713452454656364",
+  "formatNumber": "0",
+  "formatNumber4": "0",
+  "formatPercent": "0.0%",
+  "chartLabel": "0",
+  "histogramLabel": "0",
+  "localeString": "0"
+ },
+ {
+  "x": "-13705.562031827867",
+  "formatNumber": "-13,705.56",
+  "formatNumber4": "-13,705.562",
+  "formatPercent": "-1370556.2%",
+  "chartLabel": "-14k",
+  "histogramLabel": "-13,710",
+  "localeString": "-13,705.562"
+ },
+ {
+  "x": "0.000020245274924673142",
+  "formatNumber": "0",
+  "formatNumber4": "0",
+  "formatPercent": "0.0%",
+  "chartLabel": "0",
+  "histogramLabel": "0",
+  "localeString": "0"
+ },
+ {
+  "x": "-0.4681567600928247",
+  "formatNumber": "-0.47",
+  "formatNumber4": "-0.4682",
+  "formatPercent": "-46.8%",
+  "chartLabel": "-0.468",
+  "histogramLabel": "-0.468",
+  "localeString": "-0.468"
+ },
+ {
+  "x": "3876.180895604193",
+  "formatNumber": "3,876.18",
+  "formatNumber4": "3,876.1809",
+  "formatPercent": "387618.1%",
+  "chartLabel": "3,876",
+  "histogramLabel": "3,876",
+  "localeString": "3,876.181"
+ },
+ {
+  "x": "291.0292644519359",
+  "formatNumber": "291.03",
+  "formatNumber4": "291.0293",
+  "formatPercent": "29102.9%",
+  "chartLabel": "291",
+  "histogramLabel": "291",
+  "localeString": "291.029"
+ },
+ {
+  "x": "0.694869349244982",
+  "formatNumber": "0.69",
+  "formatNumber4": "0.6949",
+  "formatPercent": "69.5%",
+  "chartLabel": "0.695",
+  "histogramLabel": "0.695",
+  "localeString": "0.695"
+ },
+ {
+  "x": "-1.9839563011191785",
+  "formatNumber": "-1.98",
+  "formatNumber4": "-1.984",
+  "formatPercent": "-198.4%",
+  "chartLabel": "-1.984",
+  "histogramLabel": "-1.984",
+  "localeString": "-1.984"
+ },
+ {
+  "x": "0.0029713420220650734",
+  "formatNumber": "0",
+  "formatNumber4": "0.003",
+  "formatPercent": "0.3%",
+  "chartLabel": "0.003",
+  "histogramLabel": "0.003",
+  "localeString": "0.003"
+ },
+ {
+  "x": "-3688568533.398211",
+  "formatNumber": "-3,688,568,533.4",
+  "formatNumber4": "-3,688,568,533.3982",
+  "formatPercent": "-368856853339.8%",
+  "chartLabel": "-3.7B",
+  "histogramLabel": "-3,689,000,000",
+  "localeString": "-3,688,568,533.398"
+ },
+ {
+  "x": "-2323275.690432638",
+  "formatNumber": "-2,323,275.69",
+  "formatNumber4": "-2,323,275.6904",
+  "formatPercent": "-232327569.0%",
+  "chartLabel": "-2.3M",
+  "histogramLabel": "-2,323,000",
+  "localeString": "-2,323,275.69"
+ },
+ {
+  "x": "2.6231107604689895e-7",
+  "formatNumber": "0",
+  "formatNumber4": "0",
+  "formatPercent": "0.0%",
+  "chartLabel": "0",
+  "histogramLabel": "0",
+  "localeString": "0"
+ },
+ {
+  "x": "-113517743.53533983",
+  "formatNumber": "-113,517,743.54",
+  "formatNumber4": "-113,517,743.5353",
+  "formatPercent": "-11351774353.5%",
+  "chartLabel": "-113.5M",
+  "histogramLabel": "-113,500,000",
+  "localeString": "-113,517,743.535"
+ },
+ {
+  "x": "-48.66965874098241",
+  "formatNumber": "-48.67",
+  "formatNumber4": "-48.6697",
+  "formatPercent": "-4867.0%",
+  "chartLabel": "-48.67",
+  "histogramLabel": "-48.67",
+  "localeString": "-48.67"
+ },
+ {
+  "x": "0.3375922383274883",
+  "formatNumber": "0.34",
+  "formatNumber4": "0.3376",
+  "formatPercent": "33.8%",
+  "chartLabel": "0.338",
+  "histogramLabel": "0.338",
+  "localeString": "0.338"
+ },
+ {
+  "x": "4793.888982385397",
+  "formatNumber": "4,793.89",
+  "formatNumber4": "4,793.889",
+  "formatPercent": "479388.9%",
+  "chartLabel": "4,794",
+  "histogramLabel": "4,794",
+  "localeString": "4,793.889"
+ },
+ {
+  "x": "-4.522697699721903",
+  "formatNumber": "-4.52",
+  "formatNumber4": "-4.5227",
+  "formatPercent": "-452.3%",
+  "chartLabel": "-4.523",
+  "histogramLabel": "-4.523",
+  "localeString": "-4.523"
+ },
+ {
+  "x": "-273395638214.42426",
+  "formatNumber": "-273,395,638,214.42",
+  "formatNumber4": "-273,395,638,214.4243",
+  "formatPercent": "-27339563821442.4%",
+  "chartLabel": "-273.4B",
+  "histogramLabel": "-273,400,000,000",
+  "localeString": "-273,395,638,214.424"
+ },
+ {
+  "x": "0.00027453272044658663",
+  "formatNumber": "0",
+  "formatNumber4": "0.0003",
+  "formatPercent": "0.0%",
+  "chartLabel": "0",
+  "histogramLabel": "0",
+  "localeString": "0"
+ },
+ {
+  "x": "358.4664175286889",
+  "formatNumber": "358.47",
+  "formatNumber4": "358.4664",
+  "formatPercent": "35846.6%",
+  "chartLabel": "358.5",
+  "histogramLabel": "358.5",
+  "localeString": "358.466"
+ },
+ {
+  "x": "0.0016316630318760873",
+  "formatNumber": "0",
+  "formatNumber4": "0.0016",
+  "formatPercent": "0.2%",
+  "chartLabel": "0.002",
+  "histogramLabel": "0.002",
+  "localeString": "0.002"
+ },
+ {
+  "x": "4.128200218547136",
+  "formatNumber": "4.13",
+  "formatNumber4": "4.1282",
+  "formatPercent": "412.8%",
+  "chartLabel": "4.128",
+  "histogramLabel": "4.128",
+  "localeString": "4.128"
+ },
+ {
+  "x": "-491899.672197178",
+  "formatNumber": "-491,899.67",
+  "formatNumber4": "-491,899.6722",
+  "formatPercent": "-49189967.2%",
+  "chartLabel": "-492k",
+  "histogramLabel": "-491,900",
+  "localeString": "-491,899.672"
+ },
+ {
+  "x": "0.04611698780208826",
+  "formatNumber": "0.05",
+  "formatNumber4": "0.0461",
+  "formatPercent": "4.6%",
+  "chartLabel": "0.046",
+  "histogramLabel": "0.046",
+  "localeString": "0.046"
+ },
+ {
+  "x": "0.7267812266945839",
+  "formatNumber": "0.73",
+  "formatNumber4": "0.7268",
+  "formatPercent": "72.7%",
+  "chartLabel": "0.727",
+  "histogramLabel": "0.727",
+  "localeString": "0.727"
+ },
+ {
+  "x": "13712662.109173834",
+  "formatNumber": "13,712,662.11",
+  "formatNumber4": "13,712,662.1092",
+  "formatPercent": "1371266210.9%",
+  "chartLabel": "13.7M",
+  "histogramLabel": "13,710,000",
+  "localeString": "13,712,662.109"
+ },
+ {
+  "x": "-278238.94331231713",
+  "formatNumber": "-278,238.94",
+  "formatNumber4": "-278,238.9433",
+  "formatPercent": "-27823894.3%",
+  "chartLabel": "-278k",
+  "histogramLabel": "-278,200",
+  "localeString": "-278,238.943"
+ },
+ {
+  "x": "-0.08131695771589875",
+  "formatNumber": "-0.08",
+  "formatNumber4": "-0.0813",
+  "formatPercent": "-8.1%",
+  "chartLabel": "-0.081",
+  "histogramLabel": "-0.081",
+  "localeString": "-0.081"
+ },
+ {
+  "x": "0.4863270812202245",
+  "formatNumber": "0.49",
+  "formatNumber4": "0.4863",
+  "formatPercent": "48.6%",
+  "chartLabel": "0.486",
+  "histogramLabel": "0.486",
+  "localeString": "0.486"
+ },
+ {
+  "x": "30.42906962800771",
+  "formatNumber": "30.43",
+  "formatNumber4": "30.4291",
+  "formatPercent": "3042.9%",
+  "chartLabel": "30.43",
+  "histogramLabel": "30.43",
+  "localeString": "30.429"
+ },
+ {
+  "x": "0.00002110109515488148",
+  "formatNumber": "0",
+  "formatNumber4": "0",
+  "formatPercent": "0.0%",
+  "chartLabel": "0",
+  "histogramLabel": "0",
+  "localeString": "0"
+ },
+ {
+  "x": "31973.93803857267",
+  "formatNumber": "31,973.94",
+  "formatNumber4": "31,973.938",
+  "formatPercent": "3197393.8%",
+  "chartLabel": "32k",
+  "histogramLabel": "31,970",
+  "localeString": "31,973.938"
+ },
+ {
+  "x": "-2748.56427218765",
+  "formatNumber": "-2,748.56",
+  "formatNumber4": "-2,748.5643",
+  "formatPercent": "-274856.4%",
+  "chartLabel": "-2,749",
+  "histogramLabel": "-2,749",
+  "localeString": "-2,748.564"
+ },
+ {
+  "x": "0.3654888574965298",
+  "formatNumber": "0.37",
+  "formatNumber4": "0.3655",
+  "formatPercent": "36.5%",
+  "chartLabel": "0.366",
+  "histogramLabel": "0.366",
+  "localeString": "0.365"
+ },
+ {
+  "x": "0.00012741056084632874",
+  "formatNumber": "0",
+  "formatNumber4": "0.0001",
+  "formatPercent": "0.0%",
+  "chartLabel": "0",
+  "histogramLabel": "0",
+  "localeString": "0"
+ },
+ {
+  "x": "460801.5795238316",
+  "formatNumber": "460,801.58",
+  "formatNumber4": "460,801.5795",
+  "formatPercent": "46080158.0%",
+  "chartLabel": "461k",
+  "histogramLabel": "460,800",
+  "localeString": "460,801.58"
+ },
+ {
+  "x": "3005239.5025268197",
+  "formatNumber": "3,005,239.5",
+  "formatNumber4": "3,005,239.5025",
+  "formatPercent": "300523950.3%",
+  "chartLabel": "3.0M",
+  "histogramLabel": "3,005,000",
+  "localeString": "3,005,239.503"
+ },
+ {
+  "x": "-0.00035198440845124425",
+  "formatNumber": "-0",
+  "formatNumber4": "-0.0004",
+  "formatPercent": "-0.0%",
+  "chartLabel": "-0",
+  "histogramLabel": "-0",
+  "localeString": "-0"
+ },
+ {
+  "x": "-0.000020058900117874147",
+  "formatNumber": "-0",
+  "formatNumber4": "-0",
+  "formatPercent": "-0.0%",
+  "chartLabel": "-0",
+  "histogramLabel": "-0",
+  "localeString": "-0"
+ },
+ {
+  "x": "-3184152.264147997",
+  "formatNumber": "-3,184,152.26",
+  "formatNumber4": "-3,184,152.2641",
+  "formatPercent": "-318415226.4%",
+  "chartLabel": "-3.2M",
+  "histogramLabel": "-3,184,000",
+  "localeString": "-3,184,152.264"
+ },
+ {
+  "x": "-0.000009701841860078276",
+  "formatNumber": "-0",
+  "formatNumber4": "-0",
+  "formatPercent": "-0.0%",
+  "chartLabel": "-0",
+  "histogramLabel": "-0",
+  "localeString": "-0"
+ },
+ {
+  "x": "-54340604.92552817",
+  "formatNumber": "-54,340,604.93",
+  "formatNumber4": "-54,340,604.9255",
+  "formatPercent": "-5434060492.6%",
+  "chartLabel": "-54.3M",
+  "histogramLabel": "-54,340,000",
+  "localeString": "-54,340,604.926"
+ },
+ {
+  "x": "314079.1608020663",
+  "formatNumber": "314,079.16",
+  "formatNumber4": "314,079.1608",
+  "formatPercent": "31407916.1%",
+  "chartLabel": "314k",
+  "histogramLabel": "314,100",
+  "localeString": "314,079.161"
+ },
+ {
+  "x": "13284701.87727362",
+  "formatNumber": "13,284,701.88",
+  "formatNumber4": "13,284,701.8773",
+  "formatPercent": "1328470187.7%",
+  "chartLabel": "13.3M",
+  "histogramLabel": "13,280,000",
+  "localeString": "13,284,701.877"
+ },
+ {
+  "x": "-21444490.645080805",
+  "formatNumber": "-21,444,490.65",
+  "formatNumber4": "-21,444,490.6451",
+  "formatPercent": "-2144449064.5%",
+  "chartLabel": "-21.4M",
+  "histogramLabel": "-21,440,000",
+  "localeString": "-21,444,490.645"
+ },
+ {
+  "x": "-315416.50695726275",
+  "formatNumber": "-315,416.51",
+  "formatNumber4": "-315,416.507",
+  "formatPercent": "-31541650.7%",
+  "chartLabel": "-315k",
+  "histogramLabel": "-315,400",
+  "localeString": "-315,416.507"
+ },
+ {
+  "x": "4338.256700430065",
+  "formatNumber": "4,338.26",
+  "formatNumber4": "4,338.2567",
+  "formatPercent": "433825.7%",
+  "chartLabel": "4,338",
+  "histogramLabel": "4,338",
+  "localeString": "4,338.257"
+ },
+ {
+  "x": "475.5810173228383",
+  "formatNumber": "475.58",
+  "formatNumber4": "475.581",
+  "formatPercent": "47558.1%",
+  "chartLabel": "475.6",
+  "histogramLabel": "475.6",
+  "localeString": "475.581"
+ },
+ {
+  "x": "469.26501020789146",
+  "formatNumber": "469.27",
+  "formatNumber4": "469.265",
+  "formatPercent": "46926.5%",
+  "chartLabel": "469.3",
+  "histogramLabel": "469.3",
+  "localeString": "469.265"
+ },
+ {
+  "x": "-473678.2412510365",
+  "formatNumber": "-473,678.24",
+  "formatNumber4": "-473,678.2413",
+  "formatPercent": "-47367824.1%",
+  "chartLabel": "-474k",
+  "histogramLabel": "-473,700",
+  "localeString": "-473,678.241"
+ },
+ {
+  "x": "-9818297.18220979",
+  "formatNumber": "-9,818,297.18",
+  "formatNumber4": "-9,818,297.1822",
+  "formatPercent": "-981829718.2%",
+  "chartLabel": "-9.8M",
+  "histogramLabel": "-9,818,000",
+  "localeString": "-9,818,297.182"
+ },
+ {
+  "x": "-340160.3496167809",
+  "formatNumber": "-340,160.35",
+  "formatNumber4": "-340,160.3496",
+  "formatPercent": "-34016035.0%",
+  "chartLabel": "-340k",
+  "histogramLabel": "-340,200",
+  "localeString": "-340,160.35"
+ },
+ {
+  "x": "54091.50058403611",
+  "formatNumber": "54,091.5",
+  "formatNumber4": "54,091.5006",
+  "formatPercent": "5409150.1%",
+  "chartLabel": "54k",
+  "histogramLabel": "54,090",
+  "localeString": "54,091.501"
+ },
+ {
+  "x": "-0.03497994572389871",
+  "formatNumber": "-0.03",
+  "formatNumber4": "-0.035",
+  "formatPercent": "-3.5%",
+  "chartLabel": "-0.035",
+  "histogramLabel": "-0.035",
+  "localeString": "-0.035"
+ },
+ {
+  "x": "25",
+  "formatNumber": "25",
+  "formatNumber4": "25",
+  "formatPercent": "2500.0%",
+  "chartLabel": "25",
+  "histogramLabel": "25",
+  "localeString": "25"
+ },
+ {
+  "x": "35",
+  "formatNumber": "35",
+  "formatNumber4": "35",
+  "formatPercent": "3500.0%",
+  "chartLabel": "35",
+  "histogramLabel": "35",
+  "localeString": "35"
+ },
+ {
+  "x": "90",
+  "formatNumber": "90",
+  "formatNumber4": "90",
+  "formatPercent": "9000.0%",
+  "chartLabel": "90",
+  "histogramLabel": "90",
+  "localeString": "90"
+ },
+ {
+  "x": "30",
+  "formatNumber": "30",
+  "formatNumber4": "30",
+  "formatPercent": "3000.0%",
+  "chartLabel": "30",
+  "histogramLabel": "30",
+  "localeString": "30"
+ },
+ {
+  "x": "5",
+  "formatNumber": "5",
+  "formatNumber4": "5",
+  "formatPercent": "500.0%",
+  "chartLabel": "5",
+  "histogramLabel": "5",
+  "localeString": "5"
+ },
+ {
+  "x": "15",
+  "formatNumber": "15",
+  "formatNumber4": "15",
+  "formatPercent": "1500.0%",
+  "chartLabel": "15",
+  "histogramLabel": "15",
+  "localeString": "15"
+ },
+ {
+  "x": "3",
+  "formatNumber": "3",
+  "formatNumber4": "3",
+  "formatPercent": "300.0%",
+  "chartLabel": "3",
+  "histogramLabel": "3",
+  "localeString": "3"
+ },
+ {
+  "x": "1.5811388300841898",
+  "formatNumber": "1.58",
+  "formatNumber4": "1.5811",
+  "formatPercent": "158.1%",
+  "chartLabel": "1.581",
+  "histogramLabel": "1.581",
+  "localeString": "1.581"
+ },
+ {
+  "x": "10",
+  "formatNumber": "10",
+  "formatNumber4": "10",
+  "formatPercent": "1000.0%",
+  "chartLabel": "10",
+  "histogramLabel": "10",
+  "localeString": "10"
+ },
+ {
+  "x": "50",
+  "formatNumber": "50",
+  "formatNumber4": "50",
+  "formatPercent": "5000.0%",
+  "chartLabel": "50",
+  "histogramLabel": "50",
+  "localeString": "50"
+ },
+ {
+  "x": "150",
+  "formatNumber": "150",
+  "formatNumber4": "150",
+  "formatPercent": "15000.0%",
+  "chartLabel": "150",
+  "histogramLabel": "150",
+  "localeString": "150"
+ },
+ {
+  "x": "15.811388300841896",
+  "formatNumber": "15.81",
+  "formatNumber4": "15.8114",
+  "formatPercent": "1581.1%",
+  "chartLabel": "15.81",
+  "histogramLabel": "15.81",
+  "localeString": "15.811"
+ },
+ {
+  "x": "25582000",
+  "formatNumber": "25,582,000",
+  "formatNumber4": "25,582,000",
+  "formatPercent": "2558200000.0%",
+  "chartLabel": "25.6M",
+  "histogramLabel": "25,580,000",
+  "localeString": "25,582,000"
+ },
+ {
+  "x": "37400068",
+  "formatNumber": "37,400,068",
+  "formatNumber4": "37,400,068",
+  "formatPercent": "3740006800.0%",
+  "chartLabel": "37.4M",
+  "histogramLabel": "37,400,000",
+  "localeString": "37,400,068"
+ },
+ {
+  "x": "91496068",
+  "formatNumber": "91,496,068",
+  "formatNumber4": "91,496,068",
+  "formatPercent": "9149606800.0%",
+  "chartLabel": "91.5M",
+  "histogramLabel": "91,500,000",
+  "localeString": "91,496,068"
+ },
+ {
+  "x": "30498689.333333332",
+  "formatNumber": "30,498,689.33",
+  "formatNumber4": "30,498,689.3333",
+  "formatPercent": "3049868933.3%",
+  "chartLabel": "30.5M",
+  "histogramLabel": "30,500,000",
+  "localeString": "30,498,689.333"
+ },
+ {
+  "x": "28514000",
+  "formatNumber": "28,514,000",
+  "formatNumber4": "28,514,000",
+  "formatPercent": "2851400000.0%",
+  "chartLabel": "28.5M",
+  "histogramLabel": "28,510,000",
+  "localeString": "28,514,000"
+ },
+ {
+  "x": "6153935.864594409",
+  "formatNumber": "6,153,935.86",
+  "formatNumber4": "6,153,935.8646",
+  "formatPercent": "615393586.5%",
+  "chartLabel": "6.2M",
+  "histogramLabel": "6,154,000",
+  "localeString": "6,153,935.865"
+ },
+ {
+  "x": "7",
+  "formatNumber": "7",
+  "formatNumber4": "7",
+  "formatPercent": "700.0%",
+  "chartLabel": "7",
+  "histogramLabel": "7",
+  "localeString": "7"
+ },
+ {
+  "x": "12",
+  "formatNumber": "12",
+  "formatNumber4": "12",
+  "formatPercent": "1200.0%",
+  "chartLabel": "12",
+  "histogramLabel": "12",
+  "localeString": "12"
+ },
+ {
+  "x": "4",
+  "formatNumber": "4",
+  "formatNumber4": "4",
+  "formatPercent": "400.0%",
+  "chartLabel": "4",
+  "histogramLabel": "4",
+  "localeString": "4"
+ },
+ {
+  "x": "2",
+  "formatNumber": "2",
+  "formatNumber4": "2",
+  "formatPercent": "200.0%",
+  "chartLabel": "2",
+  "histogramLabel": "2",
+  "localeString": "2"
+ },
+ {
+  "x": "8",
+  "formatNumber": "8",
+  "formatNumber4": "8",
+  "formatPercent": "800.0%",
+  "chartLabel": "8",
+  "histogramLabel": "8",
+  "localeString": "8"
+ },
+ {
+  "x": "9",
+  "formatNumber": "9",
+  "formatNumber4": "9",
+  "formatPercent": "900.0%",
+  "chartLabel": "9",
+  "histogramLabel": "9",
+  "localeString": "9"
+ },
+ {
+  "x": "18",
+  "formatNumber": "18",
+  "formatNumber4": "18",
+  "formatPercent": "1800.0%",
+  "chartLabel": "18",
+  "histogramLabel": "18",
+  "localeString": "18"
+ },
+ {
+  "x": "6",
+  "formatNumber": "6",
+  "formatNumber4": "6",
+  "formatPercent": "600.0%",
+  "chartLabel": "6",
+  "histogramLabel": "6",
+  "localeString": "6"
+ },
+ {
+  "x": "1.5",
+  "formatNumber": "1.5",
+  "formatNumber4": "1.5",
+  "formatPercent": "150.0%",
+  "chartLabel": "1.5",
+  "histogramLabel": "1.5",
+  "localeString": "1.5"
+ },
+ {
+  "x": "0.7071067811865476",
+  "formatNumber": "0.71",
+  "formatNumber4": "0.7071",
+  "formatPercent": "70.7%",
+  "chartLabel": "0.707",
+  "histogramLabel": "0.707",
+  "localeString": "0.707"
+ },
+ {
+  "x": "2.8284271247461903",
+  "formatNumber": "2.83",
+  "formatNumber4": "2.8284",
+  "formatPercent": "282.8%",
+  "chartLabel": "2.828",
+  "histogramLabel": "2.828",
+  "localeString": "2.828"
+ },
+ {
+  "x": "19",
+  "formatNumber": "19",
+  "formatNumber4": "19",
+  "formatPercent": "1900.0%",
+  "chartLabel": "19",
+  "histogramLabel": "19",
+  "localeString": "19"
+ },
+ {
+  "x": "4.75",
+  "formatNumber": "4.75",
+  "formatNumber4": "4.75",
+  "formatPercent": "475.0%",
+  "chartLabel": "4.75",
+  "histogramLabel": "4.75",
+  "localeString": "4.75"
+ },
+ {
+  "x": "3.304037933599835",
+  "formatNumber": "3.3",
+  "formatNumber4": "3.304",
+  "formatPercent": "330.4%",
+  "chartLabel": "3.304",
+  "histogramLabel": "3.304",
+  "localeString": "3.304"
+ },
+ {
+  "x": "3.605551275463989",
+  "formatNumber": "3.61",
+  "formatNumber4": "3.6056",
+  "formatPercent": "360.6%",
+  "chartLabel": "3.606",
+  "histogramLabel": "3.606",
+  "localeString": "3.606"
+ },
+ {
+  "x": "7.5",
+  "formatNumber": "7.5",
+  "formatNumber4": "7.5",
+  "formatPercent": "750.0%",
+  "chartLabel": "7.5",
+  "histogramLabel": "7.5",
+  "localeString": "7.5"
+ },
+ {
+  "x": "3.5355339059327378",
+  "formatNumber": "3.54",
+  "formatNumber4": "3.5355",
+  "formatPercent": "353.6%",
+  "chartLabel": "3.536",
+  "histogramLabel": "3.536",
+  "localeString": "3.536"
+ },
+ {
+  "x": "2.1213203435596424",
+  "formatNumber": "2.12",
+  "formatNumber4": "2.1213",
+  "formatPercent": "212.1%",
+  "chartLabel": "2.121",
+  "histogramLabel": "2.121",
+  "localeString": "2.121"
+ },
+ {
+  "x": "3.5",
+  "formatNumber": "3.5",
+  "formatNumber4": "3.5",
+  "formatPercent": "350.0%",
+  "chartLabel": "3.5",
+  "histogramLabel": "3.5",
+  "localeString": "3.5"
+ },
+ {
+  "x": "1.4142135623730951",
+  "formatNumber": "1.41",
+  "formatNumber4": "1.4142",
+  "formatPercent": "141.4%",
+  "chartLabel": "1.414",
+  "histogramLabel": "1.414",
+  "localeString": "1.414"
+ },
+ {
+  "x": "2.7142857142857144",
+  "formatNumber": "2.71",
+  "formatNumber4": "2.7143",
+  "formatPercent": "271.4%",
+  "chartLabel": "2.714",
+  "histogramLabel": "2.714",
+  "localeString": "2.714"
+ },
+ {
+  "x": "1.7994708216848745",
+  "formatNumber": "1.8",
+  "formatNumber4": "1.7995",
+  "formatPercent": "179.9%",
+  "chartLabel": "1.799",
+  "histogramLabel": "1.799",
+  "localeString": "1.799"
+ },
+ {
+  "x": "26",
+  "formatNumber": "26",
+  "formatNumber4": "26",
+  "formatPercent": "2600.0%",
+  "chartLabel": "26",
+  "histogramLabel": "26",
+  "localeString": "26"
+ },
+ {
+  "x": "3.7142857142857144",
+  "formatNumber": "3.71",
+  "formatNumber4": "3.7143",
+  "formatPercent": "371.4%",
+  "chartLabel": "3.714",
+  "histogramLabel": "3.714",
+  "localeString": "3.714"
+ },
+ {
+  "x": "17",
+  "formatNumber": "17",
+  "formatNumber4": "17",
+  "formatPercent": "1700.0%",
+  "chartLabel": "17",
+  "histogramLabel": "17",
+  "localeString": "17"
+ },
+ {
+  "x": "153",
+  "formatNumber": "153",
+  "formatNumber4": "153",
+  "formatPercent": "15300.0%",
+  "chartLabel": "153",
+  "histogramLabel": "153",
+  "localeString": "153"
+ },
+ {
+  "x": "8.5",
+  "formatNumber": "8.5",
+  "formatNumber4": "8.5",
+  "formatPercent": "850.0%",
+  "chartLabel": "8.5",
+  "histogramLabel": "8.5",
+  "localeString": "8.5"
+ },
+ {
+  "x": "5.338539126015656",
+  "formatNumber": "5.34",
+  "formatNumber4": "5.3385",
+  "formatPercent": "533.9%",
+  "chartLabel": "5.339",
+  "histogramLabel": "5.339",
+  "localeString": "5.339"
+ },
+ {
+  "x": "260",
+  "formatNumber": "260",
+  "formatNumber4": "260",
+  "formatPercent": "26000.0%",
+  "chartLabel": "260",
+  "histogramLabel": "260",
+  "localeString": "260"
+ },
+ {
+  "x": "34891",
+  "formatNumber": "34,891",
+  "formatNumber4": "34,891",
+  "formatPercent": "3489100.0%",
+  "chartLabel": "35k",
+  "histogramLabel": "34,890",
+  "localeString": "34,891"
+ },
+ {
+  "x": "131.16917293233084",
+  "formatNumber": "131.17",
+  "formatNumber4": "131.1692",
+  "formatPercent": "13116.9%",
+  "chartLabel": "131.2",
+  "histogramLabel": "131.2",
+  "localeString": "131.169"
+ },
+ {
+  "x": "130.5",
+  "formatNumber": "130.5",
+  "formatNumber4": "130.5",
+  "formatPercent": "13050.0%",
+  "chartLabel": "130.5",
+  "histogramLabel": "130.5",
+  "localeString": "130.5"
+ },
+ {
+  "x": "75.20581539181222",
+  "formatNumber": "75.21",
+  "formatNumber4": "75.2058",
+  "formatPercent": "7520.6%",
+  "chartLabel": "75.21",
+  "histogramLabel": "75.21",
+  "localeString": "75.206"
+ },
+ {
+  "x": "-2",
+  "formatNumber": "-2",
+  "formatNumber4": "-2",
+  "formatPercent": "-200.0%",
+  "chartLabel": "-2",
+  "histogramLabel": "-2",
+  "localeString": "-2"
+ },
+ {
+  "x": "40",
+  "formatNumber": "40",
+  "formatNumber4": "40",
+  "formatPercent": "4000.0%",
+  "chartLabel": "40",
+  "histogramLabel": "40",
+  "localeString": "40"
+ },
+ {
+  "x": "5102",
+  "formatNumber": "5,102",
+  "formatNumber4": "5,102",
+  "formatPercent": "510200.0%",
+  "chartLabel": "5,102",
+  "histogramLabel": "5,102",
+  "localeString": "5,102"
+ },
+ {
+  "x": "19.18045112781955",
+  "formatNumber": "19.18",
+  "formatNumber4": "19.1805",
+  "formatPercent": "1918.0%",
+  "chartLabel": "19.18",
+  "histogramLabel": "19.18",
+  "localeString": "19.18"
+ },
+ {
+  "x": "20",
+  "formatNumber": "20",
+  "formatNumber4": "20",
+  "formatPercent": "2000.0%",
+  "chartLabel": "20",
+  "histogramLabel": "20",
+  "localeString": "20"
+ },
+ {
+  "x": "12.24395705333931",
+  "formatNumber": "12.24",
+  "formatNumber4": "12.244",
+  "formatPercent": "1224.4%",
+  "chartLabel": "12.24",
+  "histogramLabel": "12.24",
+  "localeString": "12.244"
+ },
+ {
+  "x": "12.96",
+  "formatNumber": "12.96",
+  "formatNumber4": "12.96",
+  "formatPercent": "1296.0%",
+  "chartLabel": "12.96",
+  "histogramLabel": "12.96",
+  "localeString": "12.96"
+ },
+ {
+  "x": "999.31",
+  "formatNumber": "999.31",
+  "formatNumber4": "999.31",
+  "formatPercent": "99931.0%",
+  "chartLabel": "999.3",
+  "histogramLabel": "999.3",
+  "localeString": "999.31"
+ },
+ {
+  "x": "139959.04000000004",
+  "formatNumber": "139,959.04",
+  "formatNumber4": "139,959.04",
+  "formatPercent": "13995904.0%",
+  "chartLabel": "140k",
+  "histogramLabel": "140,000",
+  "localeString": "139,959.04"
+ },
+ {
+  "x": "526.1618045112783",
+  "formatNumber": "526.16",
+  "formatNumber4": "526.1618",
+  "formatPercent": "52616.2%",
+  "chartLabel": "526.2",
+  "histogramLabel": "526.2",
+  "localeString": "526.162"
+ },
+ {
+  "x": "526.85",
+  "formatNumber": "526.85",
+  "formatNumber4": "526.85",
+  "formatPercent": "52685.0%",
+  "chartLabel": "526.9",
+  "histogramLabel": "526.9",
+  "localeString": "526.85"
+ },
+ {
+  "x": "288.884566071757",
+  "formatNumber": "288.88",
+  "formatNumber4": "288.8846",
+  "formatPercent": "28888.5%",
+  "chartLabel": "288.9",
+  "histogramLabel": "288.9",
+  "localeString": "288.885"
+ },
+ {
+  "x": "0.3",
+  "formatNumber": "0.3",
+  "formatNumber4": "0.3",
+  "formatPercent": "30.0%",
+  "chartLabel": "0.3",
+  "histogramLabel": "0.3",
+  "localeString": "0.3"
+ },
+ {
+  "x": "34.95",
+  "formatNumber": "34.95",
+  "formatNumber4": "34.95",
+  "formatPercent": "3495.0%",
+  "chartLabel": "34.95",
+  "histogramLabel": "34.95",
+  "localeString": "34.95"
+ },
+ {
+  "x": "0.16255813953488374",
+  "formatNumber": "0.16",
+  "formatNumber4": "0.1626",
+  "formatPercent": "16.3%",
+  "chartLabel": "0.163",
+  "histogramLabel": "0.163",
+  "localeString": "0.163"
+ },
+ {
+  "x": "0.17",
+  "formatNumber": "0.17",
+  "formatNumber4": "0.17",
+  "formatPercent": "17.0%",
+  "chartLabel": "0.17",
+  "histogramLabel": "0.17",
+  "localeString": "0.17"
+ },
+ {
+  "x": "0.08834123049781616",
+  "formatNumber": "0.09",
+  "formatNumber4": "0.0883",
+  "formatPercent": "8.8%",
+  "chartLabel": "0.088",
+  "histogramLabel": "0.088",
+  "localeString": "0.088"
+ },
+ {
+  "x": "-2468",
+  "formatNumber": "-2,468",
+  "formatNumber4": "-2,468",
+  "formatPercent": "-246800.0%",
+  "chartLabel": "-2,468",
+  "histogramLabel": "-2,468",
+  "localeString": "-2,468"
+ },
+ {
+  "x": "49360",
+  "formatNumber": "49,360",
+  "formatNumber4": "49,360",
+  "formatPercent": "4936000.0%",
+  "chartLabel": "49k",
+  "histogramLabel": "49,360",
+  "localeString": "49,360"
+ },
+ {
+  "x": "6295868",
+  "formatNumber": "6,295,868",
+  "formatNumber4": "6,295,868",
+  "formatPercent": "629586800.0%",
+  "chartLabel": "6.3M",
+  "histogramLabel": "6,296,000",
+  "localeString": "6,295,868"
+ },
+ {
+  "x": "23668.676691729324",
+  "formatNumber": "23,668.68",
+  "formatNumber4": "23,668.6767",
+  "formatPercent": "2366867.7%",
+  "chartLabel": "24k",
+  "histogramLabel": "23,670",
+  "localeString": "23,668.677"
+ },
+ {
+  "x": "24680",
+  "formatNumber": "24,680",
+  "formatNumber4": "24,680",
+  "formatPercent": "2468000.0%",
+  "chartLabel": "25k",
+  "histogramLabel": "24,680",
+  "localeString": "24,680"
+ },
+ {
+  "x": "15109.043003820716",
+  "formatNumber": "15,109.04",
+  "formatNumber4": "15,109.043",
+  "formatPercent": "1510904.3%",
+  "chartLabel": "15k",
+  "histogramLabel": "15,110",
+  "localeString": "15,109.043"
+ },
+ {
+  "x": "4.242640687119285",
+  "formatNumber": "4.24",
+  "formatNumber4": "4.2426",
+  "formatPercent": "424.3%",
+  "chartLabel": "4.243",
+  "histogramLabel": "4.243",
+  "localeString": "4.243"
+ },
+ {
+  "x": "14",
+  "formatNumber": "14",
+  "formatNumber4": "14",
+  "formatPercent": "1400.0%",
+  "chartLabel": "14",
+  "histogramLabel": "14",
+  "localeString": "14"
+ },
+ {
+  "x": "11",
+  "formatNumber": "11",
+  "formatNumber4": "11",
+  "formatPercent": "1100.0%",
+  "chartLabel": "11",
+  "histogramLabel": "11",
+  "localeString": "11"
+ },
+ {
+  "x": "16",
+  "formatNumber": "16",
+  "formatNumber4": "16",
+  "formatPercent": "1600.0%",
+  "chartLabel": "16",
+  "histogramLabel": "16",
+  "localeString": "16"
+ },
+ {
+  "x": "220",
+  "formatNumber": "220",
+  "formatNumber4": "220",
+  "formatPercent": "22000.0%",
+  "chartLabel": "220",
+  "histogramLabel": "220",
+  "localeString": "220"
+ },
+ {
+  "x": "4.888888888888889",
+  "formatNumber": "4.89",
+  "formatNumber4": "4.8889",
+  "formatPercent": "488.9%",
+  "chartLabel": "4.889",
+  "histogramLabel": "4.889",
+  "localeString": "4.889"
+ },
+ {
+  "x": "3.248931448269654",
+  "formatNumber": "3.25",
+  "formatNumber4": "3.2489",
+  "formatPercent": "324.9%",
+  "chartLabel": "3.249",
+  "histogramLabel": "3.249",
+  "localeString": "3.249"
+ },
+ {
+  "x": "9007199254740992",
+  "formatNumber": "9,007,199,254,740,992",
+  "formatNumber4": "9,007,199,254,740,992",
+  "formatPercent": "900719925474099200.0%",
+  "chartLabel": "9007199.3B",
+  "histogramLabel": "9,007,000,000,000,000",
+  "localeString": "9,007,199,254,740,992"
+ },
+ {
+  "x": "1e+308",
+  "formatNumber": "100,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000",
+  "formatNumber4": "100,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000",
+  "formatPercent": "Infinity%",
+  "chartLabel": "1e+299B",
+  "histogramLabel": "100,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000",
+  "localeString": "100,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000"
+ },
+ {
+  "x": "3.333333333333333e+307",
+  "formatNumber": "33,333,333,333,333,330,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000",
+  "formatNumber4": "33,333,333,333,333,330,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000",
+  "formatPercent": "Infinity%",
+  "chartLabel": "3.333333333333333e+298B",
+  "histogramLabel": "33,330,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000",
+  "localeString": "33,333,333,333,333,330,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000,000"
+ },
+ {
+  "x": "123456789012345680000",
+  "formatNumber": "123,456,789,012,345,680,000",
+  "formatNumber4": "123,456,789,012,345,680,000",
+  "formatPercent": "1.2345678901234568e+22%",
+  "chartLabel": "123456789012.3B",
+  "histogramLabel": "123,500,000,000,000,000,000",
+  "localeString": "123,456,789,012,345,680,000"
+ },
+ {
+  "x": "-1e-310",
+  "formatNumber": "-0",
+  "formatNumber4": "-0",
+  "formatPercent": "-0.0%",
+  "chartLabel": "-0",
+  "histogramLabel": "-0",
+  "localeString": "-0"
+ },
+ {
+  "x": "0.000001",
+  "formatNumber": "0",
+  "formatNumber4": "0",
+  "formatPercent": "0.0%",
+  "chartLabel": "0",
+  "histogramLabel": "0",
+  "localeString": "0"
+ },
+ {
+  "x": "3.333333333333333e-7",
+  "formatNumber": "0",
+  "formatNumber4": "0",
+  "formatPercent": "0.0%",
+  "chartLabel": "0",
+  "histogramLabel": "0",
+  "localeString": "0"
+ },
+ {
+  "x": "1e-300",
+  "formatNumber": "0",
+  "formatNumber4": "0",
+  "formatPercent": "0.0%",
+  "chartLabel": "0",
+  "histogramLabel": "0",
+  "localeString": "0"
+ },
+ {
+  "x": "5.773502691896258e-7",
+  "formatNumber": "0",
+  "formatNumber4": "0",
+  "formatPercent": "0.0%",
+  "chartLabel": "0",
+  "histogramLabel": "0",
+  "localeString": "0"
+ },
+ {
+  "x": "-5",
+  "formatNumber": "-5",
+  "formatNumber4": "-5",
+  "formatPercent": "-500.0%",
+  "chartLabel": "-5",
+  "histogramLabel": "-5",
+  "localeString": "-5"
+ },
+ {
+  "x": "-7",
+  "formatNumber": "-7",
+  "formatNumber4": "-7",
+  "formatPercent": "-700.0%",
+  "chartLabel": "-7",
+  "histogramLabel": "-7",
+  "localeString": "-7"
+ },
+ {
+  "x": "-1.4",
+  "formatNumber": "-1.4",
+  "formatNumber4": "-1.4",
+  "formatPercent": "-140.0%",
+  "chartLabel": "-1.4",
+  "histogramLabel": "-1.4",
+  "localeString": "-1.4"
+ },
+ {
+  "x": "2.701851217221259",
+  "formatNumber": "2.7",
+  "formatNumber4": "2.7019",
+  "formatPercent": "270.2%",
+  "chartLabel": "2.702",
+  "histogramLabel": "2.702",
+  "localeString": "2.702"
+ },
+ {
+  "x": "65",
+  "formatNumber": "65",
+  "formatNumber4": "65",
+  "formatPercent": "6500.0%",
+  "chartLabel": "65",
+  "histogramLabel": "65",
+  "localeString": "65"
+ },
+ {
+  "x": "16.25",
+  "formatNumber": "16.25",
+  "formatNumber4": "16.25",
+  "formatPercent": "1625.0%",
+  "chartLabel": "16.25",
+  "histogramLabel": "16.25",
+  "localeString": "16.25"
+ },
+ {
+  "x": "11.086778913041726",
+  "formatNumber": "11.09",
+  "formatNumber4": "11.0868",
+  "formatPercent": "1108.7%",
+  "chartLabel": "11.09",
+  "histogramLabel": "11.09",
+  "localeString": "11.087"
+ },
+ {
+  "x": "1990",
+  "formatNumber": "1,990",
+  "formatNumber4": "1,990",
+  "formatPercent": "199000.0%",
+  "chartLabel": "1,990",
+  "histogramLabel": "1,990",
+  "localeString": "1,990"
+ },
+ {
+  "x": "2010",
+  "formatNumber": "2,010",
+  "formatNumber4": "2,010",
+  "formatPercent": "201000.0%",
+  "chartLabel": "2,010",
+  "histogramLabel": "2,010",
+  "localeString": "2,010"
+ },
+ {
+  "x": "8005",
+  "formatNumber": "8,005",
+  "formatNumber4": "8,005",
+  "formatPercent": "800500.0%",
+  "chartLabel": "8,005",
+  "histogramLabel": "8,005",
+  "localeString": "8,005"
+ },
+ {
+  "x": "2001.25",
+  "formatNumber": "2,001.25",
+  "formatNumber4": "2,001.25",
+  "formatPercent": "200125.0%",
+  "chartLabel": "2,001",
+  "histogramLabel": "2,001",
+  "localeString": "2,001.25"
+ },
+ {
+  "x": "2002.5",
+  "formatNumber": "2,002.5",
+  "formatNumber4": "2,002.5",
+  "formatPercent": "200250.0%",
+  "chartLabel": "2,003",
+  "histogramLabel": "2,003",
+  "localeString": "2,002.5"
+ },
+ {
+  "x": "8.539125638299666",
+  "formatNumber": "8.54",
+  "formatNumber4": "8.5391",
+  "formatPercent": "853.9%",
+  "chartLabel": "8.539",
+  "histogramLabel": "8.539",
+  "localeString": "8.539"
+ },
+ {
+  "x": "2.581988897471611",
+  "formatNumber": "2.58",
+  "formatNumber4": "2.582",
+  "formatPercent": "258.2%",
+  "chartLabel": "2.582",
+  "histogramLabel": "2.582",
+  "localeString": "2.582"
+ },
+ {
+  "x": "4.5",
+  "formatNumber": "4.5",
+  "formatNumber4": "4.5",
+  "formatPercent": "450.0%",
+  "chartLabel": "4.5",
+  "histogramLabel": "4.5",
+  "localeString": "4.5"
+ },
+ {
+  "x": "-2.25",
+  "formatNumber": "-2.25",
+  "formatNumber4": "-2.25",
+  "formatPercent": "-225.0%",
+  "chartLabel": "-2.25",
+  "histogramLabel": "-2.25",
+  "localeString": "-2.25"
+ },
+ {
+  "x": "9.85",
+  "formatNumber": "9.85",
+  "formatNumber4": "9.85",
+  "formatPercent": "985.0%",
+  "chartLabel": "9.85",
+  "histogramLabel": "9.85",
+  "localeString": "9.85"
+ },
+ {
+  "x": "1.97",
+  "formatNumber": "1.97",
+  "formatNumber4": "1.97",
+  "formatPercent": "197.0%",
+  "chartLabel": "1.97",
+  "histogramLabel": "1.97",
+  "localeString": "1.97"
+ },
+ {
+  "x": "4.694890840051555",
+  "formatNumber": "4.69",
+  "formatNumber4": "4.6949",
+  "formatPercent": "469.5%",
+  "chartLabel": "4.695",
+  "histogramLabel": "4.695",
+  "localeString": "4.695"
+ },
+ {
+  "x": "999",
+  "formatNumber": "999",
+  "formatNumber4": "999",
+  "formatPercent": "99900.0%",
+  "chartLabel": "999",
+  "histogramLabel": "999",
+  "localeString": "999"
+ },
+ {
+  "x": "12345678",
+  "formatNumber": "12,345,678",
+  "formatNumber4": "12,345,678",
+  "formatPercent": "1234567800.0%",
+  "chartLabel": "12.3M",
+  "histogramLabel": "12,350,000",
+  "localeString": "12,345,678"
+ },
+ {
+  "x": "12348911",
+  "formatNumber": "12,348,911",
+  "formatNumber4": "12,348,911",
+  "formatPercent": "1234891100.0%",
+  "chartLabel": "12.3M",
+  "histogramLabel": "12,350,000",
+  "localeString": "12,348,911"
+ },
+ {
+  "x": "3087227.75",
+  "formatNumber": "3,087,227.75",
+  "formatNumber4": "3,087,227.75",
+  "formatPercent": "308722775.0%",
+  "chartLabel": "3.1M",
+  "histogramLabel": "3,087,000",
+  "localeString": "3,087,227.75"
+ },
+ {
+  "x": "1117",
+  "formatNumber": "1,117",
+  "formatNumber4": "1,117",
+  "formatPercent": "111700.0%",
+  "chartLabel": "1,117",
+  "histogramLabel": "1,117",
+  "localeString": "1,117"
+ },
+ {
+  "x": "6172300.167656591",
+  "formatNumber": "6,172,300.17",
+  "formatNumber4": "6,172,300.1677",
+  "formatPercent": "617230016.8%",
+  "chartLabel": "6.2M",
+  "histogramLabel": "6,172,000",
+  "localeString": "6,172,300.168"
+ },
+ {
+  "x": "-1e-7",
+  "formatNumber": "-0",
+  "formatNumber4": "-0",
+  "formatPercent": "-0.0%",
+  "chartLabel": "-0",
+  "histogramLabel": "-0",
+  "localeString": "-0"
+ },
+ {
+  "x": "1000",
+  "formatNumber": "1,000",
+  "formatNumber4": "1,000",
+  "formatPercent": "100000.0%",
+  "chartLabel": "1,000",
+  "histogramLabel": "1,000",
+  "localeString": "1,000"
+ },
+ {
+  "x": "1100.0249999",
+  "formatNumber": "1,100.02",
+  "formatNumber4": "1,100.025",
+  "formatPercent": "110002.5%",
+  "chartLabel": "1,100",
+  "histogramLabel": "1,100",
+  "localeString": "1,100.025"
+ },
+ {
+  "x": "275.006249975",
+  "formatNumber": "275.01",
+  "formatNumber4": "275.0062",
+  "formatPercent": "27500.6%",
+  "chartLabel": "275",
+  "histogramLabel": "275",
+  "localeString": "275.006"
+ },
+ {
+  "x": "50.012499999999996",
+  "formatNumber": "50.01",
+  "formatNumber4": "50.0125",
+  "formatPercent": "5001.3%",
+  "chartLabel": "50.01",
+  "histogramLabel": "50.01",
+  "localeString": "50.012"
+ },
+ {
+  "x": "485.62202398015654",
+  "formatNumber": "485.62",
+  "formatNumber4": "485.622",
+  "formatPercent": "48562.2%",
+  "chartLabel": "485.6",
+  "histogramLabel": "485.6",
+  "localeString": "485.622"
+ },
+ {
+  "x": "-4",
+  "formatNumber": "-4",
+  "formatNumber4": "-4",
+  "formatPercent": "-400.0%",
+  "chartLabel": "-4",
+  "histogramLabel": "-4",
+  "localeString": "-4"
+ },
+ {
+  "x": "24.5",
+  "formatNumber": "24.5",
+  "formatNumber4": "24.5",
+  "formatPercent": "2450.0%",
+  "chartLabel": "24.5",
+  "histogramLabel": "24.5",
+  "localeString": "24.5"
+ },
+ {
+  "x": "4.9",
+  "formatNumber": "4.9",
+  "formatNumber4": "4.9",
+  "formatPercent": "490.0%",
+  "chartLabel": "4.9",
+  "histogramLabel": "4.9",
+  "localeString": "4.9"
+ },
+ {
+  "x": "12.054044964243332",
+  "formatNumber": "12.05",
+  "formatNumber4": "12.054",
+  "formatPercent": "1205.4%",
+  "chartLabel": "12.05",
+  "histogramLabel": "12.05",
+  "localeString": "12.054"
+ }
+]

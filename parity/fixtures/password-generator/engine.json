@@ -1,0 +1,2814 @@
+{
+ "description": "Whole flow per registry tool: preset + changed options -> values, meter and encodings",
+ "count": 58,
+ "cases": [
+  {
+   "tool": "password-generator",
+   "preset": {
+    "mode": "password"
+   },
+   "user": {},
+   "state": {
+    "mode": "password",
+    "password": {
+     "length": 20,
+     "lower": true,
+     "upper": true,
+     "digits": true,
+     "symbols": true,
+     "avoidAmbiguous": false
+    },
+    "passphrase": {
+     "words": 6,
+     "separator": "-",
+     "capitalize": true,
+     "includeNumber": true
+    },
+    "random": {
+     "length": 32,
+     "alphabet": "alnum",
+     "custom": ""
+    },
+    "secretBytes": 32,
+    "count": 5
+   },
+   "stream": "22f254602fc5bc91d9b7bf3909ccc0a5639ab89cb410a8a2875cf272a7697336026483ba220142cf5bb500b62113615a6d9e67cc07527a2880f7a8f17d182c3eca66cb3780e7f2509da337ed24c7b6639f81f0819d3f7147723e2c16ae77a0088f83f7c487b7ada794a748cf1c842d75ca1745eb40b896ec03e6c9c8fdd6657881528287d6ca4a6bb727991c99b3055bab2fa68d07640c0e2d0014c7562ea26da75469e04e22317960d9adde6392df9cc87f1b5afef4bf8efc959b6e1270cd4a613452c30e9a0ce0afeba3554bf5f9bdba5f597a1ab433efaee1dc530f5f6c91f692a5fa991ced8de2ab7fea298b58987fc4283889ff9002ded039cabcaa46ef47bb91706cd8b60ddf07425311f1fe37c63e876b8ce64c1a95f7222c391e3ad5a06bcfea0cc94b2cdd1f2826c83102fe4251a03903d9439cea03fda874ff39a98732d85c4f39b88b7d1e1e033ca824b4ba2fbd8a123f47a6b21ced47bde742a2c1ac3db1db7ef6fb24668b408d5886ebb75e073d2f80a12955b044d110ba8e50738969d7a39289dc94e57774eccdf93096ec65fdd142e5402b56db4e1458f72626478a7a7aee84e5850787e5638e4b408ec010825ef71470bb96e68b8f5fea4766eb7518f2ea9e0e5355a8be1fc4aa701d4b5625f7136904d859e4abd5346ea715bc043312f6ecd0fd490c739410801ea545b4db5a2c1d159ca335156b50fc77875f9d88f6d1ae5bad6a64e05dba57477a6a59f73c8f61052b775b2b040d54cda58cb1fa0b939a6de19983b32d8f061995ba5530238c0a0208f3d1badeb31701346079d5a48c71614686795bfaaae547081ce92653660275b9130fc987f4c57d55905cc46545b6bf925d799d35f4a2a12dc29bba4e55fded37483d217cd31d994021d8e9811dae47ee7dfee34c13f68bde824f36e45e2d6a550a3f3abf9ef8d014eaec99865a28b83d1b18cf9818435c80966d60c3d802c7c23a07b9abdbab1ea8089fe55c4cffd4e0d353896eb4d45355f7171cd003ed2920468844d6d32c7aa82c8be9008b29e84b5ac0c7ef5da4c2a57f25cfed3ee48347e15e63424cfaae58075adbe4eb2560b4fe40f1",
+   "values": [
+    "<l$wz!=SHAe=n;2e3lm8",
+    "$lz-TFxT^2q*J?00:i=B",
+    "NI<Oe3<.)s+0*N]3K3!6",
+    "jM<[fB7]}jHay0A&M2VE",
+    "oK1m^-z/ld?d+x}3s9G*"
+   ],
+   "entropyBits": 129.51466861932795,
+   "label": "Excellent",
+   "level": 4,
+   "detail": "130 bits of entropy · ~far longer than the age of the universe to brute-force offline",
+   "encodings": null
+  },
+  {
+   "tool": "password-generator",
+   "preset": {
+    "mode": "password"
+   },
+   "user": {
+    "count": 5
+   },
+   "state": {
+    "mode": "password",
+    "password": {
+     "length": 20,
+     "lower": true,
+     "upper": true,
+     "digits": true,
+     "symbols": true,
+     "avoidAmbiguous": false
+    },
+    "passphrase": {
+     "words": 6,
+     "separator": "-",
+     "capitalize": true,
+     "includeNumber": true
+    },
+    "random": {
+     "length": 32,
+     "alphabet": "alnum",
+     "custom": ""
+    },
+    "secretBytes": 32,
+    "count": 5
+   },
+   "stream": "6de40472d7019dbdc475616d2a0a7f9937294075dc2fda473044133a030cff1c5805864ada8267b3cb87250cdbd52c36f6fcb216345a7ccbcc54c2307d25f80bc65ecb7e730e19d55029487642e7cca5d6226596b63f6cd0623c33d91f02cb29afeb36c071df686e57662cd996d66dc7aa4a7299146f9a96268c0acaca1cc65c5d0f0afce87274ed91d09a4c8c2be893dae12c1bf9eb1c722983114b024898d83459b94d157c6da88ba8b0835b84fba9ee2521374e06e6ff88ba99d6523a319b6c708172619713c475b8d4afb1542fa459de8ed211052a67e2e685e9a47bbd20d6c3fc602fdd76b0bf3b91815cd5b3aeee42e69738612bfdfe87d8b21773a597edba7306df6ec954336158f0e6dc5d722ae978c78979bf2c8c40c22a3e3ac2aa5bf776b1e0f8841c5f90280b6934bd06bcf397eb526283933b87335538c4f310602416979423ec7ee93b52b1fb7fc97338c509be0727c4a11ca411896a15d94e37554218cbcf463af26402244b6944d3faafd9eeb509e50f8aa1a9620a2ddcbe8de32d5ddb85c01b7fba08a9818e85fcb3f2780a55b719160013b803d0b77c4e063ca692cc67ee3836b1b982629939922fce02dfc57bd68bf35e662e12edbe69d5237134c5adef404280b8375884d6f52f15cd956cc2d96c437d066717dee1031d4e175fb55d36422794c57078e8e43634633994febd32a449f75695fa39f97c5cba164910bebc9724dd824a3cd63db9297ff1b7908f26cf1212ef43ce73b27b58367d91368ddc96106e56d385e91a026362e5a034291c472c6dae9ebd5a84bb903e97342ab0d5228ed37426ab764cf51b75ac8c78740ecfe06068592c53c4aa52b74771051dec9656bc6c29c2288190302f94401b15aa73fca93a3eefb40e81bf986fdbf9520f5391eb0d54f4686aa0fb7e2d66c6da598f6165a6f9206eca12fd15a0b5f887556bfd648887be354c48f4270247c0a76594b4bb37413b8c435ddea9d08d725c6a6dd711e9b609d2d56f0ebe9f338e9b9c8f74a394ee7e7f5f9e64f0ff0dcee9281c515379d2fdddd875db7704b2cfaa072daf2a9995a398e44393f5e1c2a554f4eaa0b8bb66",
+   "values": [
+    "pSI_Z{lxNz~>4cNSv2P_",
+    "uB{Kg7f{N^wA7dXpQ(XE",
+    "y;EQ)Y0_&!/f^,Crl}r.",
+    ":h*N:53a.Q,4vob,+Sh]",
+    "6kd2QrJ4?(nb@esO=R:R"
+   ],
+   "entropyBits": 129.51466861932795,
+   "label": "Excellent",
+   "level": 4,
+   "detail": "130 bits of entropy · ~far longer than the age of the universe to brute-force offline",
+   "encodings": null
+  },
+  {
+   "tool": "password-generator",
+   "preset": {
+    "mode": "password"
+   },
+   "user": {
+    "count": 1,
+    "length": 6
+   },
+   "state": {
+    "mode": "password",
+    "password": {
+     "length": 6,
+     "lower": true,
+     "upper": true,
+     "digits": true,
+     "symbols": true,
+     "avoidAmbiguous": false
+    },
+    "passphrase": {
+     "words": 6,
+     "separator": "-",
+     "capitalize": true,
+     "includeNumber": true
+    },
+    "random": {
+     "length": 32,
+     "alphabet": "alnum",
+     "custom": ""
+    },
+    "secretBytes": 32,
+    "count": 1
+   },
+   "stream": "55f2cf3808277b0806db54650abbb9bd4012f9cd98bb53e4101c5d20cdb85754665d3efd06b3643c3689cc09",
+   "values": [
+    "I-90pv"
+   ],
+   "entropyBits": 38.85440058579839,
+   "label": "Weak",
+   "level": 0,
+   "detail": "39 bits of entropy · ~25 seconds to brute-force offline",
+   "encodings": null
+  },
+  {
+   "tool": "password-generator",
+   "preset": {
+    "mode": "password"
+   },
+   "user": {
+    "count": 3,
+    "length": 128,
+    "symbols": false
+   },
+   "state": {
+    "mode": "password",
+    "password": {
+     "length": 128,
+     "lower": true,
+     "upper": true,
+     "digits": true,
+     "symbols": false,
+     "avoidAmbiguous": false
+    },
+    "passphrase": {
+     "words": 6,
+     "separator": "-",
+     "capitalize": true,
+     "includeNumber": true
+    },
+    "random": {
+     "length": 32,
+     "alphabet": "alnum",
+     "custom": ""
+    },
+    "secretBytes": 32,
+    "count": 3
+   },
+   "stream": "de9dc3cd07293676d75b863e88f845ab54168f197653c278828f4582ff7e695a902c82ed7d43c68ab975b56558e993150c4091468bd83ff7f1475ac9bd68e730f90ff1885be94d81e7f56e1d0d4ccc09d78ff0e620e06cd6c29bc1ab1e907700b47c37b9d2154b138f2001b142f355d96aa907744f808a2b67dbd951f6be29a7e841938a71dd58323b32a95099e7ffd2b8336ca0c655bf855b1ff569b0d2b7011e0403ae2f8f7dc6d84d00868886144783b77fe05608313fd238b8222d671f1891db802b0650f8f7a5e299b283b8540912245b2104e387cc64a42caf284c16d3ddd1a9491b143c22bac73091deabf9c7653c66377ce32aac70d8a00d0174e7ea5fcecaf3f9a562abdcfd1843dc008f29154e1f68b823d6a0895e94b4f6bfe94aca107b8e823a2f6d6ae72cb3fb4f76351aa1efa169deb9b33eb72557ad158b52e9b30ac8da0ea7d7830d8cc43b15035b6ddf427cc6cf9a578aef08cc6733d25632cb5431168e61d514300f18b1f9224acff43b4433779722465a6a9e985adc8bc9c9648533abda98e7271fdbcef9d977576dfbf4a321bd37deb1919e3fe58f1c19509a0e958cd5c052d018f53088238ad186c111ce735bd96a20b312ac6f33cf6c32857a7c0e558b03fe92003b5b7a7f35ebc55d3bcf65143394a410ae3d5c6a9b4f559681bcb624f80a0f425b5d56b955e201c332cc755767335aaa6a9071b2db95601ab32d84a1bde487170887003af0c3f20d805e0e04113f8f0929949f7af78900383a92b89ee0aa57a07f8e6eef0e972b99afbc06d8f589d0fa651fc15655e0595153a78352d2c73413b0b84900673b8f02feac53fe8e9ef36b83699610bd83d03b9a61a27fe2f2dceb4d9923bbfef0306f86c95f34d8c1be673c6ea254e826f92eb1d951cb72410bef2ff6c70185dae5d9471742d49bffe1560eb0f18bed5a8f2d7878ee0819fc27525ae92179f9809bd55946b765ec05e9e7affc11fe26e3840af8f6a4e75deee37a8cd88777d950e7529c95f710e16b29e0ae88374f6aba55f8a1c0ec875730978131e5c18336ccf807757281d6139d59669dc5bd293da8deb314ba79176da6c92bed8aff8833436d593b57d05ec0ebc1897a800b304d3a1625f26abbff5ee518974a4bc419b56d546bdaf94a249bd288e6a3e29aa4f1ae36db4d499a491d47ad39470fafb6ce2ea43983d58512f7f051a26c9cedd9bb5282db8dd2f3f237017413aea614b2b02800d2312e8e57d005419ac6994be19733b671b432ae2e9afd2d9bdccea3bed759529baecaa13f4aa0ae249e6bbf745c98c074fef60591f58d73a64e6f184d06efe782fbc66b61f8261ebb1816f5dc634a0dd2471168587e76c4bf3154692087e44aaf38e016172de9e197b7385d276392d65faa76c3bcacc6807bf7c09ec9a2adb0527164868df1b9b0e05231cbd88c4a25fb19ca51230584d80b80d76552332d214af301f4109d415a5d45077fe7fdd4a08ac718fc109397337b24429de31006733544a2127f5f59574199b9f625d80f597fd5d28863183b06b13e1ac358ff637ef809d7a7651e8eee897fff6ab67aeebb0a1e5f1c65c2941d93b4780b841c1455cb7641f5dea4a2f466e07f0183d58aefd2d4d0545663e57798775f8f0e719d5e5968ca0b943efabd551699e0eff137d0da82a16f8ee2a4b0e482b117775effac836bedd7095494af3650b52e7f64b7dc96718da0befe50e299a72caad4af485328ffbd7a17849a9f0f44ffecc26ad5073a5ce8f8969049113ea88ce7996926d52fbea98c049c2b29d74a5561592d4196f08cae95e630719a70ee0054635f2e2c9bb55f7b1496c846d7bcde56443a3a812c093a99fb82c6f371e050a036fcea8c28ce4394f41d0b7f1bda7d331efa4bfac4061f9f9468b3f0d6e404fe298a1c95cecbadf8f8346d753396a313f6be77cc4551f188ef07dddb88393d868c747ec51e7bb031b71810ad8715ba591075b01ccfb2c7b26254688fcb6283434c2d3c433e9cacacaaadd66a5ec058a5a3bb3746c6d58168b3b9636bf88d5bdd6bf31a6c7959d4a02328f0604e4649cb5f1d4e0dd5b481df84cdf0b1d4baa19f611bbd96593d4cfdd03b6079b58983a1045f4a339ba001f907a32236b4a744cfd8e9e7fc62aacacca50d7adc58fa6997ebce3cd2f36be6385d7ad2c74649b77a907e5a2aa9b31e84d2a4308c7c6d2ec2e814827a4913a2e58af5a0b9c661e923e4d8e74a65291741fbc42ca5364939badce463e0a375d871175085e46585b6e3b999f598cd8ad6f7eb9c2697370f43b52d31dec0ac1a86b0d2e65a954e8104e39ddb323c8b7f0ae5e6dd3c31a6c3b3ce4a937073fe0b86d4a49f8b393e25a6059dc609bbc885f8dcd80bfef22190814917e22b4256e8a776e29b7b6277460e1a00f573107722cc7d0689d53e00e9e8e6457a88c04a7f53a19d8aaffdd4c1fa7df6dbad5ac7e630a017e6d366d7acdb97d6423ef92cf154e9afb8f26ee0185c5d3298b129755b32b69a9861eea365d29bef343e7826dbeeee52ad6cc4f5a18b0183f567366323adb45fab3fb79fa442f64ec3aa4970d04a18e46ac303b7efac39241d4c56a06e7f690591c00a7218954c9ca880898f3abb71902e1674f1da35438f5707a6f2e498c6ab98e8d89f0fe88d74cf47e1901b4a28eca313e1241a6923fd57757d40da2a0d4b396c6d84b92e753d6d72e516138d58cc1fb612d6ee5bc0a6a702aa13e35c2a0768eb1a5ba276a6b476333c863bb760065bf413286d166551f5263a6d7d71e42e7bd7af29afbfd2762b0d9f1f8ada43edb2d5368c500babb46256957963ed710457a33a792260f7d52891b50420a0a6c2f67d25eff0bb1d5cfde19ce7a486896d20c726dcfb0b6143",
+   "values": [
+    "euqkmu7O3Fqw1ciCZ3UZOg3zaHzHjji6tCPpNZmAtL9kwI8kuvZ3xAq09QT4jnZnv5bwkqTfWwpAFXmEROHrybfcvTD3Fa4a2ujrEZ8lkqYMrRvugQJZ29tcPo6mTowl",
+    "p3Y7yVjD3v2FOYgLJ9YvnkgNvKS4fR35cnqMU3wsZULknaLYDNgscwQ8qi8yXXhYV2Too9oS0xdpmWan2Das0vJZ69Jw7AI58ugfTzU0tvA0EcWsSncew56N07iN72AI",
+    "wvL96F4qHkjwNimuzmLwmDkoCEZ4Qa1aWZUftRbriAk3lmcpqX38pIaZOCr96TgjHZH0vAujMAu4xwvOZ25ncPwottY3fjZEq3TZmTzP8kRQvn3kTruqyFFcOqJ9Hegl"
+   ],
+   "entropyBits": 762.13712772952,
+   "label": "Excellent",
+   "level": 4,
+   "detail": "762 bits of entropy · ~far longer than the age of the universe to brute-force offline",
+   "encodings": null
+  },
+  {
+   "tool": "password-generator",
+   "preset": {
+    "mode": "password"
+   },
+   "user": {
+    "count": 2,
+    "length": 12,
+    "avoidAmbiguous": true
+   },
+   "state": {
+    "mode": "password",
+    "password": {
+     "length": 12,
+     "lower": true,
+     "upper": true,
+     "digits": true,
+     "symbols": true,
+     "avoidAmbiguous": true
+    },
+    "passphrase": {
+     "words": 6,
+     "separator": "-",
+     "capitalize": true,
+     "includeNumber": true
+    },
+    "random": {
+     "length": 32,
+     "alphabet": "alnum",
+     "custom": ""
+    },
+    "secretBytes": 32,
+    "count": 2
+   },
+   "stream": "92160cd448a0a444bad920907bce0c396ff13d6e3454e6f6e001363ab1068e3678ec50dfe7143c8df61f1254b22f040732fa2d0c3d0e8e2574fb3495e1274c9a053228c4865adfe4246f72f53f6766b9c8debf9fe339271135193c6d8af5591b2124d4f82d0738cde609bbd0189dbf66d7375e005b22bf8c002df52a3a44b9669710ae50bcb3dbec70b8831a1460a1ee26def45e66571beb854fa1b8db76d349c116f22e0b84699997f2cdfd69ed026bf1c4e7410e62dc87",
+   "values": [
+    "E6Jc~4K2imxF",
+    "7ka.B8T-%z_q"
+   ],
+   "entropyBits": 76.5004731761631,
+   "label": "Strong",
+   "level": 2,
+   "detail": "77 bits of entropy · ~169 thousand years to brute-force offline",
+   "encodings": null
+  },
+  {
+   "tool": "password-generator",
+   "preset": {
+    "mode": "password"
+   },
+   "user": {
+    "count": 1,
+    "length": 8,
+    "lower": false,
+    "upper": false,
+    "symbols": false
+   },
+   "state": {
+    "mode": "password",
+    "password": {
+     "length": 8,
+     "lower": false,
+     "upper": false,
+     "digits": true,
+     "symbols": false,
+     "avoidAmbiguous": false
+    },
+    "passphrase": {
+     "words": 6,
+     "separator": "-",
+     "capitalize": true,
+     "includeNumber": true
+    },
+    "random": {
+     "length": 32,
+     "alphabet": "alnum",
+     "custom": ""
+    },
+    "secretBytes": 32,
+    "count": 1
+   },
+   "stream": "3544850f6467640af687955298374ed19ec586878884943e24be5a77876a5a23ae31df1636992643ff68b8146a526a806eff6a825e6e611aae2c11c2",
+   "values": [
+    "84912840"
+   ],
+   "entropyBits": 26.575424759098897,
+   "label": "Weak",
+   "level": 0,
+   "detail": "27 bits of entropy · ~instantly to brute-force offline",
+   "encodings": null
+  },
+  {
+   "tool": "password-generator",
+   "preset": {
+    "mode": "password"
+   },
+   "user": {
+    "count": 1,
+    "length": 20,
+    "lower": false,
+    "upper": false,
+    "digits": false,
+    "symbols": false
+   },
+   "state": {
+    "mode": "password",
+    "password": {
+     "length": 20,
+     "lower": false,
+     "upper": false,
+     "digits": false,
+     "symbols": false,
+     "avoidAmbiguous": false
+    },
+    "passphrase": {
+     "words": 6,
+     "separator": "-",
+     "capitalize": true,
+     "includeNumber": true
+    },
+    "random": {
+     "length": 32,
+     "alphabet": "alnum",
+     "custom": ""
+    },
+    "secretBytes": 32,
+    "count": 1
+   },
+   "stream": "927e8d21",
+   "values": [
+    ""
+   ],
+   "entropyBits": 0,
+   "label": "Weak",
+   "level": 0,
+   "detail": "0 bits of entropy · ~instantly to brute-force offline",
+   "encodings": null
+  },
+  {
+   "tool": "password-generator",
+   "preset": {
+    "mode": "password"
+   },
+   "user": {
+    "count": 50,
+    "length": 16
+   },
+   "state": {
+    "mode": "password",
+    "password": {
+     "length": 16,
+     "lower": true,
+     "upper": true,
+     "digits": true,
+     "symbols": true,
+     "avoidAmbiguous": false
+    },
+    "passphrase": {
+     "words": 6,
+     "separator": "-",
+     "capitalize": true,
+     "includeNumber": true
+    },
+    "random": {
+     "length": 32,
+     "alphabet": "alnum",
+     "custom": ""
+    },
+    "secretBytes": 32,
+    "count": 50
+   },
+   "stream": "6a6b2a43010e0d82440fe74ce15f8bde1f7693903cbab4146e0c40d78cb477a87b881fc3de783165e6d4334de9242408cb0b552b59332e384c7555b1dd8f3e8364ecc5ecc5ff05ffbab1cb056ac1e96576f426995dfe305664240e0942aec4d2fb71fff685d7d7a7f9fb4f9adb16b838b90222de50cd69518bd8a22978aeb26e1c93ee4ff5850db9c2edc5b619afdaab31713cfd39a3046828751eb3fc5dd37c970d0b0767c2af111a69f43f3eb7ca89d2d26260920aa5d669064990791e93145dfb475a6370e758ebd32673d25d6353d84d0f40a9bd5a15a9c7786e4b378f8df752ed26a2f1e27e03648331572097863313e183cc0696c17d8ac3cb59a668f91b34a9c2211d360f9c1501dfb0080b8fb11171ccf291243cc75b6c628c17b18e45e1baf729737394c53705a1dc45f4eaed0caee2d35be33d2c52af737146224ed7503bf584c6d82e7262bcf682d2b162b3f48471d4720edd8873d8cdd44b6023e966e49bf096d316dcb9655cbd0f7b043c27d2eb68311d6e41b0af1e010784d9a0418ccfba7d2f1e8b8711a0308e092b78607002c89356e1bf517748f4c2f88949f500927b30ae4d5b526074ffa2ebc1f6f0847b252bfe00b136050215a4dd1fb9c12f210470c4ff3d199439cde63927bbdda96696d4cb1c099efcd91009474e01961403a38239dffb7b1d6c3c510476b57ccc3efa76425fdfac659fad0746be763d171e19f583e8e9d63e42f041dd42b1524b7f84090ec9947a06f6cf3677cccdcd5018ad2fad1748d7e147c99c354f8557394e31175204340ab43152fa697f7af81458c35238fc76e91ce6ad062d442581620b5153572eab4041e7012de008f18cc26a5f7a8812d35cdb9fff32c86e72273b508062244dd9271a722913e3cf6de08300b200ea46aba85fda1f41c52578ce259857668aab73fe8ed8481235a4d77131dcf7253454d0e2b30ef5719b06d0157baec98e56512dcc5dde05ceda8287ec66c1f75a8f9268a983574c9c91bc0cc183acbf2b5f4d84f247804b8eb24d17b697a939f324916898320046e34ef8474e78f029ee1560c89fffb928a4aa6fcfa46cf62834ac7848f353c5f26eae95b3d57c34a808e1260f694c02e720a6a29ea5f6d500399b4cfd19cd51235f3cdd706ec7dddb409b43fa1cc30f44ff31c71f7fb821d05c031ddef3eaabbf7ecc965199cf3f770a46a0c76afc035b6a974714dcc018f9c9bbb684e5f113e04dc156f8aa03351f742a5a7aac2c295f826ae862783b84b3263829cef4db8468c9968c27895b3f894ae684eef914f053c173b0f5782fb4e269590a06cae082c82ff0339067ebb1996387c870f7d29657d5b326c187816f1f2c27165f4cd27bbe96320256d495effa7021bd65431adbbdcc4956b5bf2d006387ef75796d8d652cab57b7d8948ef54fa1a077787ccd1e24d541e27f0caf773cd346b58968d57838c6367c41ae627af8e262f1d0ededeb6cbe48961ce2c951d766acb6dd30a2cc5bb37e383a92e9ebf49b8678b04e03dc82448a3d8e9a8568cdf81d96a1b106b7d6ed944a247131001d46b553461ab90bca5d26c71596148faf1675585acf6bf6ae35bef41ff0e2d6cf2d4f7a696a9bcf164feff2c764f591c869a4a0980569bdacb8ddab212e6c0a33e8bd0dda160ddb2709f3dc0459077dc8ae55dbbb66d1ebf58d6d495190db7a483adef884139da922bc6f7b3f36a872303a05be93da5088a64affddc4efde8a19e8d1b11633b86cfd09b89a315317444b5c2a82ccaffd94e9e579099f6b01c637d0d53be437297762b7817f03421bea23dc6717b78925cb8a83cfde5a4bc335374f99cc95e4ee0a4bef2939754169a1e0bce134bf8a7ea2452c3647422ab7835760217e2c0698c719961b47ca693d8c2270efe0d9117f7dda9867392a1dfef9e799dead9ab3deb34737e86ee413ef33866f0a99082875cc9f4d71339d1a4b74b1d5967c28994b5988aaec966084b149162ddd4a3d5e35588ee1b7d6cff25511b927b2575adc3de358bb81b0cee27ca2e7353420caca0bd4621bf6cc4be58f0b213c5d50c6844f4ed05f2c1cc13b9ea7c5778255a2dd3fdef304107e8558a92b4a3a44223219450a1132627a7d93270806f96f59d9908cf7c4cdc78284c4e6c19b465fd05354360ad9442839f09347e8c6dc0fbcde7894ad7ee90dad0574b15f64f219d6b88fe32466b6be4f7450dd5bf58cf1740522479dd460e26aa6c2566b42f7329aa82f0314056d1da5d21878f01ba9aa221618ccd0a86e23d7cceed217041096fe56d46db0b63a7e2e650d2149b198a3121a2b0118de73c78c0c40cb760a2a9e101b18f0caeeb784cac77f06befe069e06662181808e1cd1d5f0a6c7a1b147223df43ecddcf64d0c51a3c2984503546d46a6063c8d607d17721738711b414d4be4a4844e31f525aa47d72782b6f7c667c4fa25630ad254e117e6de6f47f494eeb9eaf316bf9fc852365790fa75fbb4aa2907b5fcba832019b0a27b06769a678c516660b907a7fcddca9c3524f4a15fcd2482a6936599cdfb360b5eabfcf8bdb7e5e63a05923c5b295721a6603d76767bde99a2d0ed86bd9396bc5e83d9be7e4c56c9d541209ab56441d279af74d6b4a7de55b61c4b7ef71a889c85e259fe470f3eb8baa45edda58e2a578c360192f64007329c820fb1446a60eb63f987a4944de89c14b0449b646902d0a3c6cfa46c6f33e48ab4f2563941da1e0e93288f24d7adb9d2bc8de3044dabd8f129f8740922e6c2913f2ef38265e315b533d9546031ff406168b6c37fb7db5e2bfbd7522202170e121fb18effe4bb8ac94ff85c16636ca8ba9540aebc62cab6ed65011026f1682a597736b6d40a7b80ea98d717c2f17be0645784fbcf9759",
+   "values": [
+    "0:oRBMQ)_LX^~q7i",
+    "M>]#*2{._oq1FV]G",
+    "7RwNrZWx9,H;u^<O",
+    "7ibQkjio+H}o^o3q",
+    "vD5GiM(2NH-)0KVV",
+    "-Jz>b8ld47c8.kU5",
+    "2xTQ12kKIA$jI9<2",
+    "tXcfA{o=KEW*=:L0",
+    "D;Gh,t]_772hs(n<",
+    "MYAw6EE7RN>B/9ak",
+    "$jZ_dvNXk3[yz&nu",
+    "prx$3s=KQd%9IkhT",
+    "g{C4(R4h1x63Lt?s",
+    "Ll@O3v:wws841UWr",
+    "D?JWkg?L8yikhA[4",
+    "0dambuX3y!7-w9Yx",
+    "O-0xPg&=dVF/_Hk9",
+    ">fk7@1j$>{6d*WLn",
+    "q?YrJ)o+pH5b#>JE",
+    "br8,_%Xr[5SsJf>x",
+    "[H3j;a$Dlzm.)K2m",
+    ",F&xs]VN!a3]UR.}",
+    "^[46OR$y!_k@6ogA",
+    "KFmRoA1n{xP]A7-z",
+    "[D?e2@v#%7SEh,cb",
+    "LR6aQB1of><0fC#_",
+    "@@00D)Ys2Eq90)yE",
+    "KzUF+35W78N<5Uxv",
+    "_I6(8mfg8?ONrw~q",
+    "N3g6>?MDU/fkLCeW",
+    "Me*dcSUnM%~2s86q",
+    "k^F<m)v3%*UWId%h",
+    "M&Mg^xVqo8v>m?fB",
+    ":7M^qR.3rQ_BOi%L",
+    ";#F{xV2_QG2]>]!*",
+    "^3Hu;OXrweN{W9<:",
+    "oick+j3!bO1}oQKq",
+    "4Mi)H2(DwK-V%VNV",
+    ".5dzbi28kcL>87-j",
+    "2K8^:1IKTAx22<Qb",
+    "aXEA6{cTWvfL**=o",
+    "?;t_hs<5d2],]H7n",
+    "YkE9A!MEmN/6>9AR",
+    "Xuf5z[Lv&?jynKZ_",
+    "9hxDkNo!$4IQrTps",
+    "R3lTL4x?6hs1$4+{",
+    "wOW@vlUr0<1L]s38",
+    "k8kDh?i?Wy2zL+EG",
+    "ad:xW75umYZyb!3q",
+    "/=PGxHnP6&dk-.F9"
+   ],
+   "entropyBits": 103.61173489546236,
+   "label": "Very strong",
+   "level": 3,
+   "detail": "104 bits of entropy · ~far longer than the age of the universe to brute-force offline",
+   "encodings": null
+  },
+  {
+   "tool": "passphrase-generator",
+   "preset": {
+    "mode": "passphrase"
+   },
+   "user": {},
+   "state": {
+    "mode": "passphrase",
+    "password": {
+     "length": 20,
+     "lower": true,
+     "upper": true,
+     "digits": true,
+     "symbols": true,
+     "avoidAmbiguous": false
+    },
+    "passphrase": {
+     "words": 6,
+     "separator": "-",
+     "capitalize": true,
+     "includeNumber": true
+    },
+    "random": {
+     "length": 32,
+     "alphabet": "alnum",
+     "custom": ""
+    },
+    "secretBytes": 32,
+    "count": 5
+   },
+   "stream": "2a86173069d99ef769e326b3eda7fc35fd4e36827d9b880643ce64ec712144e99e7a8eebdc0b882ddbb220f3be966674f15086c6ce8c4d0704c496f5857b6e9c03ade65e1a6cc471c447faf7ffaad3614d87907d2401c0c04f797d3bec95e5060630dd2bedc499114706b8b13903dcac942994303331c1d6467ad05abc2f66b8fad656e5837f46c9f68c94bcb762250ab16b9bddae4ea0985ec78fc70a8cb09c",
+   "values": [
+    "Canoe-Basil-Cherry-Chili7-Hazel-Bronze",
+    "Forest-Lake-Stream-Nebula-Torch7-Jam",
+    "Nickel-Hatch-Shore-Summit0-Kayak-Sketch",
+    "Blunt-Tango-Hockey-Flame-Walnut6-Dash",
+    "Granite-Pepper-Shell2-Gravity-Crayon-Heart"
+   ],
+   "entropyBits": 65.12907891310894,
+   "label": "Strong",
+   "level": 2,
+   "detail": "65 bits of entropy · ~64 years to brute-force offline",
+   "encodings": null
+  },
+  {
+   "tool": "passphrase-generator",
+   "preset": {
+    "mode": "passphrase"
+   },
+   "user": {
+    "count": 4
+   },
+   "state": {
+    "mode": "passphrase",
+    "password": {
+     "length": 20,
+     "lower": true,
+     "upper": true,
+     "digits": true,
+     "symbols": true,
+     "avoidAmbiguous": false
+    },
+    "passphrase": {
+     "words": 6,
+     "separator": "-",
+     "capitalize": true,
+     "includeNumber": true
+    },
+    "random": {
+     "length": 32,
+     "alphabet": "alnum",
+     "custom": ""
+    },
+    "secretBytes": 32,
+    "count": 4
+   },
+   "stream": "b4c229538f33380d0edaee5003b08e504b88017d5738be23bd94db6efae3455617b646a79d6ae32cab720e3b3339d864e6a80e641081fe8592c96b3d5b093ca0cc5fd36b9418d4d37eabf19696c1e9f50f22b794813518aa7246ba7cec9e9f49289a4572fc0c231d7c20ce01cd71c031a2dbf9934b2171f9791b7f21609f699f",
+   "values": [
+    "Chief-Voice-Sierra-Peacock2-Exact-Spark",
+    "Sky-Music-Ship5-Visa-Bacon-Pedal",
+    "Banana-Pulse-Horse6-Bingo-Brick-Woods",
+    "Crater-Beach-Shadow-Stable-Novel-Plank4"
+   ],
+   "entropyBits": 65.12907891310894,
+   "label": "Strong",
+   "level": 2,
+   "detail": "65 bits of entropy · ~64 years to brute-force offline",
+   "encodings": null
+  },
+  {
+   "tool": "passphrase-generator",
+   "preset": {
+    "mode": "passphrase"
+   },
+   "user": {
+    "count": 1,
+    "words": 3,
+    "separator": " ",
+    "capitalize": false,
+    "includeNumber": false
+   },
+   "state": {
+    "mode": "passphrase",
+    "password": {
+     "length": 20,
+     "lower": true,
+     "upper": true,
+     "digits": true,
+     "symbols": true,
+     "avoidAmbiguous": false
+    },
+    "passphrase": {
+     "words": 3,
+     "separator": " ",
+     "capitalize": false,
+     "includeNumber": false
+    },
+    "random": {
+     "length": 32,
+     "alphabet": "alnum",
+     "custom": ""
+    },
+    "secretBytes": 32,
+    "count": 1
+   },
+   "stream": "8b65e9751d7dc05e18af1897",
+   "values": [
+    "rumba studio boat"
+   ],
+   "entropyBits": 29.611094158750213,
+   "label": "Weak",
+   "level": 0,
+   "detail": "30 bits of entropy · ~instantly to brute-force offline",
+   "encodings": null
+  },
+  {
+   "tool": "passphrase-generator",
+   "preset": {
+    "mode": "passphrase"
+   },
+   "user": {
+    "count": 2,
+    "words": 12,
+    "separator": "",
+    "includeNumber": true
+   },
+   "state": {
+    "mode": "passphrase",
+    "password": {
+     "length": 20,
+     "lower": true,
+     "upper": true,
+     "digits": true,
+     "symbols": true,
+     "avoidAmbiguous": false
+    },
+    "passphrase": {
+     "words": 12,
+     "separator": "",
+     "capitalize": true,
+     "includeNumber": true
+    },
+    "random": {
+     "length": 32,
+     "alphabet": "alnum",
+     "custom": ""
+    },
+    "secretBytes": 32,
+    "count": 2
+   },
+   "stream": "8771ee8bb618809cc12dfaf874283fc33f5335b5e01917030a3d9b119d0addf4f524c65c6414cc58cd57f80f5a3d2ed417281f7d6401e7130c5c4727b3950c556541706ae9bea5286a0c2b135d9df835be9cda4892abb0fb5c69ba5ba45292e6382c3d5ddc6869f5d143610989668fc6",
+   "values": [
+    "GravityOasisBasilJury6RobinNeedleRifleHuskyBossCharmTrailEnjoy",
+    "BeachBuddy5PetalBlissEarthCradlePirateFlashCrestNatureBrushNutmeg"
+   ],
+   "entropyBits": 125.35126723060937,
+   "label": "Very strong",
+   "level": 3,
+   "detail": "125 bits of entropy · ~far longer than the age of the universe to brute-force offline",
+   "encodings": null
+  },
+  {
+   "tool": "passphrase-generator",
+   "preset": {
+    "mode": "passphrase"
+   },
+   "user": {
+    "count": 1,
+    "words": 8,
+    "separator": "_-_",
+    "capitalize": false
+   },
+   "state": {
+    "mode": "passphrase",
+    "password": {
+     "length": 20,
+     "lower": true,
+     "upper": true,
+     "digits": true,
+     "symbols": true,
+     "avoidAmbiguous": false
+    },
+    "passphrase": {
+     "words": 8,
+     "separator": "_-_",
+     "capitalize": false,
+     "includeNumber": true
+    },
+    "random": {
+     "length": 32,
+     "alphabet": "alnum",
+     "custom": ""
+    },
+    "secretBytes": 32,
+    "count": 1
+   },
+   "stream": "e0539e7bd4ec8b97c78f11272662d21e4d5e71d1e442e3f8e4d639cb6645fad4f6f2467c55f8c340",
+   "values": [
+    "tribe_-_video_-_elbow_-_radio_-_final_-_hurdle_-_border7_-_yarn"
+   ],
+   "entropyBits": 85.2848458515546,
+   "label": "Very strong",
+   "level": 3,
+   "detail": "85 bits of entropy · ~75 million years to brute-force offline",
+   "encodings": null
+  },
+  {
+   "tool": "random-string",
+   "preset": {
+    "mode": "random"
+   },
+   "user": {},
+   "state": {
+    "mode": "random",
+    "password": {
+     "length": 20,
+     "lower": true,
+     "upper": true,
+     "digits": true,
+     "symbols": true,
+     "avoidAmbiguous": false
+    },
+    "passphrase": {
+     "words": 6,
+     "separator": "-",
+     "capitalize": true,
+     "includeNumber": true
+    },
+    "random": {
+     "length": 32,
+     "alphabet": "alnum",
+     "custom": ""
+    },
+    "secretBytes": 32,
+    "count": 5
+   },
+   "stream": "a3698075353f8005e5547282b6e280a2a5ee78577042b1fc402d1260f8270654eb6ecc6f8b9575b0b842ed3c79ed2bdbe0a6705059246dcc08e4525c3abad59c081f7baf3b973b3bac062227218694b9b3534f407d6cbc322c369eaffc57f8e8ec17bb52e9dd3acc13db636f1965b1e25503aa5aa75fd061e1e0a9dc7f1aa6eb4b3607b52e9a37106376ae57c60d384a2d21611bfb665dc139481f5fc54ce64bf486029c306682d31a17310a55848ca92e72b7aa294c85430373c49b0ae2a8481f3b048585b357f1e02d1019263fbc7e90f2df4cb4d3829b6b905203852d0960b7c8099dab3eb2dd79095224ec9ce761d890ae866a93af706d7373f031d09c3fd8942c61f0d9aeacf13ec0c1d952fe72da6e6da26ef708272d6de561579d56f3469b07eaa1a42d4aa3d02ee37ca123ed44ec8671505c65f2fa22dd9170cfd5405a148e7fbdcb3de048b0ed273ca5719c29db946d5bfa25fdb80f5724017b4a000015ddb33897826a12a1c2721695fa08bef5d190ebb5e03effe13fe79eab069a755f0d3a252ac872ea41f0a0e60f4e4f769a2c86cafad0cf63173be2259538a7a212c028ca8557780260337c6bca61c7d7962ad30eb7e735bad8168e2e43a465de2d7acc1a2897b41c1a3d9352fd197fd81227416a21f7441af008a6e52d75276e501963e3aeb5ba1a85d3e19baf9441795e1ad087faf779a71cac52c6f6da829c55b3fc5cf1d3e085303eff90b20dd782117bb5d790f0aecad7e0e3da2fe717f818980aae0e9d3ed462d1c70c54a51bd5758120b6cf630d385076435fef5143f8ffdf1eaf102b0faf153d69a93da0dfc1a78f4232945aa335d539459efe37599f40560aff39a2ff13c00539ac46524fb7bc13b65ddcc64bfd5f09f2d83e8e82",
+   "values": [
+    "fZvCrEM4NpmbSP6EQjsVp56K8xZddrvZ",
+    "Hg3wFBtvikihODNUjPYUWUtBjhDaQOP5",
+    "C23rC8NJuThEC284YBkKzNARC6uskXxi",
+    "h3MiwoxtcMERn8Ou84si0eeVc7cnlnBg",
+    "SMJM8ry8kqKU7MUR0JlTT29ELf70xnFm"
+   ],
+   "entropyBits": 190.53428193238,
+   "label": "Excellent",
+   "level": 4,
+   "detail": "191 bits of entropy · ~far longer than the age of the universe to brute-force offline",
+   "encodings": null
+  },
+  {
+   "tool": "random-string",
+   "preset": {
+    "mode": "random"
+   },
+   "user": {
+    "count": 5
+   },
+   "state": {
+    "mode": "random",
+    "password": {
+     "length": 20,
+     "lower": true,
+     "upper": true,
+     "digits": true,
+     "symbols": true,
+     "avoidAmbiguous": false
+    },
+    "passphrase": {
+     "words": 6,
+     "separator": "-",
+     "capitalize": true,
+     "includeNumber": true
+    },
+    "random": {
+     "length": 32,
+     "alphabet": "alnum",
+     "custom": ""
+    },
+    "secretBytes": 32,
+    "count": 5
+   },
+   "stream": "ec95f37ada15f5904ecb46e565e0afaebf01eec7b0490994c5655fcb5c95d633c527a79a46a3764e7ec11b44f584d0136d52322f9be7ed43452340a03176e353e262f83a41158469cd82b9729e8132270364f1138ab05baafd78dcf5f24d2679d69a8c65a165f9588abe3877e0a75a192dedf6e005822509ee2ded658c76ba82a492884ad3528211af145ef5bcd4ac65ad880adf8ff124604a823f6785b9f4ba2829ceb8a4c0f3545698c3e431deba2dfa0cba8166bf037b3afbe06f9090e4b2917a5f7a2a956beba186901741cffb464932a257040d865b14d192bd804ea3387763666785f5beb15c560edea3d4f7c4fc355c10f1124a68452f34fafc62313a1133f2c067f180e6f22aaf2c5d3fe047a69b2d6967cacb5715f42c68a82121bf895799511ab0a36b4156ac5e9054f49ffc4782b0ecc7f4be8fc7332ed11cf9766b5ed3aa2da716492426a16943f0b2f179cf360ad5da6cecc43ae1513bc854da564b0c9d9a66a4ad915d0dbf80ea1c53382f8c48faee5aa62cabf4da8b58a32f3a911fa476ed07ff5239355793c0978c1548fdcd647d846b884cc8d03f97f3458ffa811ec1b6aad8805500edbe9d3c3a85dfe0ef0ecbe1e84bf01b374bd8701d7d3b2c856075c1ca924f4611873f3110f5f243dddcccc41519fcc6818cfcff9547d06f1460f861a6e3985fc362d5f9cb75d53bc3de76233fd7f59e7412c7f9480e7951d5b1eff9c0397c867480241b4b3afc18a0ebd29ce6e7587d98ad3889693377d2ccb65de2e9e57273283533fcc35151bec0a5fdd344a8f89408865bdfc09b8ec8896636f9ac057de26d4ec58ba89408b0b7f46f063e7cb6028521e6f61fed62dad3baa7d97f3119598003404dd2d2a802c9a6b1c3c5cfc640492517cd74",
+   "values": [
+    "WSyFPupwVGWlFP9vQHd2nu3S4XQgDXWC",
+    "8jpANVk3E6ID2IMMnAd5Tiw0jjUhAbXQ",
+    "NPULOtFURA7E0Yfdhzw997yt8kDkEe49",
+    "8g0JrmIJdzMOziPLXAMBXmlctgpelMHk",
+    "aRL6gRVhlWb3bpionCngUc2J7U59AoxH"
+   ],
+   "entropyBits": 190.53428193238,
+   "label": "Excellent",
+   "level": 4,
+   "detail": "191 bits of entropy · ~far longer than the age of the universe to brute-force offline",
+   "encodings": null
+  },
+  {
+   "tool": "random-string",
+   "preset": {
+    "mode": "random"
+   },
+   "user": {
+    "count": 1,
+    "length": 1
+   },
+   "state": {
+    "mode": "random",
+    "password": {
+     "length": 20,
+     "lower": true,
+     "upper": true,
+     "digits": true,
+     "symbols": true,
+     "avoidAmbiguous": false
+    },
+    "passphrase": {
+     "words": 6,
+     "separator": "-",
+     "capitalize": true,
+     "includeNumber": true
+    },
+    "random": {
+     "length": 1,
+     "alphabet": "alnum",
+     "custom": ""
+    },
+    "secretBytes": 32,
+    "count": 1
+   },
+   "stream": "33a71a5b",
+   "values": [
+    "r"
+   ],
+   "entropyBits": 5.954196310386875,
+   "label": "Weak",
+   "level": 0,
+   "detail": "6 bits of entropy · ~instantly to brute-force offline",
+   "encodings": null
+  },
+  {
+   "tool": "random-string",
+   "preset": {
+    "mode": "random"
+   },
+   "user": {
+    "count": 2,
+    "length": 256
+   },
+   "state": {
+    "mode": "random",
+    "password": {
+     "length": 20,
+     "lower": true,
+     "upper": true,
+     "digits": true,
+     "symbols": true,
+     "avoidAmbiguous": false
+    },
+    "passphrase": {
+     "words": 6,
+     "separator": "-",
+     "capitalize": true,
+     "includeNumber": true
+    },
+    "random": {
+     "length": 256,
+     "alphabet": "alnum",
+     "custom": ""
+    },
+    "secretBytes": 32,
+    "count": 2
+   },
+   "stream": "f12779f3399a8e60d6c87edf2164ddd45b014f1b1b4ec3e8c4656fc5c043393cfde82cd5b15b53b9397091eba7fd33ed19562a436ff961d2afd7de7a8716b6258ec5054d34a28d3a8d39c78cfc1966f6fd9fb2d23202304f03adbb5a81404e9039e4220cd5d219e92bbfad065b91c9da4005b1d815cafb14f4e332fa1dc3d0d3cf542ffddceeccb90b9529fa9f88825aa0395d131e6516b273ec6f33ae020c714c12a10bfd13bfc9aa82de6ee733beea21ef7cd4b81da779a57771563904fd829e529d56ac3589117e920561185f8062aa703f356d7da9806d76e2f8fe1d8e33ecfd4d443e8eb54754c8eccf539b883fb530e49ed9ac97f965459426ef05e766b704e2f3e4c74b43b7c399ebc618d0456129154009e10b63c400920a23c09d2efc986855411f9c2070088b4b5c25be8efdd6a5a8f9e93e7d08ddd454b0d12d02a7628b7a262fa5c436d8a6acf9b113cf8ceb030aa3473f6ad8559935f727790d516b8f3595328b8b462b4c1d92d43d92ad5ad9d785d0ac0603a4f5f64439e72b45983756391a5d601fdfb137de4d748a10b55c35ea83d09a40d64ccccac742a4f5964ba514511f9014c036988ac3801a3f6feaee445cd6fe3afa38b2e12d10bb71e3e61b4e2d192edf6f380d8d9d5e6b8fe01a5ec88e69b1d6261501466a85743efe69df3af3346f1f1a57dbd84dcddf0e4edb718b0f774879b6a18c39bda27902cdf75125525bf9e4dedcb310c496122558cabaa5796594488a24eda862c92840638e6e56b49e9c0b9ff8ffbe681c7f11ff6d2ac43e40121cc59e1fbcba8951c9d142133c0c133c1b2e08a3ead7cfad691236d32953800b3e99ec4eb569e5edb9cea64ef044f7c6b93d091b5b00faaacae1b0eb29871f981e6b69b3dae82c3ed3e578d6850d3a1be20d54718919c0ea39a39a0ac82012e72ece1c0cd733b57926be49f4c815465ae664a70ebdd817ba27f326edb185520cf83ff50892d931fb7828ffdd4ee3365687fe20a4aa960a0015939c92562470e55b17322b943c0fef01b3aa8ffbe50d06b3504915ca241a0503af50c6795274f0603ea26554713c034b5636a4d8562e3e73a039dc895bd7766316fa7155d77c846e47a38443dc60a50502ca6b0ed7ab14ed937202d0b9115d560d5d28084058526f89ee88cfdae539e4494fb3b1ee791a609a02857dfebb1c53f0b1900f765812bedc9f89c4642e0dd4f433845c1041bee664e48a465e160b1874931b1daaa33e52d607ffaea5000637cf281acbc1a2c5eeca7f96be03f9417c2c080e076eaf558f292b901e5287d741c1ec1d1b4e5f653122037f3518e8714d5fd63bf4eaa19437ad30b0bea99b7ee9e3731b69c0295fd14452a5c9a8cbfabb7ba437be7bef8e5fd381f50888ff784ef0997797926946c23d03f85993d2e0bace777c11259fd3fe41911ddf22ef59930b9c8a6b558cea5f7e1c9e876bcd1507006f04c04c36e3d12eca0e719b4a090cf2e4ab39ae10360b8b991b8f0801837c765664ac2fdbc74480b9432afcf6783911086ed2cf6e975a5acff38319e29956d2a9d5b08b7860d959d0ab2c52795a83cdaa630b521984e67d1df01e7ca9dd99f165b60b95dfa4636fbeb4d01b12229bd3f5fbdf7c6008d3a0107175f2466413623969101e875df99011477996ed8a3bb6bfa8d8b5e388851be1575f52bde10f907f2e4ff85cd92a78cde7a2462ecc811296f02ca1a54dcfe39ad7e5aad76599b2a78dde0db28b6b44f9b45e521b6ebfa0f66b4171e154b3c86bde0c170505be2c1e56d72f82015c95c0b1d19137f761a4875c295f272c8a34950d62a433ea28e2454b65058a1277efdeee3da90ce7b8c64d3c634c2b7f2e9f7d102f67b82de66e843fb24f0929742d6030a6c4f962afb51b456d2e59da7ae7def4306693ef4c8a63a03459df2ad1aea2404b0a2f286f886ae7595c1da2baa0ace279e69011872f7c7b30b2d0c7ccc029a2a7b182106623da97973d0c6782272fa91b45aacc10b70279ff1d495d5db526a9ad9c550c0956aad2a54185e5f9113a12e441d9b2dbbd238ba348add4fe7d27656d54079f36a6b66fb41c549d9354b284b5e9c5cafab8be49dc01a8d964202d1d89aa863b203df737036dfd38a9aa7294afb75db9e8f05b505be77cadfc195dfa974e8b42c49e5755880fb1080aee3c0058905318d58dd0da72ae8c63488556f2ff91fa08443383c6cafe3ae5750096b9c7d6fd4a432f5e0c0643e14025f62e7b4f3c062d64bbd8073a493cbfa854689734524adc8d1a1aa6d745ea1faaee247472fa904752889cc6b12c3b4d4935932a427e7b01286c3501849c0b9187c3094c47c7ad158966fc178cd50c3a00e58817c65c517af76dfcf801117fa5fa9a1d4354adf4297a827fe24bd49fd0c2e9a3368c07730975b934bf162057446c4b82bfbe182eb744a47e4eb069004cce93261a831edcaf3dc8ead1f8ee6102ac21ef812bb754f3ed3a2fcf897445a59b1d7954e527a9ce2a48896b510de5db671c37769f448e59175dad61073eac5644c9e2a5acf6a16c95c9129cce726c7d68304993f313c1c5d14371c42f9c8d273a39ab8fb4c1ac227d968cb0627ac297ad1ec4acea4717f42667ca88e43b5d7412719284c6d19e999c3a0905989fc461033472f2e42b107f0f4d4fe62da9348500ee22a8922efe21fde48c0f25655beff4fe7d97820a08638564d980a8047235346ef06d7b7392f6777edf9777463874be5ee1a6715022a1ab309818120a6a748bab2db779aeef3581d7cc2d9755a02e352fbfcdaec8125fc8de780a8281546ad2c93e2dd87f79289279916f93c7e4d8aafb036e6d3eda782d22b76419464fa7b879e2ec411165d32918c7aa149890da863167543e9a1bf4",
+   "values": [
+    "hJ2RHpmEZBrJJPNbuQLEhAnBhdd5IpWx9kPh0KDmkjEzFU1JYaEE4XRkeeM9PzHRdEryDFcR8VqCXVKwTke3QLERZNmW3FlArDL2QIuYT6EOTa6NfuFLTmSCsmLkglvvWXmCdtSKw8fKh28WPmr0NVeBDsHZmT22DpMBfiUHcampXvGsWeTaBuJSfj9CTN0oXEHVpLQJdo9wYYPj0LyDL764mqkyEp8olPsQi3J4DnDlngLYtTX9XSJ22tG9anop",
+    "bldBtObh4zBLyQ2GvmcH4azalns8x5fMZvtL3edj7QVRxPYwLqFnN29WRjbm49klzhGwYXVxejala6KS1z4WgWjVXDgp9yM1KRQdKNrv5btA5Ni1yuBduGqrithLS5yBS4y2lWi7AAdFRgjzgk2kT5iEATliiCPzbG2KL3IIKXYMt042cAOPRWCtP9zVA3f3914kLwKbPfsITiXogOoukU3gFhKA3PsMFk4BVrSxD69xBb9sUy6GSJmvzFw7D0es"
+   ],
+   "entropyBits": 1524.27425545904,
+   "label": "Excellent",
+   "level": 4,
+   "detail": "1524 bits of entropy · ~far longer than the age of the universe to brute-force offline",
+   "encodings": null
+  },
+  {
+   "tool": "random-string",
+   "preset": {
+    "mode": "random"
+   },
+   "user": {
+    "count": 1,
+    "length": 4,
+    "alphabet": "digits"
+   },
+   "state": {
+    "mode": "random",
+    "password": {
+     "length": 20,
+     "lower": true,
+     "upper": true,
+     "digits": true,
+     "symbols": true,
+     "avoidAmbiguous": false
+    },
+    "passphrase": {
+     "words": 6,
+     "separator": "-",
+     "capitalize": true,
+     "includeNumber": true
+    },
+    "random": {
+     "length": 4,
+     "alphabet": "digits",
+     "custom": ""
+    },
+    "secretBytes": 32,
+    "count": 1
+   },
+   "stream": "6277e0ae09e24a0afe5069e928256463",
+   "values": [
+    "0926"
+   ],
+   "entropyBits": 13.287712379549449,
+   "label": "Weak",
+   "level": 0,
+   "detail": "13 bits of entropy · ~instantly to brute-force offline",
+   "encodings": null
+  },
+  {
+   "tool": "random-string",
+   "preset": {
+    "mode": "random"
+   },
+   "user": {
+    "count": 3,
+    "length": 24,
+    "alphabet": "base58"
+   },
+   "state": {
+    "mode": "random",
+    "password": {
+     "length": 20,
+     "lower": true,
+     "upper": true,
+     "digits": true,
+     "symbols": true,
+     "avoidAmbiguous": false
+    },
+    "passphrase": {
+     "words": 6,
+     "separator": "-",
+     "capitalize": true,
+     "includeNumber": true
+    },
+    "random": {
+     "length": 24,
+     "alphabet": "base58",
+     "custom": ""
+    },
+    "secretBytes": 32,
+    "count": 3
+   },
+   "stream": "b2b9c1ac95af488a82b7e74d1477c07ea165064e509b49e610727f489bb4ab9d14c1583741ea4a26556adad436c665486c773a2677d82fb19da1f532d859f21bba3e54b40a28cfc2d5232dcc4cabd2f566638e900ebe492dd703b9a368efa3e18cb52b9bdc6cbfa485badaaefbeb0063616792b7212363781265bfb348d794d54fe297871ba3253901b14df6271c912d961b54a1b4fa459f7d572e45e3bbf7b72adcab6b2fbf6c1c7cc6d2207f6b442ad5ff79807a8ac52ac93a2681f0a4d065dbec8f821b5b917fbf83e04b6caf98e5ecd30c92390972ec9c5f4edacd44b1a35c101ecf2cb139c7fea8365f413b7de9882562e0f3181b4156f008182efccab9393b8bb27d82d026070edf48cacdeae7b45910966dd57d6135c4d8ea0095e5a8",
+   "values": [
+    "dcbo4oXW7xQjDEgB9MQ5bMQ3",
+    "osEiLcfT22nnVdnNs4dGz7LV",
+    "QvvmuEogXhwG9gXwCiNqZrpo"
+   ],
+   "entropyBits": 140.59154388306172,
+   "label": "Excellent",
+   "level": 4,
+   "detail": "141 bits of entropy · ~far longer than the age of the universe to brute-force offline",
+   "encodings": null
+  },
+  {
+   "tool": "random-string",
+   "preset": {
+    "mode": "random"
+   },
+   "user": {
+    "count": 1,
+    "length": 40,
+    "alphabet": "lower"
+   },
+   "state": {
+    "mode": "random",
+    "password": {
+     "length": 20,
+     "lower": true,
+     "upper": true,
+     "digits": true,
+     "symbols": true,
+     "avoidAmbiguous": false
+    },
+    "passphrase": {
+     "words": 6,
+     "separator": "-",
+     "capitalize": true,
+     "includeNumber": true
+    },
+    "random": {
+     "length": 40,
+     "alphabet": "lower",
+     "custom": ""
+    },
+    "secretBytes": 32,
+    "count": 1
+   },
+   "stream": "9da879e9b9ad0b7fde04f2bab24f0a249dcad46a9472ba0ab8b11baec54e5c0d7ba134252402a0a834b6856688389bb42cdc829b4067a0d174cd5297a93250fa3cce991a3c8a78ec2fdf748e21664593228544694d49d095b8e88b03090a1b2d513bf9786e25126997b953fe159c88d5d2bdb1392ee25c9d0abfb9990d58591ee57b68698919aae6da84c7aa52cecb0a92a651976a13ff59a87539a5719ac32a",
+   "values": [
+    "bb4griefhae6a66j26djwvan34hb4o0b7bog8wmv"
+   ],
+   "entropyBits": 206.7970000576925,
+   "label": "Excellent",
+   "level": 4,
+   "detail": "207 bits of entropy · ~far longer than the age of the universe to brute-force offline",
+   "encodings": null
+  },
+  {
+   "tool": "random-string",
+   "preset": {
+    "mode": "random"
+   },
+   "user": {
+    "count": 2,
+    "length": 10,
+    "alphabet": "custom",
+    "custom": "ACGT"
+   },
+   "state": {
+    "mode": "random",
+    "password": {
+     "length": 20,
+     "lower": true,
+     "upper": true,
+     "digits": true,
+     "symbols": true,
+     "avoidAmbiguous": false
+    },
+    "passphrase": {
+     "words": 6,
+     "separator": "-",
+     "capitalize": true,
+     "includeNumber": true
+    },
+    "random": {
+     "length": 10,
+     "alphabet": "custom",
+     "custom": "ACGT"
+    },
+    "secretBytes": 32,
+    "count": 2
+   },
+   "stream": "bd9b16eb363d7cd6ec24fc3436e774e93ef9817b695596b1edf5330078a9d8bb7e3c3c8da75b10e401aa360be1a44732beb3a257a0f36c98160aa92b7bb3c099b3482dbc169b9953d4bd04d18ebfdf5b",
+   "values": [
+    "CGAGGCCAGT",
+    "CCGAGTTGAG"
+   ],
+   "entropyBits": 20,
+   "label": "Weak",
+   "level": 0,
+   "detail": "20 bits of entropy · ~instantly to brute-force offline",
+   "encodings": null
+  },
+  {
+   "tool": "random-string",
+   "preset": {
+    "mode": "random"
+   },
+   "user": {
+    "count": 1,
+    "length": 8,
+    "alphabet": "custom",
+    "custom": ""
+   },
+   "state": {
+    "mode": "random",
+    "password": {
+     "length": 20,
+     "lower": true,
+     "upper": true,
+     "digits": true,
+     "symbols": true,
+     "avoidAmbiguous": false
+    },
+    "passphrase": {
+     "words": 6,
+     "separator": "-",
+     "capitalize": true,
+     "includeNumber": true
+    },
+    "random": {
+     "length": 8,
+     "alphabet": "custom",
+     "custom": ""
+    },
+    "secretBytes": 32,
+    "count": 1
+   },
+   "stream": "8b84a448",
+   "values": [
+    ""
+   ],
+   "entropyBits": 0,
+   "label": "Weak",
+   "level": 0,
+   "detail": "0 bits of entropy · ~instantly to brute-force offline",
+   "encodings": null
+  },
+  {
+   "tool": "random-string",
+   "preset": {
+    "mode": "random"
+   },
+   "user": {
+    "count": 1,
+    "length": 8,
+    "alphabet": "custom",
+    "custom": "ab😀"
+   },
+   "state": {
+    "mode": "random",
+    "password": {
+     "length": 20,
+     "lower": true,
+     "upper": true,
+     "digits": true,
+     "symbols": true,
+     "avoidAmbiguous": false
+    },
+    "passphrase": {
+     "words": 6,
+     "separator": "-",
+     "capitalize": true,
+     "includeNumber": true
+    },
+    "random": {
+     "length": 8,
+     "alphabet": "custom",
+     "custom": "ab😀"
+    },
+    "secretBytes": 32,
+    "count": 1
+   },
+   "stream": "540f16c797eb2ce5f9249f6cb0268cecdcf5dc396cfc7695c489d18fdfbc524f",
+   "values": [
+    "a\ude00baaaa\ude00"
+   ],
+   "entropyBits": 12.679700005769249,
+   "label": "Weak",
+   "level": 0,
+   "detail": "13 bits of entropy · ~instantly to brute-force offline",
+   "encodings": null
+  },
+  {
+   "tool": "random-string",
+   "preset": {
+    "mode": "random"
+   },
+   "user": {
+    "count": 1,
+    "length": 64,
+    "alphabet": "hex"
+   },
+   "state": {
+    "mode": "random",
+    "password": {
+     "length": 20,
+     "lower": true,
+     "upper": true,
+     "digits": true,
+     "symbols": true,
+     "avoidAmbiguous": false
+    },
+    "passphrase": {
+     "words": 6,
+     "separator": "-",
+     "capitalize": true,
+     "includeNumber": true
+    },
+    "random": {
+     "length": 64,
+     "alphabet": "hex",
+     "custom": ""
+    },
+    "secretBytes": 32,
+    "count": 1
+   },
+   "stream": "de66fb2264eb28da1a0a78bab432c69ee462204a35258f94efdc3cbb9c6060679b5c492c352fdd1fdbbd88ba25659deb51355adc766821ed59f27d034fbed3d89fee060da5e219e9042ff5c4cc6560484fd9234a31ec1c40e29defb254af9a91077d3362310f782b6e567ec6c0a4cf37e3640b4480e200800339cf6d8d2e080503d2215f6ab57e4713bdc9b74f0795398a49268317c683aae038e821015d06f0956a26c0f0c9f0ad6b65aefec84ac3411278908e17bedf964c2c33ef5669a004101f927bdb3c434e0da19f1e1bd74ff977226a97a4a5cdccfc31b99cb57ea40200703c995489b8d9177a4e78d6a354b22ade9152686050ac2a264f2f76c6d22c",
+   "values": [
+    "e4a445fcb5b5169ff54cf12471e0303d3a3fa70150b827c60bdb74c50476a8a6"
+   ],
+   "entropyBits": 256,
+   "label": "Excellent",
+   "level": 4,
+   "detail": "256 bits of entropy · ~far longer than the age of the universe to brute-force offline",
+   "encodings": null
+  },
+  {
+   "tool": "secret-generator",
+   "preset": {
+    "mode": "secret"
+   },
+   "user": {},
+   "state": {
+    "mode": "secret",
+    "password": {
+     "length": 20,
+     "lower": true,
+     "upper": true,
+     "digits": true,
+     "symbols": true,
+     "avoidAmbiguous": false
+    },
+    "passphrase": {
+     "words": 6,
+     "separator": "-",
+     "capitalize": true,
+     "includeNumber": true
+    },
+    "random": {
+     "length": 32,
+     "alphabet": "alnum",
+     "custom": ""
+    },
+    "secretBytes": 32,
+    "count": 5
+   },
+   "stream": "04962df163374c348e454f8c65f3c00732410c531f9522a997eaab05ca38977ab392b57e7f01dbecb3710e16d8909c9ede066cd06ea8d5033362eeb4b52841547eab33c98fe45818eb05a87e73da59994b14417dbfb3c82de618896267e379034c2b2fd0df2a25066903ada9400dcffbacceb801502dd45cc0e06c1baea092f972ba7f418e2f0d0cfa0ebf1e578c71d83b2bdf18805f7c70dd08b15f3720720c",
+   "values": [
+    "04962df163374c348e454f8c65f3c00732410c531f9522a997eaab05ca38977a",
+    "b392b57e7f01dbecb3710e16d8909c9ede066cd06ea8d5033362eeb4b5284154",
+    "7eab33c98fe45818eb05a87e73da59994b14417dbfb3c82de618896267e37903",
+    "4c2b2fd0df2a25066903ada9400dcffbacceb801502dd45cc0e06c1baea092f9",
+    "72ba7f418e2f0d0cfa0ebf1e578c71d83b2bdf18805f7c70dd08b15f3720720c"
+   ],
+   "entropyBits": 256,
+   "label": "Excellent",
+   "level": 4,
+   "detail": "256 bits of entropy · ~far longer than the age of the universe to brute-force offline",
+   "encodings": [
+    [
+     "Hex",
+     "04962df163374c348e454f8c65f3c00732410c531f9522a997eaab05ca38977a"
+    ],
+    [
+     "Base64",
+     "BJYt8WM3TDSORU+MZfPABzJBDFMflSKpl+qrBco4l3o="
+    ],
+    [
+     "Base64URL",
+     "BJYt8WM3TDSORU-MZfPABzJBDFMflSKpl-qrBco4l3o"
+    ]
+   ]
+  },
+  {
+   "tool": "secret-generator",
+   "preset": {
+    "mode": "secret"
+   },
+   "user": {
+    "count": 3
+   },
+   "state": {
+    "mode": "secret",
+    "password": {
+     "length": 20,
+     "lower": true,
+     "upper": true,
+     "digits": true,
+     "symbols": true,
+     "avoidAmbiguous": false
+    },
+    "passphrase": {
+     "words": 6,
+     "separator": "-",
+     "capitalize": true,
+     "includeNumber": true
+    },
+    "random": {
+     "length": 32,
+     "alphabet": "alnum",
+     "custom": ""
+    },
+    "secretBytes": 32,
+    "count": 3
+   },
+   "stream": "be749d28d7d5e149e7601d87e90b9be86e8a1d738a6fe927c307e59b1a10978f67ca92f0c26558b1ad050a920ffa91b200ce635ac2ddd04d9aee5deefc174393be69c0385df24c813147bfab613a174d596eb12af539aa62fdf96359146a7aea",
+   "values": [
+    "be749d28d7d5e149e7601d87e90b9be86e8a1d738a6fe927c307e59b1a10978f",
+    "67ca92f0c26558b1ad050a920ffa91b200ce635ac2ddd04d9aee5deefc174393",
+    "be69c0385df24c813147bfab613a174d596eb12af539aa62fdf96359146a7aea"
+   ],
+   "entropyBits": 256,
+   "label": "Excellent",
+   "level": 4,
+   "detail": "256 bits of entropy · ~far longer than the age of the universe to brute-force offline",
+   "encodings": [
+    [
+     "Hex",
+     "be749d28d7d5e149e7601d87e90b9be86e8a1d738a6fe927c307e59b1a10978f"
+    ],
+    [
+     "Base64",
+     "vnSdKNfV4UnnYB2H6Qub6G6KHXOKb+knwwflmxoQl48="
+    ],
+    [
+     "Base64URL",
+     "vnSdKNfV4UnnYB2H6Qub6G6KHXOKb-knwwflmxoQl48"
+    ]
+   ]
+  },
+  {
+   "tool": "secret-generator",
+   "preset": {
+    "mode": "secret"
+   },
+   "user": {
+    "count": 1,
+    "secretBytes": 16
+   },
+   "state": {
+    "mode": "secret",
+    "password": {
+     "length": 20,
+     "lower": true,
+     "upper": true,
+     "digits": true,
+     "symbols": true,
+     "avoidAmbiguous": false
+    },
+    "passphrase": {
+     "words": 6,
+     "separator": "-",
+     "capitalize": true,
+     "includeNumber": true
+    },
+    "random": {
+     "length": 32,
+     "alphabet": "alnum",
+     "custom": ""
+    },
+    "secretBytes": 16,
+    "count": 1
+   },
+   "stream": "525da60f7e15d7031f81f558d8ed9438",
+   "values": [
+    "525da60f7e15d7031f81f558d8ed9438"
+   ],
+   "entropyBits": 128,
+   "label": "Excellent",
+   "level": 4,
+   "detail": "128 bits of entropy · ~far longer than the age of the universe to brute-force offline",
+   "encodings": [
+    [
+     "Hex",
+     "525da60f7e15d7031f81f558d8ed9438"
+    ],
+    [
+     "Base64",
+     "Ul2mD34V1wMfgfVY2O2UOA=="
+    ],
+    [
+     "Base64URL",
+     "Ul2mD34V1wMfgfVY2O2UOA"
+    ]
+   ]
+  },
+  {
+   "tool": "secret-generator",
+   "preset": {
+    "mode": "secret"
+   },
+   "user": {
+    "count": 1,
+    "secretBytes": 24
+   },
+   "state": {
+    "mode": "secret",
+    "password": {
+     "length": 20,
+     "lower": true,
+     "upper": true,
+     "digits": true,
+     "symbols": true,
+     "avoidAmbiguous": false
+    },
+    "passphrase": {
+     "words": 6,
+     "separator": "-",
+     "capitalize": true,
+     "includeNumber": true
+    },
+    "random": {
+     "length": 32,
+     "alphabet": "alnum",
+     "custom": ""
+    },
+    "secretBytes": 24,
+    "count": 1
+   },
+   "stream": "e3fa8baf19ebf6184505efc2ea586991f71da09021a27704",
+   "values": [
+    "e3fa8baf19ebf6184505efc2ea586991f71da09021a27704"
+   ],
+   "entropyBits": 192,
+   "label": "Excellent",
+   "level": 4,
+   "detail": "192 bits of entropy · ~far longer than the age of the universe to brute-force offline",
+   "encodings": [
+    [
+     "Hex",
+     "e3fa8baf19ebf6184505efc2ea586991f71da09021a27704"
+    ],
+    [
+     "Base64",
+     "4/qLrxnr9hhFBe/C6lhpkfcdoJAhoncE"
+    ],
+    [
+     "Base64URL",
+     "4_qLrxnr9hhFBe_C6lhpkfcdoJAhoncE"
+    ]
+   ]
+  },
+  {
+   "tool": "secret-generator",
+   "preset": {
+    "mode": "secret"
+   },
+   "user": {
+    "count": 2,
+    "secretBytes": 48
+   },
+   "state": {
+    "mode": "secret",
+    "password": {
+     "length": 20,
+     "lower": true,
+     "upper": true,
+     "digits": true,
+     "symbols": true,
+     "avoidAmbiguous": false
+    },
+    "passphrase": {
+     "words": 6,
+     "separator": "-",
+     "capitalize": true,
+     "includeNumber": true
+    },
+    "random": {
+     "length": 32,
+     "alphabet": "alnum",
+     "custom": ""
+    },
+    "secretBytes": 48,
+    "count": 2
+   },
+   "stream": "51016f45c99e4bbe75ca6241f7835071b536d9615961f3047fc76e506307d26b98e61322a85908ed6f1914e65605d6ef9145ee215e391280250e7f08f57c210d7d328ee35defb43a5bde2ddb25b44549c50eb508df0270785f198e7e022d496a",
+   "values": [
+    "51016f45c99e4bbe75ca6241f7835071b536d9615961f3047fc76e506307d26b98e61322a85908ed6f1914e65605d6ef",
+    "9145ee215e391280250e7f08f57c210d7d328ee35defb43a5bde2ddb25b44549c50eb508df0270785f198e7e022d496a"
+   ],
+   "entropyBits": 384,
+   "label": "Excellent",
+   "level": 4,
+   "detail": "384 bits of entropy · ~far longer than the age of the universe to brute-force offline",
+   "encodings": [
+    [
+     "Hex",
+     "51016f45c99e4bbe75ca6241f7835071b536d9615961f3047fc76e506307d26b98e61322a85908ed6f1914e65605d6ef"
+    ],
+    [
+     "Base64",
+     "UQFvRcmeS751ymJB94NQcbU22WFZYfMEf8duUGMH0muY5hMiqFkI7W8ZFOZWBdbv"
+    ],
+    [
+     "Base64URL",
+     "UQFvRcmeS751ymJB94NQcbU22WFZYfMEf8duUGMH0muY5hMiqFkI7W8ZFOZWBdbv"
+    ]
+   ]
+  },
+  {
+   "tool": "secret-generator",
+   "preset": {
+    "mode": "secret"
+   },
+   "user": {
+    "count": 1,
+    "secretBytes": 64
+   },
+   "state": {
+    "mode": "secret",
+    "password": {
+     "length": 20,
+     "lower": true,
+     "upper": true,
+     "digits": true,
+     "symbols": true,
+     "avoidAmbiguous": false
+    },
+    "passphrase": {
+     "words": 6,
+     "separator": "-",
+     "capitalize": true,
+     "includeNumber": true
+    },
+    "random": {
+     "length": 32,
+     "alphabet": "alnum",
+     "custom": ""
+    },
+    "secretBytes": 64,
+    "count": 1
+   },
+   "stream": "40736d8252fdce6e7ed65d67ac030417a3b1420b16d395c479d95e9de46ec1b74b57067c04969d0e2be6a48c5d9a40aacccec0450ab08cbd6f5b6b56a7709216",
+   "values": [
+    "40736d8252fdce6e7ed65d67ac030417a3b1420b16d395c479d95e9de46ec1b74b57067c04969d0e2be6a48c5d9a40aacccec0450ab08cbd6f5b6b56a7709216"
+   ],
+   "entropyBits": 512,
+   "label": "Excellent",
+   "level": 4,
+   "detail": "512 bits of entropy · ~far longer than the age of the universe to brute-force offline",
+   "encodings": [
+    [
+     "Hex",
+     "40736d8252fdce6e7ed65d67ac030417a3b1420b16d395c479d95e9de46ec1b74b57067c04969d0e2be6a48c5d9a40aacccec0450ab08cbd6f5b6b56a7709216"
+    ],
+    [
+     "Base64",
+     "QHNtglL9zm5+1l1nrAMEF6OxQgsW05XEedleneRuwbdLVwZ8BJadDivmpIxdmkCqzM7ARQqwjL1vW2tWp3CSFg=="
+    ],
+    [
+     "Base64URL",
+     "QHNtglL9zm5-1l1nrAMEF6OxQgsW05XEedleneRuwbdLVwZ8BJadDivmpIxdmkCqzM7ARQqwjL1vW2tWp3CSFg"
+    ]
+   ]
+  },
+  {
+   "tool": "random-hex",
+   "preset": {
+    "mode": "random",
+    "alphabet": "hex"
+   },
+   "user": {},
+   "state": {
+    "mode": "random",
+    "password": {
+     "length": 20,
+     "lower": true,
+     "upper": true,
+     "digits": true,
+     "symbols": true,
+     "avoidAmbiguous": false
+    },
+    "passphrase": {
+     "words": 6,
+     "separator": "-",
+     "capitalize": true,
+     "includeNumber": true
+    },
+    "random": {
+     "length": 32,
+     "alphabet": "hex",
+     "custom": ""
+    },
+    "secretBytes": 32,
+    "count": 5
+   },
+   "stream": "e2f2ae6f5a7b410e61e32bcbb25f5f2eebb1866711654163cc9a849b24b142d7c70ee986d3ff93f55348518426cab6af2c4ee919f2982126beea3a9abf18dc765007fc7506f0a6094ced63c44f5ea925e07118dcc9867021997b3696857d84ae72df388a022d8a5b0b9827b934ba36894b457aeb172f3a44d38f878c751318d8bb1a0f6664758dbd121d92fecc6ae0213395bc815dcacf9dc6d903fb578e08976e9f6bf17e85b84bb7d5acdc7f62c750335f10872880e8da9693e5fbcdea3a26ad132f0bf3a0eee6e639fc60d6b1b51811e9e63e8d21076ef82db9ad8a05c62b5c5f08f3e55a136357b61e0443d46a71e6acf64c7a160c92267106f47b3add424bd5c5d05274cbce11c3144ca391b68b1276252099c45f5fbd632e38c786e331c174dd94381c7c4dc915876be2e111a9c05ef2a6b6197c38c690f7f2b18bb507c52069c223abe050ee2b15b777c49b7513243c181aeba5b36dfee6dccec981a4b42d72add560c0ae9730e9fbeb1d483650a9584030b85aa6b39068a1eab2748ca5d742d56bb5f6e494523d9d37872b497d2b7301ac4abfcbf63bc40b73280a1ce7678b537063f87be02f1bb8a5f439b51a82ece7a00e87f5ee7ecc8dd0ed050f2cafc50ac9fc7dbda49a1659ba9240529ab39c8e821d7fc72c89daea8d078977cb020926531f85430de3711e6a40ea9a2ec811d8cb6251cf0c50eed46c03e27ac74565399630161245e2b02aa725402e64fd0fd84a74a0c63c490f57fcc1cab9e7cd8db0c2f71113b940b7dfe53696d216afec8f61c7da5e17fd9d1281b35924ac92cfe5a554f4616613ed3a5a8536892545c7558274feb48c38cea739d2349b105c913dc5c3130cf5fda2295bf8e6c615a696776f3c34b06ab5e7df4faf9b5f",
+   "values": [
+    "2a12b1c47336c2ef06cf099522b4b735",
+    "b42c3d67ee7f386dd3661d8ac5736a6b",
+    "b21329d71892066153e73ade457b003a",
+    "5b47dc637005a0e0c94aa2cdb3daebcc",
+    "76574acc72956171c56a52c9055b5faf"
+   ],
+   "entropyBits": 128,
+   "label": "Excellent",
+   "level": 4,
+   "detail": "128 bits of entropy · ~far longer than the age of the universe to brute-force offline",
+   "encodings": null
+  },
+  {
+   "tool": "random-hex",
+   "preset": {
+    "mode": "random",
+    "alphabet": "hex"
+   },
+   "user": {
+    "count": 5
+   },
+   "state": {
+    "mode": "random",
+    "password": {
+     "length": 20,
+     "lower": true,
+     "upper": true,
+     "digits": true,
+     "symbols": true,
+     "avoidAmbiguous": false
+    },
+    "passphrase": {
+     "words": 6,
+     "separator": "-",
+     "capitalize": true,
+     "includeNumber": true
+    },
+    "random": {
+     "length": 32,
+     "alphabet": "hex",
+     "custom": ""
+    },
+    "secretBytes": 32,
+    "count": 5
+   },
+   "stream": "b50962d92faa802e50c2a9316662e0db4707519d45e2b0f0ef775741482103d63044aa9b65435e9ec7c2ede0aaedd660008fc3fd366520963776bbc8582119f2e8051e87f3add9abc88f21347dbaf6e02b729c82da336efd0ed2de39c4c48af1a4a1d917940890bf01598d6d5bb0dbc949802e05673cbabad2a1a9a6cac2633ff8c13fc01477f79413c821388cd277fcf03f200c0e4a02e5a54fcee5debbf53406fb03ccc66ebd901580ca797d900924ef0ee13ab0d11d29aefeab2f1840935a584544a881fa6301e3d57efe2a2c17c13f61241395d518b41ca6afb046e72455d2b9e2701777112c6a87d285cd880b8ff28e214a4347ac004063fbdd6a122d35853f64fa1ce7ad62747c372b64dab9a56fc2b3d74bab8b6e21cfe16d5c7ae5ab5bc957347c54a78b51b4597381d7cdcf6dcda114dd9b3a78c3120e88b12f4ef094233999f7bace096e2366e2ef07049a1c27cbc86bd8312c9235a1ec8a6c71b288628cbee40929db1ea93bbeb16abf0f40cbc6599812d469d155ac9825e28ff727216b3c243f841ca0e689da1002532d578b28b7b31712d6f75b0a49d60439395082e5c2299215261f38467517bb84e157c96c5c46f15dae737c7777c2376e822a1014641d2facc3b774bd810cbac985a8811ef68c82d236fbdfd2a9dd17a57fc2612998068d80aeaabcc9dfa96886c2fc263595cf41118c6d14e6445430ff8f30ae655954eadf8494648ada8e66cad295235ce0250eacd284c237bd4822b3a6a2326cbc764ad72d9482ca4de5a7fa2b33c48eecc57132aa1e5c97b98d448278aa619c163ede113f7819d2da75b7d2e28b98582639f65e41ea092f33747bcec32f6aeca91ff84045ce4bd5fe174c54799a46147169c6ec71bbb59d6e773a6995",
+   "values": [
+    "5f0675f8057a0678838dbae4441b972a",
+    "843c0e5e665df0e8813af5c627ad230a",
+    "5c44fb1cbc11dd3147efcb2a84e10815",
+    "7400737609f77632ad7c8cbd26a9cfd4",
+    "044e5548264535edae85b9a4ffe7a9b7"
+   ],
+   "entropyBits": 128,
+   "label": "Excellent",
+   "level": 4,
+   "detail": "128 bits of entropy · ~far longer than the age of the universe to brute-force offline",
+   "encodings": null
+  },
+  {
+   "tool": "random-hex",
+   "preset": {
+    "mode": "random",
+    "alphabet": "hex"
+   },
+   "user": {
+    "count": 1,
+    "length": 1
+   },
+   "state": {
+    "mode": "random",
+    "password": {
+     "length": 20,
+     "lower": true,
+     "upper": true,
+     "digits": true,
+     "symbols": true,
+     "avoidAmbiguous": false
+    },
+    "passphrase": {
+     "words": 6,
+     "separator": "-",
+     "capitalize": true,
+     "includeNumber": true
+    },
+    "random": {
+     "length": 1,
+     "alphabet": "hex",
+     "custom": ""
+    },
+    "secretBytes": 32,
+    "count": 1
+   },
+   "stream": "cae5d4f3",
+   "values": [
+    "a"
+   ],
+   "entropyBits": 4,
+   "label": "Weak",
+   "level": 0,
+   "detail": "4 bits of entropy · ~instantly to brute-force offline",
+   "encodings": null
+  },
+  {
+   "tool": "random-hex",
+   "preset": {
+    "mode": "random",
+    "alphabet": "hex"
+   },
+   "user": {
+    "count": 2,
+    "length": 256
+   },
+   "state": {
+    "mode": "random",
+    "password": {
+     "length": 20,
+     "lower": true,
+     "upper": true,
+     "digits": true,
+     "symbols": true,
+     "avoidAmbiguous": false
+    },
+    "passphrase": {
+     "words": 6,
+     "separator": "-",
+     "capitalize": true,
+     "includeNumber": true
+    },
+    "random": {
+     "length": 256,
+     "alphabet": "hex",
+     "custom": ""
+    },
+    "secretBytes": 32,
+    "count": 2
+   },
+   "stream": "acef6a95853adc7f12bde5253560c313e75d8eacbd84c6fc600650beda4e14cd013ba277304033f7763fdcb6ee8bcb9e9ce738f13f5d57194ccda79c768a7b79b309503a326d63aefacca83d327ef1cd366797e74658e84f513583ccf590d38796cdfccb06488683eb2a8238aae6aec79ad6f6abc152be3b70991b29612cd6213215d569b3df4778966d0c54d539948850742199c743157cb2be626ebd137b8b5950a44df2cea56879b05d615dc9e6c80c06627a86fce7e4ed73c1eb96c28a63cad599111e1ee8cdfa66a054569a436350da1f034fa6ac37bdeb4d49afeabc05d45e3dcb2e6609b51ea6d2a6569515691b5f67f2d5adee96489f857c226c61d286ce3ca81b45e42fdfcea587aa597f6db0c749ecf29f0451b8014d4846dd294b417fc66bd0c2218f6a8b1f0e3309052b77ec51f39362b43806ac8704a1b2c086962840ee0f5577bd491deac7f7292d946fe8e69e2a0688d7648c8e574f71d223875b19abebeb53ed65e70d605b58a899749fe0bc73056ce1febb1a956c4204d856897c8c6a389f2314b05adbcaad1917f76b070f2fd48099077cd62e386e793883219efb419af2a65d8cc5a693b3a6db255eaa662bea61b3706d3cb6258765d820aaa496f68d724badaab6ea62dea3cbcfc0059596e424905b4f0480ec48db6a7bb3461bf898b49ac362002921ab03ded7e9931cc788e229933da620fc111b5d2522658dc8bf7010e14ca9da13cf56db179e15982f0fd75312ad19a76488e12b0b7de92c56a9f480a54eff38f7e8d613640712e93c34def2c9409ac343990e4db8a8a0185b7bed1ab3467c19533f37c65ac88f13b9377c228ad4cc28dbe2629ec81906ad3cada2e5a81fc3d2af5adb4a73efa6c1c6695ac964342cac29fcb995596e57bbcbecaa6dfb60c56bbc5b3ea6753ac828b1fc38f8614de34867833dcc47a1ec1069d0e414239f299af81980bc73ad7f1251fd999f3bb38bbf9fa326cca80eaef704ce65a06bd5f4dc74be53ecd173fe1c7cc2a6d4ab168081076fbf42a7c5d439a7b1d2f40a973c32f8cf1ccc36b05befcbd51ad950d09460a8b811de1f07cd5e8f52905575a86e4271b18b26e72f1408011c621bd3f1c803e7f9f80d0e619856cf8a5e8fe421b753571ca401c4eab5f651bac16b4bad30b07cd5f0df3e6923fe671323e0c5065b256518f0321dccb9d84c988f79d8e9d3dd4dcb80a3b22f442df2d01dfee57df2d3ac4625dfd2019475464eef5ce7f7012b7a8debdca1bf168809e09840347da90261b0bc94f82541beec58b57fa7a2de61c394fea8fa7e87d525fdb7deaca1a2a5f0ab9b72bc00de0f4898c8751b236f7fee14cdbb7fc290a939a688790cf50ce970725a3bdd974d444ae7014a6c41f82f5d8a02d738d8f909f272e110d8bc1427a00f36f48d46b86d07bbdea42250c0cc5ba7812dbcf14d0e5e8cccee51d0666fa9672335b7cf3e26f0c75f61efc0dde3453f60a9223e1d3a12cf43d56a567d3c35067c716bda388b4985dadbc680f2665fb9330052f3de0271cdd11d95b6035cddd9cbc8df81408c87b6282772d2a01d841a5a64e928dd85daed4c2ae7ae337575c5899d362452a2ddba6f2f7ed7c0a84bc81d12efe018d5f011dc3d52abb599c3a9d36be42f1a2152f1c7aa228c56de73509db5ce9cc8d0f995bb1a30b395242c8d870d94fe2cd37b9b96f0cc122dd34e018ebd35aa735ce2d0641d0e765f72a54d33c99c44024d0afe8b834ffbfed71ae4367fd8146e405d8894a13a6dccd74d39f58397ce320e8346b977bbd077eaee3e6e99013ac28eed57c27bde3b1c3f361f0453c949014d3b921a73346b4a6a0313f9915248685aa892648c27fc63181c6a4e92b0eae33b9e2bdf062c4f3dabe928866c9fe40b982d7734bcb6596154aa98157b159471b0cc01c506028fe3b867dc9d4e65684b0d2c9ca83a8dafb0a2e7b1ac7591b0eb98e76835902cd69681ff684c1d5a40d7a3d15df25419fa25bb72e23d2c0712bf992f71064c37d1ecd22bb61d716acd885f3beafa3a7e1d9d6978edfd2d97f7f3b66c892996ad4c1a31e1cf6e8c2e7d93d4ee131e2beb884bbbac950d01f142a71dd3900bcb51a39afceb0bca412f835d5263ae5d53c6ae8098ec7d84ceec29eaed341bfc645704469fc119c2f57a03ef9e97be4cd57f8badc8ebe4d68a9301dc3143ec284424fdb391c81a75a721ade4e7a7bd5e5a4dff73844aec892f76c36bdf96cb075ad523b92e16a23ae70327d710b32a5ce3f8282d37c2210ac231c85356ec2ef584e98ebb1eac52fcd2342e89eefd769ebbaedc9442f1b386228fa8b7aeff79db5a647ec26d4d7dce33d7e34dcb58787f017bf843d87c3ec516cffd67575ed04923d7ecd5a9554f93fc8b18e40c4ddb3ae21fb6e133e6e218ff26467a029de61cfdd809b139bdd0980117d955cb65a36ee547addd4f74f079ecd1222a5e77bd15ae97111405100ef886dd34374d4bc8d03bf9dc5501aa334d6a183cfd2491035002fb316af1732ca3aa5ee8751aa7be0107c3283311f649388e7b3d10f4672353b75cfa230411f2af93cdc9d1ad2f3707f78a62ed5a78fd3e889f65421c7fbe7c0420fe0a16cafcf2da9955c59590273b8e789eb2dfc61dd229886a1f467ae4d4297d534519e7136fc0c877ff1159d81c33ca0e104532508afcdc32f8717998194bb5c1e90238d84bddc6590345da3aaddb9a1fb9b8367d3e137cf63e384e0c66cfc898bb591b1b1bafd1cedbfe320db7280c7c589ce8d3d6a31e7757ef8b21caf1f9665672bcc45ddbf0add02c463b771d331d56eb15c73412912f5c2a5c9dab45a76f424d1595c0426077a2beb0c9d6e3c2f069b383057f17c6c27a85b8b4161de50dc627fc94f61f",
+   "values": [
+    "c5257d0a106ecfc632a2661566baa1012365072d929dc6d6aea60fdf4ee6b5826bfa028610a373616f97fa4f7b5b43ec6a4a7f7831d35b0506d2f6bcb831773c58137f24b6574c938b33a9ab8c8f36499bbc5117793831bf84b41cb777a86b08ff517137ef4741bce755dc8d225c267a19418c73a5c0c8bef9c0dacd8280d72b",
+    "ce1970f522a5b96f215df7249a756debf0234223e90c4bce52e5cafa8dad73be1de69b43287c0ec9fd6a5c275cd717cfa1927f7babe87cd1eebc131bf36cc471a7fb334817da665633821c9c4de1ff4d78bcfe75bdf66d8d75741770db9a81b3e736b7c1dfa8ff0a90868ad789a2c9586aa6ce8b12c8eb9c06351c750023685c"
+   ],
+   "entropyBits": 1024,
+   "label": "Excellent",
+   "level": 4,
+   "detail": "1024 bits of entropy · ~far longer than the age of the universe to brute-force offline",
+   "encodings": null
+  },
+  {
+   "tool": "random-hex",
+   "preset": {
+    "mode": "random",
+    "alphabet": "hex"
+   },
+   "user": {
+    "count": 1,
+    "length": 4,
+    "alphabet": "digits"
+   },
+   "state": {
+    "mode": "random",
+    "password": {
+     "length": 20,
+     "lower": true,
+     "upper": true,
+     "digits": true,
+     "symbols": true,
+     "avoidAmbiguous": false
+    },
+    "passphrase": {
+     "words": 6,
+     "separator": "-",
+     "capitalize": true,
+     "includeNumber": true
+    },
+    "random": {
+     "length": 4,
+     "alphabet": "digits",
+     "custom": ""
+    },
+    "secretBytes": 32,
+    "count": 1
+   },
+   "stream": "2ea2702a65830d3471021d06c5fb26fa",
+   "values": [
+    "2751"
+   ],
+   "entropyBits": 13.287712379549449,
+   "label": "Weak",
+   "level": 0,
+   "detail": "13 bits of entropy · ~instantly to brute-force offline",
+   "encodings": null
+  },
+  {
+   "tool": "random-hex",
+   "preset": {
+    "mode": "random",
+    "alphabet": "hex"
+   },
+   "user": {
+    "count": 3,
+    "length": 24,
+    "alphabet": "base58"
+   },
+   "state": {
+    "mode": "random",
+    "password": {
+     "length": 20,
+     "lower": true,
+     "upper": true,
+     "digits": true,
+     "symbols": true,
+     "avoidAmbiguous": false
+    },
+    "passphrase": {
+     "words": 6,
+     "separator": "-",
+     "capitalize": true,
+     "includeNumber": true
+    },
+    "random": {
+     "length": 24,
+     "alphabet": "base58",
+     "custom": ""
+    },
+    "secretBytes": 32,
+    "count": 3
+   },
+   "stream": "b81d5f19cb3356bfe779ee438391f13b9d18d7842907547d7d881b225c499403b2dc874526300e72268172c544e6b4ce53907fa30ef5c9b92ac8eaacd2fd7664ec96b7a9fd3b27778f5fcdfc926c2c07694de71699df3a52d5b25cc2a98d71e632e59c34d91ee15fbb6e3e191c847dac5e439417b2f34d79657649d35d81353decff44fe5153fb238448f6834846e2580475cc84816e11188eb6ed5e2b71300814c7c9dd6ac8cc227a336194fc5a275e323c9425219c841bb480381de8bc7043f34c8c08c85a0ec2e871786340c99ddeaa25826691baa9e8bdcf97263f2bd2f8ea92437cf0bf5a45821252a8451cb0a1a572d1424d1bfdc5434e8d6a429b4807e21efd423c4d258d1e5ea7615575569ebb4f6e0c4fd32e4a17b77924043898fb",
+   "values": [
+    "FYkzLvJdbs7yUZffo8YbLCtn",
+    "oQ6o53JNVWHywrqx3FZKFLDB",
+    "kdd1TpcvbmyANzGjdyMSU2CK"
+   ],
+   "entropyBits": 140.59154388306172,
+   "label": "Excellent",
+   "level": 4,
+   "detail": "141 bits of entropy · ~far longer than the age of the universe to brute-force offline",
+   "encodings": null
+  },
+  {
+   "tool": "random-hex",
+   "preset": {
+    "mode": "random",
+    "alphabet": "hex"
+   },
+   "user": {
+    "count": 1,
+    "length": 40,
+    "alphabet": "lower"
+   },
+   "state": {
+    "mode": "random",
+    "password": {
+     "length": 20,
+     "lower": true,
+     "upper": true,
+     "digits": true,
+     "symbols": true,
+     "avoidAmbiguous": false
+    },
+    "passphrase": {
+     "words": 6,
+     "separator": "-",
+     "capitalize": true,
+     "includeNumber": true
+    },
+    "random": {
+     "length": 40,
+     "alphabet": "lower",
+     "custom": ""
+    },
+    "secretBytes": 32,
+    "count": 1
+   },
+   "stream": "99c06f0377f5aa881471914defe416d509da343714e25b2d6a4a2ec1c6a685af46faabe9e547171f6421d863e7bf874433185bb7bf037e96df491f031c28ae48e99edf966de1ba93152964fbdff89c6cc784ac09f7b35d4da1c0328dc3d44acd8db5316d369b5ae03535b386e407cd8a7ddddbbf5dd77ac93ee178cd0e2a8bf5d9615fc7a02bdccb44b1a011ca230571b125e0242ab8d435aa2b6cb644b484a1",
+   "values": [
+    "j5qpne0g8vqt5lpu3b3dx9zlv8fu7bso366wvcc2"
+   ],
+   "entropyBits": 206.7970000576925,
+   "label": "Excellent",
+   "level": 4,
+   "detail": "207 bits of entropy · ~far longer than the age of the universe to brute-force offline",
+   "encodings": null
+  },
+  {
+   "tool": "random-hex",
+   "preset": {
+    "mode": "random",
+    "alphabet": "hex"
+   },
+   "user": {
+    "count": 2,
+    "length": 10,
+    "alphabet": "custom",
+    "custom": "ACGT"
+   },
+   "state": {
+    "mode": "random",
+    "password": {
+     "length": 20,
+     "lower": true,
+     "upper": true,
+     "digits": true,
+     "symbols": true,
+     "avoidAmbiguous": false
+    },
+    "passphrase": {
+     "words": 6,
+     "separator": "-",
+     "capitalize": true,
+     "includeNumber": true
+    },
+    "random": {
+     "length": 10,
+     "alphabet": "custom",
+     "custom": "ACGT"
+    },
+    "secretBytes": 32,
+    "count": 2
+   },
+   "stream": "58411929186de748431fa9650b5a2df63828396f229465ca15dcf0bc7105aa1f41b08a4f14aa47eba6b0741cc685e6902740adc4898da35daea92ff55dab06a105bc4100fb87814706fb896a7d27dc3e",
+   "values": [
+    "AATTAGCCCA",
+    "GGTCGCCTGC"
+   ],
+   "entropyBits": 20,
+   "label": "Weak",
+   "level": 0,
+   "detail": "20 bits of entropy · ~instantly to brute-force offline",
+   "encodings": null
+  },
+  {
+   "tool": "random-hex",
+   "preset": {
+    "mode": "random",
+    "alphabet": "hex"
+   },
+   "user": {
+    "count": 1,
+    "length": 8,
+    "alphabet": "custom",
+    "custom": ""
+   },
+   "state": {
+    "mode": "random",
+    "password": {
+     "length": 20,
+     "lower": true,
+     "upper": true,
+     "digits": true,
+     "symbols": true,
+     "avoidAmbiguous": false
+    },
+    "passphrase": {
+     "words": 6,
+     "separator": "-",
+     "capitalize": true,
+     "includeNumber": true
+    },
+    "random": {
+     "length": 8,
+     "alphabet": "custom",
+     "custom": ""
+    },
+    "secretBytes": 32,
+    "count": 1
+   },
+   "stream": "2f3bf506",
+   "values": [
+    ""
+   ],
+   "entropyBits": 0,
+   "label": "Weak",
+   "level": 0,
+   "detail": "0 bits of entropy · ~instantly to brute-force offline",
+   "encodings": null
+  },
+  {
+   "tool": "random-hex",
+   "preset": {
+    "mode": "random",
+    "alphabet": "hex"
+   },
+   "user": {
+    "count": 1,
+    "length": 8,
+    "alphabet": "custom",
+    "custom": "ab😀"
+   },
+   "state": {
+    "mode": "random",
+    "password": {
+     "length": 20,
+     "lower": true,
+     "upper": true,
+     "digits": true,
+     "symbols": true,
+     "avoidAmbiguous": false
+    },
+    "passphrase": {
+     "words": 6,
+     "separator": "-",
+     "capitalize": true,
+     "includeNumber": true
+    },
+    "random": {
+     "length": 8,
+     "alphabet": "custom",
+     "custom": "ab😀"
+    },
+    "secretBytes": 32,
+    "count": 1
+   },
+   "stream": "86313ecffe716ffb73e153b77b12ff84540b99b92f9a82ef5ed206232a604f53",
+   "values": [
+    "\ud83d😀\ude00a\ude00\ud83d\ud83d"
+   ],
+   "entropyBits": 12.679700005769249,
+   "label": "Weak",
+   "level": 0,
+   "detail": "13 bits of entropy · ~instantly to brute-force offline",
+   "encodings": null
+  },
+  {
+   "tool": "random-hex",
+   "preset": {
+    "mode": "random",
+    "alphabet": "hex"
+   },
+   "user": {
+    "count": 1,
+    "length": 64,
+    "alphabet": "hex"
+   },
+   "state": {
+    "mode": "random",
+    "password": {
+     "length": 20,
+     "lower": true,
+     "upper": true,
+     "digits": true,
+     "symbols": true,
+     "avoidAmbiguous": false
+    },
+    "passphrase": {
+     "words": 6,
+     "separator": "-",
+     "capitalize": true,
+     "includeNumber": true
+    },
+    "random": {
+     "length": 64,
+     "alphabet": "hex",
+     "custom": ""
+    },
+    "secretBytes": 32,
+    "count": 1
+   },
+   "stream": "155e57f3970600153882d4c56515cb381f9e435e28d503e5fb55a58f4c30aa84ab32fdad3e2ed12ba97bbae5cad07c73a0ae9fd9f5102d578b89b005c912fe96134715f880b03baaf0ce164964975d86b4c59d45f1b4916b8f074ed1ed10e96102d0fa32ce4a0d0246cb13f59ace07e0524e4c47f2ae579064ba7d74d122ef941d05fe2940790d28db22f72c450e65e5886f5a2977d84ad7f251fff0ab38277e383af0eccf7f6582a7d28760ddaaee1e76cd814a37d642d9926c7351d72be36d6f729d19216f308809a36ad0f61410b31b2d65d4bbcfe4f42e48e5afb4edc4042e9a5629bae478c7a930831e591b239abcd402a66b12180bb567ec4fcc5f159b",
+   "values": [
+    "5785f8bcbe9a05b9300441fd2e6a2241d0b5872b8f7d6727f196bbe4ea99cb5c"
+   ],
+   "entropyBits": 256,
+   "label": "Excellent",
+   "level": 4,
+   "detail": "256 bits of entropy · ~far longer than the age of the universe to brute-force offline",
+   "encodings": null
+  },
+  {
+   "tool": "random-base64",
+   "preset": {
+    "mode": "secret"
+   },
+   "user": {},
+   "state": {
+    "mode": "secret",
+    "password": {
+     "length": 20,
+     "lower": true,
+     "upper": true,
+     "digits": true,
+     "symbols": true,
+     "avoidAmbiguous": false
+    },
+    "passphrase": {
+     "words": 6,
+     "separator": "-",
+     "capitalize": true,
+     "includeNumber": true
+    },
+    "random": {
+     "length": 32,
+     "alphabet": "alnum",
+     "custom": ""
+    },
+    "secretBytes": 32,
+    "count": 5
+   },
+   "stream": "cffdcb88f4ca545c22a3c84f0033f2f463fdb94923b7ef602fff1ff12433cbcda2dae75978cdc0b22c9f9fc55cbcb8dce348ac5391080624c88bf8175266acf72c071f9ab2cbff472d3b654d73c76ad435fe2937b3628c59a8bdb400ce511ac54069a8aa828913a35719cffeff613ea04aa0e18ee749faa32696fbb5df6858cf44c427665101fdeba762ea2853e7458548d010b6ef3b9d99d8bdc3cfddc2b9e3",
+   "values": [
+    "cffdcb88f4ca545c22a3c84f0033f2f463fdb94923b7ef602fff1ff12433cbcd",
+    "a2dae75978cdc0b22c9f9fc55cbcb8dce348ac5391080624c88bf8175266acf7",
+    "2c071f9ab2cbff472d3b654d73c76ad435fe2937b3628c59a8bdb400ce511ac5",
+    "4069a8aa828913a35719cffeff613ea04aa0e18ee749faa32696fbb5df6858cf",
+    "44c427665101fdeba762ea2853e7458548d010b6ef3b9d99d8bdc3cfddc2b9e3"
+   ],
+   "entropyBits": 256,
+   "label": "Excellent",
+   "level": 4,
+   "detail": "256 bits of entropy · ~far longer than the age of the universe to brute-force offline",
+   "encodings": [
+    [
+     "Hex",
+     "cffdcb88f4ca545c22a3c84f0033f2f463fdb94923b7ef602fff1ff12433cbcd"
+    ],
+    [
+     "Base64",
+     "z/3LiPTKVFwio8hPADPy9GP9uUkjt+9gL/8f8SQzy80="
+    ],
+    [
+     "Base64URL",
+     "z_3LiPTKVFwio8hPADPy9GP9uUkjt-9gL_8f8SQzy80"
+    ]
+   ]
+  },
+  {
+   "tool": "random-base64",
+   "preset": {
+    "mode": "secret"
+   },
+   "user": {
+    "count": 3
+   },
+   "state": {
+    "mode": "secret",
+    "password": {
+     "length": 20,
+     "lower": true,
+     "upper": true,
+     "digits": true,
+     "symbols": true,
+     "avoidAmbiguous": false
+    },
+    "passphrase": {
+     "words": 6,
+     "separator": "-",
+     "capitalize": true,
+     "includeNumber": true
+    },
+    "random": {
+     "length": 32,
+     "alphabet": "alnum",
+     "custom": ""
+    },
+    "secretBytes": 32,
+    "count": 3
+   },
+   "stream": "976899f2877036b312b6cbbd85e3a9310921ac7a4c1acef9cbe9c6bafc50400d0c11ee1340a27368b3a5cae6d776e10f6031642bc4005ef335da995fef24bce44b76a5a73c0b7474f0f3697325112d58488043ec1a8e6bd9808974dfae8a72a8",
+   "values": [
+    "976899f2877036b312b6cbbd85e3a9310921ac7a4c1acef9cbe9c6bafc50400d",
+    "0c11ee1340a27368b3a5cae6d776e10f6031642bc4005ef335da995fef24bce4",
+    "4b76a5a73c0b7474f0f3697325112d58488043ec1a8e6bd9808974dfae8a72a8"
+   ],
+   "entropyBits": 256,
+   "label": "Excellent",
+   "level": 4,
+   "detail": "256 bits of entropy · ~far longer than the age of the universe to brute-force offline",
+   "encodings": [
+    [
+     "Hex",
+     "976899f2877036b312b6cbbd85e3a9310921ac7a4c1acef9cbe9c6bafc50400d"
+    ],
+    [
+     "Base64",
+     "l2iZ8odwNrMStsu9heOpMQkhrHpMGs75y+nGuvxQQA0="
+    ],
+    [
+     "Base64URL",
+     "l2iZ8odwNrMStsu9heOpMQkhrHpMGs75y-nGuvxQQA0"
+    ]
+   ]
+  },
+  {
+   "tool": "random-base64",
+   "preset": {
+    "mode": "secret"
+   },
+   "user": {
+    "count": 1,
+    "secretBytes": 16
+   },
+   "state": {
+    "mode": "secret",
+    "password": {
+     "length": 20,
+     "lower": true,
+     "upper": true,
+     "digits": true,
+     "symbols": true,
+     "avoidAmbiguous": false
+    },
+    "passphrase": {
+     "words": 6,
+     "separator": "-",
+     "capitalize": true,
+     "includeNumber": true
+    },
+    "random": {
+     "length": 32,
+     "alphabet": "alnum",
+     "custom": ""
+    },
+    "secretBytes": 16,
+    "count": 1
+   },
+   "stream": "c881ba8d3a9aa2b581bbc57ed06d4399",
+   "values": [
+    "c881ba8d3a9aa2b581bbc57ed06d4399"
+   ],
+   "entropyBits": 128,
+   "label": "Excellent",
+   "level": 4,
+   "detail": "128 bits of entropy · ~far longer than the age of the universe to brute-force offline",
+   "encodings": [
+    [
+     "Hex",
+     "c881ba8d3a9aa2b581bbc57ed06d4399"
+    ],
+    [
+     "Base64",
+     "yIG6jTqaorWBu8V+0G1DmQ=="
+    ],
+    [
+     "Base64URL",
+     "yIG6jTqaorWBu8V-0G1DmQ"
+    ]
+   ]
+  },
+  {
+   "tool": "random-base64",
+   "preset": {
+    "mode": "secret"
+   },
+   "user": {
+    "count": 1,
+    "secretBytes": 24
+   },
+   "state": {
+    "mode": "secret",
+    "password": {
+     "length": 20,
+     "lower": true,
+     "upper": true,
+     "digits": true,
+     "symbols": true,
+     "avoidAmbiguous": false
+    },
+    "passphrase": {
+     "words": 6,
+     "separator": "-",
+     "capitalize": true,
+     "includeNumber": true
+    },
+    "random": {
+     "length": 32,
+     "alphabet": "alnum",
+     "custom": ""
+    },
+    "secretBytes": 24,
+    "count": 1
+   },
+   "stream": "1ebb7d5feeffa158b90b5a7f85a4ae1b437535e4c10872fc",
+   "values": [
+    "1ebb7d5feeffa158b90b5a7f85a4ae1b437535e4c10872fc"
+   ],
+   "entropyBits": 192,
+   "label": "Excellent",
+   "level": 4,
+   "detail": "192 bits of entropy · ~far longer than the age of the universe to brute-force offline",
+   "encodings": [
+    [
+     "Hex",
+     "1ebb7d5feeffa158b90b5a7f85a4ae1b437535e4c10872fc"
+    ],
+    [
+     "Base64",
+     "Hrt9X+7/oVi5C1p/haSuG0N1NeTBCHL8"
+    ],
+    [
+     "Base64URL",
+     "Hrt9X-7_oVi5C1p_haSuG0N1NeTBCHL8"
+    ]
+   ]
+  },
+  {
+   "tool": "random-base64",
+   "preset": {
+    "mode": "secret"
+   },
+   "user": {
+    "count": 2,
+    "secretBytes": 48
+   },
+   "state": {
+    "mode": "secret",
+    "password": {
+     "length": 20,
+     "lower": true,
+     "upper": true,
+     "digits": true,
+     "symbols": true,
+     "avoidAmbiguous": false
+    },
+    "passphrase": {
+     "words": 6,
+     "separator": "-",
+     "capitalize": true,
+     "includeNumber": true
+    },
+    "random": {
+     "length": 32,
+     "alphabet": "alnum",
+     "custom": ""
+    },
+    "secretBytes": 48,
+    "count": 2
+   },
+   "stream": "55783a80cab0a1adc0ee6febd81df6b1e80df08d827d6e3f61cc62c74fb62e8052e4e71fa1adaa2448f25f5448b606ea48d35e4f31731a58c913064a7d640b0554923bdf8cf72169656492a1e109e144f1cbc68c41e764774ecc72ccec6ba55b",
+   "values": [
+    "55783a80cab0a1adc0ee6febd81df6b1e80df08d827d6e3f61cc62c74fb62e8052e4e71fa1adaa2448f25f5448b606ea",
+    "48d35e4f31731a58c913064a7d640b0554923bdf8cf72169656492a1e109e144f1cbc68c41e764774ecc72ccec6ba55b"
+   ],
+   "entropyBits": 384,
+   "label": "Excellent",
+   "level": 4,
+   "detail": "384 bits of entropy · ~far longer than the age of the universe to brute-force offline",
+   "encodings": [
+    [
+     "Hex",
+     "55783a80cab0a1adc0ee6febd81df6b1e80df08d827d6e3f61cc62c74fb62e8052e4e71fa1adaa2448f25f5448b606ea"
+    ],
+    [
+     "Base64",
+     "VXg6gMqwoa3A7m/r2B32segN8I2CfW4/Ycxix0+2LoBS5Ocfoa2qJEjyX1RItgbq"
+    ],
+    [
+     "Base64URL",
+     "VXg6gMqwoa3A7m_r2B32segN8I2CfW4_Ycxix0-2LoBS5Ocfoa2qJEjyX1RItgbq"
+    ]
+   ]
+  },
+  {
+   "tool": "random-base64",
+   "preset": {
+    "mode": "secret"
+   },
+   "user": {
+    "count": 1,
+    "secretBytes": 64
+   },
+   "state": {
+    "mode": "secret",
+    "password": {
+     "length": 20,
+     "lower": true,
+     "upper": true,
+     "digits": true,
+     "symbols": true,
+     "avoidAmbiguous": false
+    },
+    "passphrase": {
+     "words": 6,
+     "separator": "-",
+     "capitalize": true,
+     "includeNumber": true
+    },
+    "random": {
+     "length": 32,
+     "alphabet": "alnum",
+     "custom": ""
+    },
+    "secretBytes": 64,
+    "count": 1
+   },
+   "stream": "ca761c65ccc413e98b36044f41c45176cf3d7e0eae4b6e56f42d0d696d1b1a93d018abb7e7f42cd65d5a0fb7fb3c7d4e7205d751c48885315389fba8c13ee982",
+   "values": [
+    "ca761c65ccc413e98b36044f41c45176cf3d7e0eae4b6e56f42d0d696d1b1a93d018abb7e7f42cd65d5a0fb7fb3c7d4e7205d751c48885315389fba8c13ee982"
+   ],
+   "entropyBits": 512,
+   "label": "Excellent",
+   "level": 4,
+   "detail": "512 bits of entropy · ~far longer than the age of the universe to brute-force offline",
+   "encodings": [
+    [
+     "Hex",
+     "ca761c65ccc413e98b36044f41c45176cf3d7e0eae4b6e56f42d0d696d1b1a93d018abb7e7f42cd65d5a0fb7fb3c7d4e7205d751c48885315389fba8c13ee982"
+    ],
+    [
+     "Base64",
+     "ynYcZczEE+mLNgRPQcRRds89fg6uS25W9C0NaW0bGpPQGKu35/Qs1l1aD7f7PH1OcgXXUcSIhTFTifuowT7pgg=="
+    ],
+    [
+     "Base64URL",
+     "ynYcZczEE-mLNgRPQcRRds89fg6uS25W9C0NaW0bGpPQGKu35_Qs1l1aD7f7PH1OcgXXUcSIhTFTifuowT7pgg"
+    ]
+   ]
+  },
+  {
+   "tool": "pin-generator",
+   "preset": {
+    "mode": "random",
+    "alphabet": "digits"
+   },
+   "user": {},
+   "state": {
+    "mode": "random",
+    "password": {
+     "length": 20,
+     "lower": true,
+     "upper": true,
+     "digits": true,
+     "symbols": true,
+     "avoidAmbiguous": false
+    },
+    "passphrase": {
+     "words": 6,
+     "separator": "-",
+     "capitalize": true,
+     "includeNumber": true
+    },
+    "random": {
+     "length": 32,
+     "alphabet": "digits",
+     "custom": ""
+    },
+    "secretBytes": 32,
+    "count": 5
+   },
+   "stream": "fff048b2491294d5823094a8a63899d95ef74559e8781beddb23aed5a0b99d936c4103a0d4e2d80954d5f1c19ce38c6d37cc4a568cbe21db0e6dfad7693c30aaa296356dadaf2b77acf55eba226c7f62d89a2cd3d51d14b4dde8c34b076a0fb0d3cae9322dd8ca6b23706c76284065fd6198f33bf920fcd8e9f699f55c72a20e8badff5302b28a3bb173bc9e117cfb7122cbc58091676a688c52054b2cfa61e571420319b61cd79030836687e493abf9cefa42a5732d142fd3253a0282dc8534a68e37d3c755d05a639ae56733a00a25c989a9550531f49a5d10f4d0732515b4e90a053e995df280f8d11a1fa29ca4e48aab016f8ea13c46d1cbc3dcab2c72456352c0df158d2ce9295e6a9ceabc1a245a42e4a75e88a2ff3d3040ac1405fe6041965f68654676a6976c6c4a84f8a8f52a66ee6d4443c7bda1d05d606ed9b392fabd164c31a3aef2a0c347029c23e8ff91276463fe216cc6cf4eb0df91e86fca84cf58cd589d2d5afd8db695fca34ef2a824572966bccc636f0292afd82c853f8d3d695db8de7ccd5d9d3e8862f45decb81fb733198e6dbc252fd0773d3ca6d422bd2871b1a6f09a63e783a87a59f90c7559932ca36b95d2a58c2ac90cd7a5255271f084e2c3111588dd86ccd044ac6f8af50c68eee1f739e001b91be849e770f5d9105e417a7edefe9b8b1496ffc4e496ce9d8a535f514872d5e29572d3d519dcecc81f29b1b7315383ed95a18b036d84c2fcf21d0f8bd9156e0494915a74a44bd638c4f3384b690a86dec93bf9be0edfce47075f406ad5e9523fba99d5d2649091fb5ae9ae8d3427688ca787d04452b0175ac3d1ded3c9196ac0c3e157b1ae1c961bcdeff3045042bebfcbc410007bdc6df358842a58446a671d00ea06a7ed",
+   "values": [
+    "57424614686292834522073915381972",
+    "52352320746027304753771351406873",
+    "19746250951868322388389520502896",
+    "50364919679279342404422875846128",
+    "25570535192773910553433301000084"
+   ],
+   "entropyBits": 106.30169903639559,
+   "label": "Very strong",
+   "level": 3,
+   "detail": "106 bits of entropy · ~far longer than the age of the universe to brute-force offline",
+   "encodings": null
+  },
+  {
+   "tool": "pin-generator",
+   "preset": {
+    "mode": "random",
+    "alphabet": "digits"
+   },
+   "user": {
+    "count": 5
+   },
+   "state": {
+    "mode": "random",
+    "password": {
+     "length": 20,
+     "lower": true,
+     "upper": true,
+     "digits": true,
+     "symbols": true,
+     "avoidAmbiguous": false
+    },
+    "passphrase": {
+     "words": 6,
+     "separator": "-",
+     "capitalize": true,
+     "includeNumber": true
+    },
+    "random": {
+     "length": 32,
+     "alphabet": "digits",
+     "custom": ""
+    },
+    "secretBytes": 32,
+    "count": 5
+   },
+   "stream": "7a2a94691596fdf950fa2c70e5a2bd198536062c822e66c154b852a5e2749d3433f3b31e043376e4c75bbe342bb5156ee072fed21cd6a087b65c91b752b7b43722e0e69b89d846a3b2305f47939b65500d33708a9b6590741989d1ccd2d818167bcdbd3c88b66e518470fff5b15b1d57c126905dc6506a62bd5be739469853ed1d3f0c732d2665d8f5fbdd796bffefb2520597b4241642457d61915c7b29056f75f1cf5dcce6d1e57624775fa514eb33d48daab19fe97b5c915c344906aaf26746ac5e25fddea2aed6d8d0ffe1f379e08826070773f03dad043113cdcd62d941f2bcd81bc0f8ae5ff3e323d2f1fcc5b48b818f9c0be43c22727824c3b2ca972a1ae3e19587e3c2b862aedf53bca4ae307f6f47aa2f5781c997aa3440b550a80a092528e53999a77ebdc12b3484a3312e6b98f62741a83d2304644e9a7dca02f706e005bdfbb411b3b75082bfd0db0eaeafce65ea6d6d248d6324a812954dd1e51ded50523f345dacc9056a755cb28c09a61a1fc056339247ff91cbe34d303c0571f24f755397678cdbc052668e9103e93aaf4d6221eca8850d5c35aa4977bb1becd585b178d966bc33d0848e5075b4c3f60564ef0508cbfdffc442850e0e910494a18d76630387706b6d6daf77f73c13e3c7dc469e2dff46f9c7bd551a57bcd934d21f02e0db9de5b75b7ce6980509498fb1e177d5a1ae9e1ae28888b43c90d973b6422ab537734bbf48fe1cb86784b8e31f820bd5d18878d7e4b01d97a086095f84c2d4ad29227d6eec2052d43bc13261109def6fbf869ed2648c546fe738b8ce934b22744f9fa07530bdcbdbc542ddc4a55376b131b2d3e9dd03c1a89ee4669d49a6216fa94186d38b51865876925468fd065c7234d595f052743ca7f20837",
+   "values": [
+    "23657606367522208123915274493232",
+    "95398895328107768183892584557308",
+    "25849979537099614790151935940455",
+    "17588531423209528955187804349146",
+    "51589339330499472473255699560887"
+   ],
+   "entropyBits": 106.30169903639559,
+   "label": "Very strong",
+   "level": 3,
+   "detail": "106 bits of entropy · ~far longer than the age of the universe to brute-force offline",
+   "encodings": null
+  },
+  {
+   "tool": "pin-generator",
+   "preset": {
+    "mode": "random",
+    "alphabet": "digits"
+   },
+   "user": {
+    "count": 1,
+    "length": 1
+   },
+   "state": {
+    "mode": "random",
+    "password": {
+     "length": 20,
+     "lower": true,
+     "upper": true,
+     "digits": true,
+     "symbols": true,
+     "avoidAmbiguous": false
+    },
+    "passphrase": {
+     "words": 6,
+     "separator": "-",
+     "capitalize": true,
+     "includeNumber": true
+    },
+    "random": {
+     "length": 1,
+     "alphabet": "digits",
+     "custom": ""
+    },
+    "secretBytes": 32,
+    "count": 1
+   },
+   "stream": "4e013515",
+   "values": [
+    "8"
+   ],
+   "entropyBits": 3.321928094887362,
+   "label": "Weak",
+   "level": 0,
+   "detail": "3 bits of entropy · ~instantly to brute-force offline",
+   "encodings": null
+  },
+  {
+   "tool": "pin-generator",
+   "preset": {
+    "mode": "random",
+    "alphabet": "digits"
+   },
+   "user": {
+    "count": 2,
+    "length": 256
+   },
+   "state": {
+    "mode": "random",
+    "password": {
+     "length": 20,
+     "lower": true,
+     "upper": true,
+     "digits": true,
+     "symbols": true,
+     "avoidAmbiguous": false
+    },
+    "passphrase": {
+     "words": 6,
+     "separator": "-",
+     "capitalize": true,
+     "includeNumber": true
+    },
+    "random": {
+     "length": 256,
+     "alphabet": "digits",
+     "custom": ""
+    },
+    "secretBytes": 32,
+    "count": 2
+   },
+   "stream": "4b765a3b83c187365ff0c2bbf0f321fe53d2e929cf41e11ee2b21a254247815f40f7084f7e62f77839f48befaa4fe8d56c16cb582a51dab2cfdcafe363e33fa52e1a9de28493b1da69983f728f2dfe481e9e785814ee1e80b13cde209a29070c92fb1b456b87cfc80b823357480fd32ee750f540f598d0ee69d26e87205af8dd27b614fec94f84fd2fc9ccd9f8cdf2e244c2958e2f9896f9471ad919b7202f5274061ab7c6f5fb0d0cc97a8945d0aa5a4dd4ffceaaa87ceaeda92bd24546c75d1b0d785730b6c1d7d2808f4f3ae7532a5d5c36f6768237525227603b17d184411da72e7bb70a29c3d78b85e91b72bdb6dad2bfa4452cfba1895f853974de700a854defeae9bc50206ab78e53c975e2e4ead743561d62e26293f5b94817df8cc6f61614455931fb48282f8c823915393ef86aaafeb12d848c8408e04e2cc79b438cf4e779d5cbb70029a9dc472f10798a0a89e56eeb24b82fb28150501c9aa620a8cbe9bea1b05f4b98584028102330dcbe74c8c5c77c052b5b58ec11f2382d78e9cbc4c3ee72f464b1a2daada2d9ae4a50d937d678755c75640c993523645fb064064ed6a6218f5a3eafd0f7619a849290e8e4ff3eb2f4346e91cbd0d6bbf661a1d393ecfd572d36562031096933cb3020dbe84dc37ee7eaee06958777eeccb1ba1015563ddb7b13cbacfa5039f97d650f0661b360e911b8e3450cb31dff8602d9a468153b6fb394ca1cf52e42391dc51d60e8221702daa0d1b4aa2ea3576c69fdad8421cd9848e15d4c1c776180eb8c830c014144802d4f907f13c70ed5d0a1e8ece0d0cfb12cc5947317b5808dedd8df321c5df22050f0e3059f3851abd449e5366ac137fa210d09d3f0c7b1d8b26f25bb50648bed2347c11af10fe912a4a458b87b9ea9eee769316202f6b0fd3e988349cc31685d095d559f76c9f47667316d8a105398a96ef3006e4715782c6990d69e73d4f3c370f6d5ec7518a9260f1d433e6cddbd638ff460a22b967f5388e4e0f52ed3bc6f9295815735e9459343365586e1f5d88e7a6629ab1a15504b68e3f505a81d16b6ff2241851cc32d64aa7f335208a5a16017fc036155f926e23e95dca1d8a83df0c498fdd420191e286a0032c834876405bb1f965021c067060456f75116be918f187a84c6b73d549b85836e35ab08c1de8eb371ed1307b2adc27605ca2a98ffbdeffdf5390452dd42e57ac2b6730912f5dccf009911b0df18f6093ab43228b95b4b1ac1e32f85e52807ad7fd3d3c6a3bbf5f03cdf559c4c4da67e7b567a1b03ed6ad55acef053b7745d15b0f604e3c9ed51607243d330dfdf5cc0dfb50cf876b76857aa64f459e87102655e83997731b80eda7ed5db9df2b5f54237520d0aad3cdcde0ffb7bc992cfe55c111c9dc5ccea77cb31d5004626a6defcc4fc9f4d5c0c228e58260b810446f550c313984c3bc4b6c22d8f3dfd10d3f456199de8f5c9167360d4798ea266a80a40c03a949d455bf6decc02b128ef46a6f43bc9be6b0374e7069d4845baa8331d2c208ded37c99c9bd59e36fd63acaddc27dc0e443e119fd9d09548359ee70c4b9673ac22036f089c8d0c2231d1cdd59cec724e5bf27de92dd21f0ba9daf896810034c0fdfd6e5ef89d6ec3fca16f20d84243410bbdc27bb9742b8a6df348954972619985b8ac9a6084df15dd1bd83aa57ddaf22f34f743ea01fb2924a2f00756393ac81237eba3cf74d1eb8000a650189a649b331556be6993d42ca57c24adae66d290fbc89b1aedf868d9cbfdf7bb2da3a0d00477721c8407fff62c713a6bea679a3eaa9c97f71f517cc47e2d18acc5fddc2aa1e226a6d08624ef9ba155fd6fcebc3e8ac81712654f7d1f8680b8e83adb5b24615f310883264e7d56d902b4722a0757babd9ea01ee875b89e7d98f19e9da1ead58e0353479ca773984e41f2b7975fdd0d58b645dc511fb388d30e9adf31c080241d3eace448674ff756360c41af7b09968e95c59cdfed94d0b93bd65eae4c2498e7651e618e63a984f0a37c601e61c8bc314e87a2864b4457afd3061c9fc5bc477a5d0bea9a4a189f0aaa80757c9d9287f2a0784f7ac1e03644d0dc55812273f4d738ca983a54617267720212055adaf06adbdb48d971b326af1f589df0a321b0a450eed9a5b2a1a616075828d2a85507fd5faa4e0b6b5ad15ae2f6992aca96c539b079d422f4518154375755abd622d2cf96159792e6159f313a6e14135b5c5ee3b7ca0d2ac425a7fb3fdb4ee63ceb7df66213d771969487e8b39719743485e67059e239b740689289e0afb59d5be6b477a51340eef969efecdd71b5ee814c7ec1bf182d677a91ca4361afce46440ce5c8ccab445fdc577288efcb5a5133831d5f099dd08e7cff0a7bc90c191372cb43fab1833f953e3312c2787d67eeb1d1d774526a9dc2569ee9ce7b184538bb61e685508ed3ed289e1c6e7166b0c01e64606809fc99ecd0181e72ff67440605d522fdc4a6746b0f3fa4f9a86a3197e6149e04dc5ec6575ebda84e5984ff85e1ae239ccf06a7d49e27614d9bd4721f6c6e5768dae489ce18afd60a85a4fbd186a2c76033c85cf5b6a74855547bb4e87f0807a8f15ca28fb3bed21372fb0f0b7e98c37ad94c66fb7d60bc7fa0c685233567bcfd995b1726da57ddd044eec5f7166f115d944c08df4a4b68c553af32f3e092123027ffb7c3186c4b91b1cad7d8be7715d4c8a652d7635616d0598253ef53ec464ba9a669fc7d8c8a6bf1a99baff7f200e9d48ae33f1abb3b0bc3a1091647bddee8fc4711b1473e3cd7c9c800b2f585ffadd9008d451635b7ce33e394851b0eb9709a391d8ecb8b558052cc7b5cc059030e9a9d5aa0b45d3471c6cccc29ada643ee6d2892841c59d627ee6ec610",
+   "values": [
+    "7310772686946499049966148994535655968399622756917804506959578570334721992127892069176720474481787652668182294664596701834757707517641353191590460522947771979759835874341428415135696477929678171790097628095948211811330067875975403943850592882504555490784064",
+    "7172992403897192054441739145039204857838747449506174280001276632256646658138916890985371727004569531055394593724569288844751102589126883084295656001256251939363482311274506748770630567501424495767448763645336011675408001672528519755708792391749325686829702"
+   ],
+   "entropyBits": 850.4135922911647,
+   "label": "Excellent",
+   "level": 4,
+   "detail": "850 bits of entropy · ~far longer than the age of the universe to brute-force offline",
+   "encodings": null
+  },
+  {
+   "tool": "pin-generator",
+   "preset": {
+    "mode": "random",
+    "alphabet": "digits"
+   },
+   "user": {
+    "count": 1,
+    "length": 4,
+    "alphabet": "digits"
+   },
+   "state": {
+    "mode": "random",
+    "password": {
+     "length": 20,
+     "lower": true,
+     "upper": true,
+     "digits": true,
+     "symbols": true,
+     "avoidAmbiguous": false
+    },
+    "passphrase": {
+     "words": 6,
+     "separator": "-",
+     "capitalize": true,
+     "includeNumber": true
+    },
+    "random": {
+     "length": 4,
+     "alphabet": "digits",
+     "custom": ""
+    },
+    "secretBytes": 32,
+    "count": 1
+   },
+   "stream": "39abb40fa08db460f6a3caddaebf6107",
+   "values": [
+    "3224"
+   ],
+   "entropyBits": 13.287712379549449,
+   "label": "Weak",
+   "level": 0,
+   "detail": "13 bits of entropy · ~instantly to brute-force offline",
+   "encodings": null
+  },
+  {
+   "tool": "pin-generator",
+   "preset": {
+    "mode": "random",
+    "alphabet": "digits"
+   },
+   "user": {
+    "count": 3,
+    "length": 24,
+    "alphabet": "base58"
+   },
+   "state": {
+    "mode": "random",
+    "password": {
+     "length": 20,
+     "lower": true,
+     "upper": true,
+     "digits": true,
+     "symbols": true,
+     "avoidAmbiguous": false
+    },
+    "passphrase": {
+     "words": 6,
+     "separator": "-",
+     "capitalize": true,
+     "includeNumber": true
+    },
+    "random": {
+     "length": 24,
+     "alphabet": "base58",
+     "custom": ""
+    },
+    "secretBytes": 32,
+    "count": 3
+   },
+   "stream": "c71bb4124f719770eaa8aac6485ffaa87e6165ba1f7408ef38a791c35cda1cc346405a828ca1ae344f48241db54334c09ee0860ed1f06f6c4b63a11a7cb19bf72001b33e091b3fd9853ab9b351f1ea82ba8359fe227f047b26877df1add366abf2956fcbd0d0e14a5fa7932aadabd120ef9b19492800cc04b2000dccc6d7df16bc688ca1b878b33461e81229516bda6d5cc5688e6d3967552009b2507ce13bc77fb3c840b0eb6717e820fbae4d8930048ff4642e566c557ece209241b87c6b3319a1b2315b3cb98480b57adfc03e2bbd7017459ee19734d3c431d286570cb8c1dfbffce0e4ce0180dda4fed9885191935c0cf9aae305c8e0dd5aeb69c3479b13d8b77245fabe5fbc346ccf29f5b5cd99f361381158f7fd68394a43df84d92b6d",
+   "values": [
+    "QL7FVQK7KygU1W8s1pGpsH1E",
+    "Bf6Ni1Xb9RaEugboY7w6Qm9h",
+    "gAbBBYPLkFzZ1S4cPDTkL9th"
+   ],
+   "entropyBits": 140.59154388306172,
+   "label": "Excellent",
+   "level": 4,
+   "detail": "141 bits of entropy · ~far longer than the age of the universe to brute-force offline",
+   "encodings": null
+  },
+  {
+   "tool": "pin-generator",
+   "preset": {
+    "mode": "random",
+    "alphabet": "digits"
+   },
+   "user": {
+    "count": 1,
+    "length": 40,
+    "alphabet": "lower"
+   },
+   "state": {
+    "mode": "random",
+    "password": {
+     "length": 20,
+     "lower": true,
+     "upper": true,
+     "digits": true,
+     "symbols": true,
+     "avoidAmbiguous": false
+    },
+    "passphrase": {
+     "words": 6,
+     "separator": "-",
+     "capitalize": true,
+     "includeNumber": true
+    },
+    "random": {
+     "length": 40,
+     "alphabet": "lower",
+     "custom": ""
+    },
+    "secretBytes": 32,
+    "count": 1
+   },
+   "stream": "0e9cc1db585c4152571a5fa653a22bef0d13223f57c1b36c3a9c59b4985b5112bc95f5b69d173533fb92c7305dc89e5fbe97259f03cccfb2d4d2a78f5787f6b7cd36ef1ee0995388304f1080d18acdab6fadd8619297032aba2b252408433ec59d7d1e9dc264b60cc3836d77ebbac98e4e16290bc401e6e8b80fe6ae32c0e234285b3c2d96a327130955b572274117fe2b6cfe09ac510412551e7077b7538ab6",
+   "values": [
+    "4mxlvpsmif97ghydj62j14oqz099oimw6o3ddubh"
+   ],
+   "entropyBits": 206.7970000576925,
+   "label": "Excellent",
+   "level": 4,
+   "detail": "207 bits of entropy · ~far longer than the age of the universe to brute-force offline",
+   "encodings": null
+  },
+  {
+   "tool": "pin-generator",
+   "preset": {
+    "mode": "random",
+    "alphabet": "digits"
+   },
+   "user": {
+    "count": 2,
+    "length": 10,
+    "alphabet": "custom",
+    "custom": "ACGT"
+   },
+   "state": {
+    "mode": "random",
+    "password": {
+     "length": 20,
+     "lower": true,
+     "upper": true,
+     "digits": true,
+     "symbols": true,
+     "avoidAmbiguous": false
+    },
+    "passphrase": {
+     "words": 6,
+     "separator": "-",
+     "capitalize": true,
+     "includeNumber": true
+    },
+    "random": {
+     "length": 10,
+     "alphabet": "custom",
+     "custom": "ACGT"
+    },
+    "secretBytes": 32,
+    "count": 2
+   },
+   "stream": "36be7599d59d8cd2c56e2b6fa6a0b69c909da447debb89d3dc7f4445a345b84f2c559bf411a375babe30c7d83b83661075ced1d4fbb5f8095d62bb99cdd54ff265de4d9d86a4f261bbd851a6a20f1672",
+   "values": [
+    "GCCGAGATAC",
+    "GTCTCCCGTG"
+   ],
+   "entropyBits": 20,
+   "label": "Weak",
+   "level": 0,
+   "detail": "20 bits of entropy · ~instantly to brute-force offline",
+   "encodings": null
+  },
+  {
+   "tool": "pin-generator",
+   "preset": {
+    "mode": "random",
+    "alphabet": "digits"
+   },
+   "user": {
+    "count": 1,
+    "length": 8,
+    "alphabet": "custom",
+    "custom": ""
+   },
+   "state": {
+    "mode": "random",
+    "password": {
+     "length": 20,
+     "lower": true,
+     "upper": true,
+     "digits": true,
+     "symbols": true,
+     "avoidAmbiguous": false
+    },
+    "passphrase": {
+     "words": 6,
+     "separator": "-",
+     "capitalize": true,
+     "includeNumber": true
+    },
+    "random": {
+     "length": 8,
+     "alphabet": "custom",
+     "custom": ""
+    },
+    "secretBytes": 32,
+    "count": 1
+   },
+   "stream": "07b85172",
+   "values": [
+    ""
+   ],
+   "entropyBits": 0,
+   "label": "Weak",
+   "level": 0,
+   "detail": "0 bits of entropy · ~instantly to brute-force offline",
+   "encodings": null
+  },
+  {
+   "tool": "pin-generator",
+   "preset": {
+    "mode": "random",
+    "alphabet": "digits"
+   },
+   "user": {
+    "count": 1,
+    "length": 8,
+    "alphabet": "custom",
+    "custom": "ab😀"
+   },
+   "state": {
+    "mode": "random",
+    "password": {
+     "length": 20,
+     "lower": true,
+     "upper": true,
+     "digits": true,
+     "symbols": true,
+     "avoidAmbiguous": false
+    },
+    "passphrase": {
+     "words": 6,
+     "separator": "-",
+     "capitalize": true,
+     "includeNumber": true
+    },
+    "random": {
+     "length": 8,
+     "alphabet": "custom",
+     "custom": "ab😀"
+    },
+    "secretBytes": 32,
+    "count": 1
+   },
+   "stream": "b452c0d5fb7b2ea64aa848d0b532662919b15d49bf2d0d77a02f48825f9c3c1e",
+   "values": [
+    "a\ude00\ud83dbb\ude00a\ude00"
+   ],
+   "entropyBits": 12.679700005769249,
+   "label": "Weak",
+   "level": 0,
+   "detail": "13 bits of entropy · ~instantly to brute-force offline",
+   "encodings": null
+  },
+  {
+   "tool": "pin-generator",
+   "preset": {
+    "mode": "random",
+    "alphabet": "digits"
+   },
+   "user": {
+    "count": 1,
+    "length": 64,
+    "alphabet": "hex"
+   },
+   "state": {
+    "mode": "random",
+    "password": {
+     "length": 20,
+     "lower": true,
+     "upper": true,
+     "digits": true,
+     "symbols": true,
+     "avoidAmbiguous": false
+    },
+    "passphrase": {
+     "words": 6,
+     "separator": "-",
+     "capitalize": true,
+     "includeNumber": true
+    },
+    "random": {
+     "length": 64,
+     "alphabet": "hex",
+     "custom": ""
+    },
+    "secretBytes": 32,
+    "count": 1
+   },
+   "stream": "81a0e097df3e2b6c1b57725b5bef5dc305d3bee6385978ccc4391f7f154fdd7972e018098540c17e662845ffd539cc97dd460ecf24d6c04c1c9875007d7f9d2beff9962fa47618f7e52ea87ac5c3723fd1e0bc574a8ae0aa8721f34ec00f4d2f3a118893e4ac4f0543d2d68dc330b018878ef7d3ad12c3561835c10aeed524583c852c328907fc3174cab7498802e69b4218114d81b9a2fbe9f3801ba86766798363a8a394c2f6925105bcdad54ccec015d601d0e9cfe3e5fc81a07f26b5702aa89d7abea3a9579bd9db7ce4fd4fcdbc19ace86265cd560e3d4476abf831b996dbfc1a57ff743854045498efcce2c2fa9692a259b1341698e0fc302917d045bf",
+   "values": [
+    "1fbb58452565d4cdf4551a70a4337d8ec9482198341559c6839d95d8bf4c6107"
+   ],
+   "entropyBits": 256,
+   "label": "Excellent",
+   "level": 4,
+   "detail": "256 bits of entropy · ~far longer than the age of the universe to brute-force offline",
+   "encodings": null
+  }
+ ]
+}

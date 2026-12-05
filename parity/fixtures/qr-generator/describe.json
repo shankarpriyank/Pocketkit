@@ -1,0 +1,116 @@
+{
+ "note": "describePayload(text) from the site's chunk.",
+ "count": 22,
+ "cases": [
+  {
+   "text": "HTTPS://X",
+   "label": "Link",
+   "kind": "url"
+  },
+  {
+   "text": "http:/x",
+   "label": "Text",
+   "kind": "text"
+  },
+  {
+   "text": "http://",
+   "label": "Link",
+   "kind": "url"
+  },
+  {
+   "text": "Mailto:a",
+   "label": "Email",
+   "kind": "email"
+  },
+  {
+   "text": "TEL:1",
+   "label": "Phone number",
+   "kind": "phone"
+  },
+  {
+   "text": "wifi:S:Net\\;Name;T:WPA;;",
+   "label": "Wi-Fi network “Net;Name”",
+   "kind": "wifi"
+  },
+  {
+   "text": "WIFI:T:WPA;S:;;",
+   "label": "Wi-Fi network",
+   "kind": "wifi"
+  },
+  {
+   "text": "WIFI:T:WPA;S:a\\\nb;;",
+   "label": "Wi-Fi network “a\\\nb”",
+   "kind": "wifi"
+  },
+  {
+   "text": "WIFI:S:x\\",
+   "label": "Wi-Fi network “x\\”",
+   "kind": "wifi"
+  },
+  {
+   "text": "WIFI:",
+   "label": "Wi-Fi network",
+   "kind": "wifi"
+  },
+  {
+   "text": "WIFI:T:WEP;P:S:abc;S:real;;",
+   "label": "Wi-Fi network “abc”",
+   "kind": "wifi"
+  },
+  {
+   "text": "WIFI:S:\\\\\\;\\,\\:\\\";;",
+   "label": "Wi-Fi network “\\;,:\"”",
+   "kind": "wifi"
+  },
+  {
+   "text": "WIFI:S: line\\ ;;",
+   "label": "Wi-Fi network “ line\\ ”",
+   "kind": "wifi"
+  },
+  {
+   "text": "begin:vcard\nEND:VCARD",
+   "label": "Contact card",
+   "kind": "vcard"
+  },
+  {
+   "text": "GEO:1,2",
+   "label": "Location",
+   "kind": "geo"
+  },
+  {
+   "text": "smsto:1:hi",
+   "label": "Text message",
+   "kind": "sms"
+  },
+  {
+   "text": "ſmsto:1:x",
+   "label": "Text",
+   "kind": "text"
+  },
+  {
+   "text": "WİFI:S:x;;",
+   "label": "Text",
+   "kind": "text"
+  },
+  {
+   "text": "Kplain",
+   "label": "Text",
+   "kind": "text"
+  },
+  {
+   "text": "plain",
+   "label": "Text",
+   "kind": "text"
+  },
+  {
+   "text": "",
+   "label": "Text",
+   "kind": "text"
+  },
+  {
+   "text": " https://leading-space",
+   "label": "Text",
+   "kind": "text"
+  }
+ ]
+}

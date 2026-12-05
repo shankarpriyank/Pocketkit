@@ -1,0 +1,4031 @@
+{
+ "cases": [
+  {
+   "input": "http://example.com",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "example.com"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "https://example.com/",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "https:"
+     },
+     {
+      "label": "Host",
+      "value": "example.com"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "HTTPS://EXAMPLE.COM/Path",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "https:"
+     },
+     {
+      "label": "Host",
+      "value": "example.com"
+     },
+     {
+      "label": "Path",
+      "value": "/Path"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://user:pass@host:8080/p?q=1#h",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "host"
+     },
+     {
+      "label": "Port",
+      "value": "8080"
+     },
+     {
+      "label": "Path",
+      "value": "/p"
+     },
+     {
+      "label": "Hash",
+      "value": "#h"
+     },
+     {
+      "label": "User",
+      "value": "user"
+     }
+    ],
+    "params": [
+     [
+      "q",
+      "1"
+     ]
+    ]
+   }
+  },
+  {
+   "input": "http://host:80/",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "host"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "https://host:443",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "https:"
+     },
+     {
+      "label": "Host",
+      "value": "host"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "https://host:80",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "https:"
+     },
+     {
+      "label": "Host",
+      "value": "host"
+     },
+     {
+      "label": "Port",
+      "value": "80"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://host:0",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "host"
+     },
+     {
+      "label": "Port",
+      "value": "0"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://host:65535",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "host"
+     },
+     {
+      "label": "Port",
+      "value": "65535"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://host:65536",
+   "expect": {
+    "valid": false,
+    "parts": [],
+    "params": []
+   }
+  },
+  {
+   "input": "http://host:abc",
+   "expect": {
+    "valid": false,
+    "parts": [],
+    "params": []
+   }
+  },
+  {
+   "input": "http://host:0000000000080/",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "host"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://h:/",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "h"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "ftp://h:21/x",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "ftp:"
+     },
+     {
+      "label": "Host",
+      "value": "h"
+     },
+     {
+      "label": "Path",
+      "value": "/x"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "ftp://h:22/x",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "ftp:"
+     },
+     {
+      "label": "Host",
+      "value": "h"
+     },
+     {
+      "label": "Port",
+      "value": "22"
+     },
+     {
+      "label": "Path",
+      "value": "/x"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "ws://h:80",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "ws:"
+     },
+     {
+      "label": "Host",
+      "value": "h"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "wss://h:443/x",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "wss:"
+     },
+     {
+      "label": "Host",
+      "value": "h"
+     },
+     {
+      "label": "Path",
+      "value": "/x"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "ws://h:443",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "ws:"
+     },
+     {
+      "label": "Host",
+      "value": "h"
+     },
+     {
+      "label": "Port",
+      "value": "443"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://[::1]/",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "[::1]"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://[2001:db8::1]:8080/",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "[2001:db8::1]"
+     },
+     {
+      "label": "Port",
+      "value": "8080"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://[2001:DB8:0:0:8:800:200C:417A]/",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "[2001:db8::8:800:200c:417a]"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://[::ffff:192.168.1.1]/",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "[::ffff:c0a8:101]"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://[1:0:0:0:0:0:0:1]/",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "[1::1]"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://[1:0:0:2:0:0:0:1]/",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "[1:0:0:2::1]"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://[0:0:1:0:0:1:0:0]/",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "[::1:0:0:1:0:0]"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://[::]/",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "[::]"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://[1::]/",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "[1::]"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://[::1.2.3.4]/",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "[::102:304]"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://[1:2:3:4:5:6:7:8]/",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "[1:2:3:4:5:6:7:8]"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://[1:2:3:4:5:6:7::]/",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "[1:2:3:4:5:6:7:0]"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://[1:2:3:4:5:6:7:8:9]/",
+   "expect": {
+    "valid": false,
+    "parts": [],
+    "params": []
+   }
+  },
+  {
+   "input": "http://[::1::]/",
+   "expect": {
+    "valid": false,
+    "parts": [],
+    "params": []
+   }
+  },
+  {
+   "input": "http://[:1]/",
+   "expect": {
+    "valid": false,
+    "parts": [],
+    "params": []
+   }
+  },
+  {
+   "input": "http://[1:]/",
+   "expect": {
+    "valid": false,
+    "parts": [],
+    "params": []
+   }
+  },
+  {
+   "input": "http://[fe80::1%25eth0]/",
+   "expect": {
+    "valid": false,
+    "parts": [],
+    "params": []
+   }
+  },
+  {
+   "input": "http://[g::1]/",
+   "expect": {
+    "valid": false,
+    "parts": [],
+    "params": []
+   }
+  },
+  {
+   "input": "http://[::1",
+   "expect": {
+    "valid": false,
+    "parts": [],
+    "params": []
+   }
+  },
+  {
+   "input": "http://[::1.2.3]/",
+   "expect": {
+    "valid": false,
+    "parts": [],
+    "params": []
+   }
+  },
+  {
+   "input": "http://[::1.2.3.256]/",
+   "expect": {
+    "valid": false,
+    "parts": [],
+    "params": []
+   }
+  },
+  {
+   "input": "http://[::01.2.3.4]/",
+   "expect": {
+    "valid": false,
+    "parts": [],
+    "params": []
+   }
+  },
+  {
+   "input": "http://[00001::]/",
+   "expect": {
+    "valid": false,
+    "parts": [],
+    "params": []
+   }
+  },
+  {
+   "input": "http://[1:2:3:4:5:6:1.2.3.4]/",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "[1:2:3:4:5:6:102:304]"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://[1:2:3:4:5:6:7:1.2.3.4]/",
+   "expect": {
+    "valid": false,
+    "parts": [],
+    "params": []
+   }
+  },
+  {
+   "input": "http://192.168.0.1/",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "192.168.0.1"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://0x7f.1/",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "127.0.0.1"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://127.1/",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "127.0.0.1"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://0177.0.0.1/",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "127.0.0.1"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://4294967295/",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "255.255.255.255"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://4294967296/",
+   "expect": {
+    "valid": false,
+    "parts": [],
+    "params": []
+   }
+  },
+  {
+   "input": "http://1.2.3.4.5/",
+   "expect": {
+    "valid": false,
+    "parts": [],
+    "params": []
+   }
+  },
+  {
+   "input": "http://1.2.3.4./",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "1.2.3.4"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://1.2.3.4../",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "1.2.3.4.."
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://1.2.3.256/",
+   "expect": {
+    "valid": false,
+    "parts": [],
+    "params": []
+   }
+  },
+  {
+   "input": "http://256.1/",
+   "expect": {
+    "valid": false,
+    "parts": [],
+    "params": []
+   }
+  },
+  {
+   "input": "http://1.65536/",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "1.1.0.0"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://1.16777216/",
+   "expect": {
+    "valid": false,
+    "parts": [],
+    "params": []
+   }
+  },
+  {
+   "input": "http://0x/",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "0.0.0.0"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://09/",
+   "expect": {
+    "valid": false,
+    "parts": [],
+    "params": []
+   }
+  },
+  {
+   "input": "http://a.09/",
+   "expect": {
+    "valid": false,
+    "parts": [],
+    "params": []
+   }
+  },
+  {
+   "input": "http://1.2.3.09x/",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "1.2.3.09x"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://foo.0x1/",
+   "expect": {
+    "valid": false,
+    "parts": [],
+    "params": []
+   }
+  },
+  {
+   "input": "http://0xffffffff/",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "255.255.255.255"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://0x100000000/",
+   "expect": {
+    "valid": false,
+    "parts": [],
+    "params": []
+   }
+  },
+  {
+   "input": "http://00000000000000000001/",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "0.0.0.1"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://0x0000000000000000000a/",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "0.0.0.10"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://example.com./",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "example.com."
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://EXAMPLE.com:8080",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "example.com"
+     },
+     {
+      "label": "Port",
+      "value": "8080"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://ex%41mple.com/",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "example.com"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://ex%20ample.com",
+   "expect": {
+    "valid": false,
+    "parts": [],
+    "params": []
+   }
+  },
+  {
+   "input": "http://%30x7f.1/",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "127.0.0.1"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://h%2Fx/",
+   "expect": {
+    "valid": false,
+    "parts": [],
+    "params": []
+   }
+  },
+  {
+   "input": "http://a..b/",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "a..b"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://.example/",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": ".example"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://h%/",
+   "expect": {
+    "valid": false,
+    "parts": [],
+    "params": []
+   }
+  },
+  {
+   "input": "http://exa_mple.com/",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "exa_mple.com"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://exa*mple.com/",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "exa*mple.com"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://a<b/",
+   "expect": {
+    "valid": false,
+    "parts": [],
+    "params": []
+   }
+  },
+  {
+   "input": "http://a^b/",
+   "expect": {
+    "valid": false,
+    "parts": [],
+    "params": []
+   }
+  },
+  {
+   "input": "http://a|b/",
+   "expect": {
+    "valid": false,
+    "parts": [],
+    "params": []
+   }
+  },
+  {
+   "input": "http://xn--mnchen-3ya.de/",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "xn--mnchen-3ya.de"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://XN--MNCHEN-3YA.DE/",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "xn--mnchen-3ya.de"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://münchen.de/",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "xn--mnchen-3ya.de"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://ÉXAMPLE.com/",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "xn--xample-9ua.com"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://例え.テスト/",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "xn--r8jz45g.xn--zckzah"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://straße.de/",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "xn--strae-oqa.de"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://xn--a.com/",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "xn--a.com"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://xn--/",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "xn--"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://xn--nxasmq6b.com/",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "xn--nxasmq6b.com"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://a.b.c/../d/./e",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "a.b.c"
+     },
+     {
+      "label": "Path",
+      "value": "/d/e"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://h/a/b/../../c",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "h"
+     },
+     {
+      "label": "Path",
+      "value": "/c"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://h/a/b/../../../c",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "h"
+     },
+     {
+      "label": "Path",
+      "value": "/c"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://h/%2e%2E/x",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "h"
+     },
+     {
+      "label": "Path",
+      "value": "/x"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://h/a/%2e/b",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "h"
+     },
+     {
+      "label": "Path",
+      "value": "/a/b"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://h/a/.%2E/b",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "h"
+     },
+     {
+      "label": "Path",
+      "value": "/b"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://h/a/..",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "h"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://h/a/.",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "h"
+     },
+     {
+      "label": "Path",
+      "value": "/a/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://h/path with space",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "h"
+     },
+     {
+      "label": "Path",
+      "value": "/path with space"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://h/ü?ü#ü",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "h"
+     },
+     {
+      "label": "Path",
+      "value": "/ü"
+     },
+     {
+      "label": "Hash",
+      "value": "#%C3%BC"
+     }
+    ],
+    "params": [
+     [
+      "ü",
+      ""
+     ]
+    ]
+   }
+  },
+  {
+   "input": "http://h/?q=a b&r=ü",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "h"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": [
+     [
+      "q",
+      "a b"
+     ],
+     [
+      "r",
+      "ü"
+     ]
+    ]
+   }
+  },
+  {
+   "input": "http://h/?a=1&a=2&b",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "h"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": [
+     [
+      "a",
+      "1"
+     ],
+     [
+      "a",
+      "2"
+     ],
+     [
+      "b",
+      ""
+     ]
+    ]
+   }
+  },
+  {
+   "input": "http://h/?a=%zz&b=%C3%A9",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "h"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": [
+     [
+      "a",
+      "%zz"
+     ],
+     [
+      "b",
+      "é"
+     ]
+    ]
+   }
+  },
+  {
+   "input": "http://h/?a=%C3",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "h"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": [
+     [
+      "a",
+      "�"
+     ]
+    ]
+   }
+  },
+  {
+   "input": "http://h/?+plus+=+",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "h"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": [
+     [
+      " plus ",
+      " "
+     ]
+    ]
+   }
+  },
+  {
+   "input": "http://h/?a=b=c&&d=",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "h"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": [
+     [
+      "a",
+      "b=c"
+     ],
+     [
+      "d",
+      ""
+     ]
+    ]
+   }
+  },
+  {
+   "input": "http://h/#frag with space",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "h"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     },
+     {
+      "label": "Hash",
+      "value": "#frag%20with%20space"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://h/#a\"<>`b",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "h"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     },
+     {
+      "label": "Hash",
+      "value": "#a%22%3C%3E%60b"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://h\\path\\x",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "h"
+     },
+     {
+      "label": "Path",
+      "value": "/path/x"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http:example.com",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "example.com"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http:/example.com",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "example.com"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http:///example.com",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "example.com"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://////example.com//x",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "example.com"
+     },
+     {
+      "label": "Path",
+      "value": "//x"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "file:///C:/Users/x.txt",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "file:"
+     },
+     {
+      "label": "Path",
+      "value": "/C:/Users/x.txt"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "file:///etc/passwd",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "file:"
+     },
+     {
+      "label": "Path",
+      "value": "/etc/passwd"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "file://localhost/etc",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "file:"
+     },
+     {
+      "label": "Path",
+      "value": "/etc"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "file://LOCALHOST/etc",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "file:"
+     },
+     {
+      "label": "Path",
+      "value": "/etc"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "file://host/share/a",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "file:"
+     },
+     {
+      "label": "Host",
+      "value": "host"
+     },
+     {
+      "label": "Path",
+      "value": "/share/a"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "file:c:/x",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "file:"
+     },
+     {
+      "label": "Path",
+      "value": "/c:/x"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "file:///C|/x",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "file:"
+     },
+     {
+      "label": "Path",
+      "value": "/C:/x"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "file:/C|/x",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "file:"
+     },
+     {
+      "label": "Path",
+      "value": "/C:/x"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "file://C:/x",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "file:"
+     },
+     {
+      "label": "Path",
+      "value": "/C:/x"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "file:///C:/../x",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "file:"
+     },
+     {
+      "label": "Path",
+      "value": "/C:/x"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "file:///a/../../b",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "file:"
+     },
+     {
+      "label": "Path",
+      "value": "/b"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "file://h/C:/x/..",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "file:"
+     },
+     {
+      "label": "Host",
+      "value": "h"
+     },
+     {
+      "label": "Path",
+      "value": "/C:/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "file:",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "file:"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "file:///",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "file:"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "mailto:someone@example.com",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "mailto:"
+     },
+     {
+      "label": "Path",
+      "value": "someone@example.com"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "mailto:a@b.com?subject=Hi%20there&body=x",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "mailto:"
+     },
+     {
+      "label": "Path",
+      "value": "a@b.com"
+     }
+    ],
+    "params": [
+     [
+      "subject",
+      "Hi there"
+     ],
+     [
+      "body",
+      "x"
+     ]
+    ]
+   }
+  },
+  {
+   "input": "javascript:alert(1)",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "javascript:"
+     },
+     {
+      "label": "Path",
+      "value": "alert(1)"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "urn:isbn:0451450523",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "urn:"
+     },
+     {
+      "label": "Path",
+      "value": "isbn:0451450523"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "data:text/plain,hello",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "data:"
+     },
+     {
+      "label": "Path",
+      "value": "text/plain,hello"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "tel:+1-555",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "tel:"
+     },
+     {
+      "label": "Path",
+      "value": "+1-555"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "foo://bar/baz",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "foo:"
+     },
+     {
+      "label": "Host",
+      "value": "bar"
+     },
+     {
+      "label": "Path",
+      "value": "/baz"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "foo://user@bar:99/x?y#z",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "foo:"
+     },
+     {
+      "label": "Host",
+      "value": "bar"
+     },
+     {
+      "label": "Port",
+      "value": "99"
+     },
+     {
+      "label": "Path",
+      "value": "/x"
+     },
+     {
+      "label": "Hash",
+      "value": "#z"
+     },
+     {
+      "label": "User",
+      "value": "user"
+     }
+    ],
+    "params": [
+     [
+      "y",
+      ""
+     ]
+    ]
+   }
+  },
+  {
+   "input": "foo://user:pw@bar:/x",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "foo:"
+     },
+     {
+      "label": "Host",
+      "value": "bar"
+     },
+     {
+      "label": "Path",
+      "value": "/x"
+     },
+     {
+      "label": "User",
+      "value": "user"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "foo:/path",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "foo:"
+     },
+     {
+      "label": "Path",
+      "value": "/path"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "foo:path with spaces",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "foo:"
+     },
+     {
+      "label": "Path",
+      "value": "path with spaces"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "foo:path with spaces ?q",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "foo:"
+     },
+     {
+      "label": "Path",
+      "value": "path with spaces "
+     }
+    ],
+    "params": [
+     [
+      "q",
+      ""
+     ]
+    ]
+   }
+  },
+  {
+   "input": "foo:path #h",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "foo:"
+     },
+     {
+      "label": "Path",
+      "value": "path "
+     },
+     {
+      "label": "Hash",
+      "value": "#h"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "foo:a b",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "foo:"
+     },
+     {
+      "label": "Path",
+      "value": "a b"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "sms:+1?body=a b",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "sms:"
+     },
+     {
+      "label": "Path",
+      "value": "+1"
+     }
+    ],
+    "params": [
+     [
+      "body",
+      "a b"
+     ]
+    ]
+   }
+  },
+  {
+   "input": "about:blank",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "about:"
+     },
+     {
+      "label": "Path",
+      "value": "blank"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "blob:https://x/uuid",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "blob:"
+     },
+     {
+      "label": "Path",
+      "value": "https://x/uuid"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "git+ssh://git@github.com/u/r.git",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "git+ssh:"
+     },
+     {
+      "label": "Host",
+      "value": "github.com"
+     },
+     {
+      "label": "Path",
+      "value": "/u/r.git"
+     },
+     {
+      "label": "User",
+      "value": "git"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "s3://bucket/key",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "s3:"
+     },
+     {
+      "label": "Host",
+      "value": "bucket"
+     },
+     {
+      "label": "Path",
+      "value": "/key"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "foo://ex%41mple/",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "foo:"
+     },
+     {
+      "label": "Host",
+      "value": "ex%41mple"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "foo://a b/",
+   "expect": {
+    "valid": false,
+    "parts": [],
+    "params": []
+   }
+  },
+  {
+   "input": "foo://h^x/",
+   "expect": {
+    "valid": false,
+    "parts": [],
+    "params": []
+   }
+  },
+  {
+   "input": "foo://ü.com/",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "foo:"
+     },
+     {
+      "label": "Host",
+      "value": "%C3%BC.com"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "foo://[::1]/",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "foo:"
+     },
+     {
+      "label": "Host",
+      "value": "[::1]"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "foo://[x]/",
+   "expect": {
+    "valid": false,
+    "parts": [],
+    "params": []
+   }
+  },
+  {
+   "input": "foo://h:65536/",
+   "expect": {
+    "valid": false,
+    "parts": [],
+    "params": []
+   }
+  },
+  {
+   "input": "foo://h/?'q'",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "foo:"
+     },
+     {
+      "label": "Host",
+      "value": "h"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": [
+     [
+      "'q'",
+      ""
+     ]
+    ]
+   }
+  },
+  {
+   "input": "foo:///x",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "foo:"
+     },
+     {
+      "label": "Path",
+      "value": "/x"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "foo://",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "foo:"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "foo:",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "foo:"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "foo:/",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "foo:"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "foo:/.//p",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "foo:"
+     },
+     {
+      "label": "Path",
+      "value": "//p"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "foo://h/a/../b",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "foo:"
+     },
+     {
+      "label": "Host",
+      "value": "h"
+     },
+     {
+      "label": "Path",
+      "value": "/b"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "foo:/a/../b",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "foo:"
+     },
+     {
+      "label": "Path",
+      "value": "/b"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "foo:a/../b",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "foo:"
+     },
+     {
+      "label": "Path",
+      "value": "a/../b"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "foo://h/%zz",
+   "expect": {
+    "valid": false,
+    "parts": [],
+    "params": []
+   }
+  },
+  {
+   "input": "foo:%zz",
+   "expect": {
+    "valid": false,
+    "parts": [],
+    "params": []
+   }
+  },
+  {
+   "input": "a1+-.:x",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "a1+-.:"
+     },
+     {
+      "label": "Path",
+      "value": "x"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "1a:x",
+   "expect": {
+    "valid": false,
+    "parts": [],
+    "params": []
+   }
+  },
+  {
+   "input": "+a:x",
+   "expect": {
+    "valid": false,
+    "parts": [],
+    "params": []
+   }
+  },
+  {
+   "input": "http://h/%ZZ",
+   "expect": {
+    "valid": false,
+    "parts": [],
+    "params": []
+   }
+  },
+  {
+   "input": "http://h/%E2%82",
+   "expect": {
+    "valid": false,
+    "parts": [],
+    "params": []
+   }
+  },
+  {
+   "input": "http://h/%C3%A9",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "h"
+     },
+     {
+      "label": "Path",
+      "value": "/é"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://h/a%2Fb",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "h"
+     },
+     {
+      "label": "Path",
+      "value": "/a/b"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://h/%25",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "h"
+     },
+     {
+      "label": "Path",
+      "value": "/%"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "example.com",
+   "expect": {
+    "valid": false,
+    "parts": [],
+    "params": []
+   }
+  },
+  {
+   "input": "?a=1&b=2",
+   "expect": {
+    "valid": true,
+    "parts": [],
+    "params": [
+     [
+      "a",
+      "1"
+     ],
+     [
+      "b",
+      "2"
+     ]
+    ]
+   }
+  },
+  {
+   "input": "a=1",
+   "expect": {
+    "valid": true,
+    "parts": [],
+    "params": [
+     [
+      "a",
+      "1"
+     ]
+    ]
+   }
+  },
+  {
+   "input": "??a=1",
+   "expect": {
+    "valid": true,
+    "parts": [],
+    "params": [
+     [
+      "a",
+      "1"
+     ]
+    ]
+   }
+  },
+  {
+   "input": "???a=1",
+   "expect": {
+    "valid": true,
+    "parts": [],
+    "params": [
+     [
+      "?a",
+      "1"
+     ]
+    ]
+   }
+  },
+  {
+   "input": "a=b c",
+   "expect": {
+    "valid": true,
+    "parts": [],
+    "params": [
+     [
+      "a",
+      "b c"
+     ]
+    ]
+   }
+  },
+  {
+   "input": "=b",
+   "expect": {
+    "valid": false,
+    "parts": [],
+    "params": []
+   }
+  },
+  {
+   "input": "?=b",
+   "expect": {
+    "valid": true,
+    "parts": [],
+    "params": [
+     [
+      "",
+      "b"
+     ]
+    ]
+   }
+  },
+  {
+   "input": "&a=b",
+   "expect": {
+    "valid": false,
+    "parts": [],
+    "params": []
+   }
+  },
+  {
+   "input": "a&b=c",
+   "expect": {
+    "valid": false,
+    "parts": [],
+    "params": []
+   }
+  },
+  {
+   "input": "x",
+   "expect": {
+    "valid": false,
+    "parts": [],
+    "params": []
+   }
+  },
+  {
+   "input": "",
+   "expect": {
+    "valid": false,
+    "parts": [],
+    "params": []
+   }
+  },
+  {
+   "input": "  http://h/  ",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "h"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://h/\t\nx",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "h"
+     },
+     {
+      "label": "Path",
+      "value": "/x"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "\u0001http://h/\u0002",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "h"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://h/?q=\ud800",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "h"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": [
+     [
+      "q",
+      "�"
+     ]
+    ]
+   }
+  },
+  {
+   "input": "http://h/\ud800",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "h"
+     },
+     {
+      "label": "Path",
+      "value": "/�"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://user@h/",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "h"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     },
+     {
+      "label": "User",
+      "value": "user"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://:pass@h/",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "h"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://us%40er@h/",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "h"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     },
+     {
+      "label": "User",
+      "value": "us%40er"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://a@b@h/",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "h"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     },
+     {
+      "label": "User",
+      "value": "a%40b"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://a:b:c@h/",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "h"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     },
+     {
+      "label": "User",
+      "value": "a"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://@h/",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "h"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://user@/",
+   "expect": {
+    "valid": false,
+    "parts": [],
+    "params": []
+   }
+  },
+  {
+   "input": "http://h/?a=b#c?d",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "h"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     },
+     {
+      "label": "Hash",
+      "value": "#c?d"
+     }
+    ],
+    "params": [
+     [
+      "a",
+      "b"
+     ]
+    ]
+   }
+  },
+  {
+   "input": "http://h?x",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "h"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": [
+     [
+      "x",
+      ""
+     ]
+    ]
+   }
+  },
+  {
+   "input": "http://h#x",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "h"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     },
+     {
+      "label": "Hash",
+      "value": "#x"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://h?",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "h"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://h#",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "h"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://[::1]:8080",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "[::1]"
+     },
+     {
+      "label": "Port",
+      "value": "8080"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "HTTP://H/%7e",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "h"
+     },
+     {
+      "label": "Path",
+      "value": "/~"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://h/~user",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "h"
+     },
+     {
+      "label": "Path",
+      "value": "/~user"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://h/{}|^`",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "h"
+     },
+     {
+      "label": "Path",
+      "value": "/{}|^`"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://h/\"<>",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "h"
+     },
+     {
+      "label": "Path",
+      "value": "/\"<>"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://h/?'quote'",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "h"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": [
+     [
+      "'quote'",
+      ""
+     ]
+    ]
+   }
+  },
+  {
+   "input": "ws://h/?'q'",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "ws:"
+     },
+     {
+      "label": "Host",
+      "value": "h"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": [
+     [
+      "'q'",
+      ""
+     ]
+    ]
+   }
+  },
+  {
+   "input": "http://h/?\"<>#\"<>",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "h"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     },
+     {
+      "label": "Hash",
+      "value": "#%22%3C%3E"
+     }
+    ],
+    "params": [
+     [
+      "\"<>",
+      ""
+     ]
+    ]
+   }
+  },
+  {
+   "input": "http://us er:pa ss@h/",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "h"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     },
+     {
+      "label": "User",
+      "value": "us%20er"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://ü:ö@h/",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "http:"
+     },
+     {
+      "label": "Host",
+      "value": "h"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     },
+     {
+      "label": "User",
+      "value": "%C3%BC"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "http://h:8080:90/",
+   "expect": {
+    "valid": false,
+    "parts": [],
+    "params": []
+   }
+  },
+  {
+   "input": "http:// h/",
+   "expect": {
+    "valid": false,
+    "parts": [],
+    "params": []
+   }
+  },
+  {
+   "input": "http://h /",
+   "expect": {
+    "valid": false,
+    "parts": [],
+    "params": []
+   }
+  },
+  {
+   "input": "http://",
+   "expect": {
+    "valid": false,
+    "parts": [],
+    "params": []
+   }
+  },
+  {
+   "input": "http://?x",
+   "expect": {
+    "valid": false,
+    "parts": [],
+    "params": []
+   }
+  },
+  {
+   "input": "http://#x",
+   "expect": {
+    "valid": false,
+    "parts": [],
+    "params": []
+   }
+  },
+  {
+   "input": "http:",
+   "expect": {
+    "valid": false,
+    "parts": [],
+    "params": []
+   }
+  },
+  {
+   "input": "https:x",
+   "expect": {
+    "valid": true,
+    "parts": [
+     {
+      "label": "Protocol",
+      "value": "https:"
+     },
+     {
+      "label": "Host",
+      "value": "x"
+     },
+     {
+      "label": "Path",
+      "value": "/"
+     }
+    ],
+    "params": []
+   }
+  },
+  {
+   "input": "a=%zz&b=%C3%A9",
+   "expect": {
+    "valid": true,
+    "parts": [],
+    "params": [
+     [
+      "a",
+      "%zz"
+     ],
+     [
+      "b",
+      "é"
+     ]
+    ]
+   }
+  },
+  {
+   "input": "a=%C3&b",
+   "expect": {
+    "valid": true,
+    "parts": [],
+    "params": [
+     [
+      "a",
+      "�"
+     ],
+     [
+      "b",
+      ""
+     ]
+    ]
+   }
+  },
+  {
+   "input": "q=hello+world",
+   "expect": {
+    "valid": true,
+    "parts": [],
+    "params": [
+     [
+      "q",
+      "hello world"
+     ]
+    ]
+   }
+  },
+  {
+   "input": "name=Jos%C3%A9+Mar%C3%ADa",
+   "expect": {
+    "valid": true,
+    "parts": [],
+    "params": [
+     [
+      "name",
+      "José María"
+     ]
+    ]
+   }
+  },
+  {
+   "input": "x=\ud800",
+   "expect": {
+    "valid": true,
+    "parts": [],
+    "params": [
+     [
+      "x",
+      "�"
+     ]
+    ]
+   }
+  },
+  {
+   "input": "a=1;b=2",
+   "expect": {
+    "valid": true,
+    "parts": [],
+    "params": [
+     [
+      "a",
+      "1;b=2"
+     ]
+    ]
+   }
+  },
+  {
+   "input": "a==",
+   "expect": {
+    "valid": true,
+    "parts": [],
+    "params": [
+     [
+      "a",
+      "="
+     ]
+    ]
+   }
+  },
+  {
+   "input": " a=b ",
+   "expect": {
+    "valid": true,
+    "parts": [],
+    "params": [
+     [
+      "a",
+      "b"
+     ]
+    ]
+   }
+  }
+ ]
+}

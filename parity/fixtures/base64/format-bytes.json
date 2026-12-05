@@ -1,0 +1,92 @@
+{
+ "cases": [
+  {
+   "bytes": 0,
+   "expect": "0 B"
+  },
+  {
+   "bytes": 1,
+   "expect": "1 B"
+  },
+  {
+   "bytes": 512,
+   "expect": "512 B"
+  },
+  {
+   "bytes": 1023,
+   "expect": "1023 B"
+  },
+  {
+   "bytes": 1024,
+   "expect": "1.0 KB"
+  },
+  {
+   "bytes": 1025,
+   "expect": "1.0 KB"
+  },
+  {
+   "bytes": 1536,
+   "expect": "1.5 KB"
+  },
+  {
+   "bytes": 10239,
+   "expect": "10.0 KB"
+  },
+  {
+   "bytes": 10240,
+   "expect": "10.0 KB"
+  },
+  {
+   "bytes": 102399,
+   "expect": "100.0 KB"
+  },
+  {
+   "bytes": 102400,
+   "expect": "100 KB"
+  },
+  {
+   "bytes": 102401,
+   "expect": "100 KB"
+  },
+  {
+   "bytes": 1048575,
+   "expect": "1024 KB"
+  },
+  {
+   "bytes": 1048576,
+   "expect": "1.0 MB"
+  },
+  {
+   "bytes": 1572864,
+   "expect": "1.5 MB"
+  },
+  {
+   "bytes": 104857600,
+   "expect": "100 MB"
+  },
+  {
+   "bytes": 1073741824,
+   "expect": "1.0 GB"
+  },
+  {
+   "bytes": 1099511627776,
+   "expect": "1.0 TB"
+  },
+  {
+   "bytes": 1125899906842624,
+   "expect": "1024 TB"
+  },
+  {
+   "bytes": 52428,
+   "expect": "51.2 KB"
+  },
+  {
+   "bytes": 1048064,
+   "expect": "1024 KB"
+  },
+  {
+   "bytes": 999999,
+   "expect": "977 KB"
+  }
+ ]
+}

@@ -1,0 +1,8072 @@
+[
+ {
+  "s": "",
+  "v": "NaN",
+  "missing": true
+ },
+ {
+  "s": " ",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "0",
+  "v": "0",
+  "missing": false
+ },
+ {
+  "s": "-0",
+  "v": "-0",
+  "missing": false
+ },
+ {
+  "s": "+0",
+  "v": "0",
+  "missing": false
+ },
+ {
+  "s": "1",
+  "v": "1",
+  "missing": false
+ },
+ {
+  "s": "-1",
+  "v": "-1",
+  "missing": false
+ },
+ {
+  "s": "+1",
+  "v": "1",
+  "missing": false
+ },
+ {
+  "s": "1.5",
+  "v": "1.5",
+  "missing": false
+ },
+ {
+  "s": ".5",
+  "v": "0.5",
+  "missing": false
+ },
+ {
+  "s": "5.",
+  "v": "5",
+  "missing": false
+ },
+ {
+  "s": "-.5",
+  "v": "-0.5",
+  "missing": false
+ },
+ {
+  "s": "1e3",
+  "v": "1000",
+  "missing": false
+ },
+ {
+  "s": "1E-3",
+  "v": "0.001",
+  "missing": false
+ },
+ {
+  "s": "1e",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "e5",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "1,234",
+  "v": "1234",
+  "missing": false
+ },
+ {
+  "s": "1,234,567",
+  "v": "1234567",
+  "missing": false
+ },
+ {
+  "s": "1,2345",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "12,34",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "1,234.5",
+  "v": "1234.5",
+  "missing": false
+ },
+ {
+  "s": "1,234a",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ",123",
+  "v": "123",
+  "missing": false
+ },
+ {
+  "s": "1, 234",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "0x1F",
+  "v": "31",
+  "missing": false
+ },
+ {
+  "s": "0X1f",
+  "v": "31",
+  "missing": false
+ },
+ {
+  "s": "-0x1F",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "0b101",
+  "v": "5",
+  "missing": false
+ },
+ {
+  "s": "0o17",
+  "v": "15",
+  "missing": false
+ },
+ {
+  "s": "0b2",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Infinity",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "-Infinity",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "NaN",
+  "v": "NaN",
+  "missing": true
+ },
+ {
+  "s": "1_000",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "  42  ",
+  "v": "42",
+  "missing": false
+ },
+ {
+  "s": " 42 ",
+  "v": "42",
+  "missing": false
+ },
+ {
+  "s": "﻿7",
+  "v": "7",
+  "missing": false
+ },
+ {
+  "s": "4 5",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "007",
+  "v": "7",
+  "missing": false
+ },
+ {
+  "s": "1.2.3",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "--1",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "+-1",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "1e400",
+  "v": "Infinity",
+  "missing": false
+ },
+ {
+  "s": "-1e400",
+  "v": "-Infinity",
+  "missing": false
+ },
+ {
+  "s": "1e-400",
+  "v": "0",
+  "missing": false
+ },
+ {
+  "s": "9007199254740993",
+  "v": "9007199254740992",
+  "missing": false
+ },
+ {
+  "s": "123456789012345678901234567890",
+  "v": "1.2345678901234568e+29",
+  "missing": false
+ },
+ {
+  "s": "0.1",
+  "v": "0.1",
+  "missing": false
+ },
+ {
+  "s": "0.30000000000000004",
+  "v": "0.30000000000000004",
+  "missing": false
+ },
+ {
+  "s": "1,000,000.000001",
+  "v": "1000000.000001",
+  "missing": false
+ },
+ {
+  "s": "$5",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "12%",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "1 000",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "١٢",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "１２",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "1d",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "1f",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "0x",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "0x1g",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "1,234,",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "1,234,5678",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "1,234,567,890",
+  "v": "1234567890",
+  "missing": false
+ },
+ {
+  "s": "12,345.67e2",
+  "v": "1234567",
+  "missing": false
+ },
+ {
+  "s": "1e+5",
+  "v": "100000",
+  "missing": false
+ },
+ {
+  "s": "1e-5",
+  "v": "0.00001",
+  "missing": false
+ },
+ {
+  "s": "4,2",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "100,000 ",
+  "v": "100000",
+  "missing": false
+ },
+ {
+  "s": " ,000",
+  "v": "0",
+  "missing": false
+ },
+ {
+  "s": "Alice",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "30",
+  "v": "30",
+  "missing": false
+ },
+ {
+  "s": "London",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Bob",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "25",
+  "v": "25",
+  "missing": false
+ },
+ {
+  "s": "Paris",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Carol",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "35",
+  "v": "35",
+  "missing": false
+ },
+ {
+  "s": "Dave",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Berlin",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "name",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "age",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "city",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Hello, world",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "10",
+  "v": "10",
+  "missing": false
+ },
+ {
+  "s": "2",
+  "v": "2",
+  "missing": false
+ },
+ {
+  "s": "Line one\nLine two",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "20",
+  "v": "20",
+  "missing": false
+ },
+ {
+  "s": "3",
+  "v": "3",
+  "missing": false
+ },
+ {
+  "s": "She said \"hi\"",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "4",
+  "v": "4",
+  "missing": false
+ },
+ {
+  "s": "  padded  ",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "40",
+  "v": "40",
+  "missing": false
+ },
+ {
+  "s": "5",
+  "v": "5",
+  "missing": false
+ },
+ {
+  "s": "plain",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "50",
+  "v": "50",
+  "missing": false
+ },
+ {
+  "s": "id",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "comment",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "amount",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Apfel",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "1,5",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "01.02.2020",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Birne",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "2,25",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "15.03.2021",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Kiwi",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "0,99",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "31.12.2019",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Name",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Preis",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Datum",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Tokyo",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "37400068",
+  "v": "37400068",
+  "missing": false
+ },
+ {
+  "s": "Japan",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Delhi",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "28514000",
+  "v": "28514000",
+  "missing": false
+ },
+ {
+  "s": "India",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Shanghai",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "25582000",
+  "v": "25582000",
+  "missing": false
+ },
+ {
+  "s": "China",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "population",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "country",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "6",
+  "v": "6",
+  "missing": false
+ },
+ {
+  "s": "7",
+  "v": "7",
+  "missing": false
+ },
+ {
+  "s": "8",
+  "v": "8",
+  "missing": false
+ },
+ {
+  "s": "9",
+  "v": "9",
+  "missing": false
+ },
+ {
+  "s": "a",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "b",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "c",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "x",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "y",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "colA",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "colB",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "v1",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "v2",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "v3",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "h1",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "h2",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "2\n3",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "6\n",
+  "v": "6",
+  "missing": false
+ },
+ {
+  "s": "Column 3",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "multi\r\nline",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Column 4",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "NA",
+  "v": "NaN",
+  "missing": true
+ },
+ {
+  "s": "null",
+  "v": "NaN",
+  "missing": true
+ },
+ {
+  "s": "N/A",
+  "v": "NaN",
+  "missing": true
+ },
+ {
+  "s": "-",
+  "v": "NaN",
+  "missing": true
+ },
+ {
+  "s": "d",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "none",
+  "v": "NaN",
+  "missing": true
+ },
+ {
+  "s": "  ",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "e",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "f",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "z",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "k",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "v",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "w",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "-4",
+  "v": "-4",
+  "missing": false
+ },
+ {
+  "s": "-2.25",
+  "v": "-2.25",
+  "missing": false
+ },
+ {
+  "s": "12,345,678",
+  "v": "12345678",
+  "missing": false
+ },
+ {
+  "s": "2.5E-2",
+  "v": "0.025",
+  "missing": false
+ },
+ {
+  "s": "999",
+  "v": "999",
+  "missing": false
+ },
+ {
+  "s": "-1e-7",
+  "v": "-1e-7",
+  "missing": false
+ },
+ {
+  "s": "+3",
+  "v": "3",
+  "missing": false
+ },
+ {
+  "s": "1,000",
+  "v": "1000",
+  "missing": false
+ },
+ {
+  "s": "1E+2",
+  "v": "100",
+  "missing": false
+ },
+ {
+  "s": "abc",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "0x1A",
+  "v": "26",
+  "missing": false
+ },
+ {
+  "s": "10.",
+  "v": "10",
+  "missing": false
+ },
+ {
+  "s": "10,00",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "3e",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "int",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "dec",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "thou",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "sci",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "mixed",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "neg",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "2020-01-05",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "2020-01-05T10:30:00Z",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "1/5/2020",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "25/12/2020",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "1.2.2020",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "2020-13-45",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "2021-02-28",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "2021-02-28 08:15",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "12/31/2021",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "31/01/2021",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "15.06.2021",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "32/01/2020",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "2019-12-31",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "2019-12-31T23:59:59.999+05:30",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "2/29/2020",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "01/02/2019",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "hello",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "2020-02-30",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "2020-06-15T12:00",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "7/4/21",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "13/13/2013",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "1.13.2020",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "2020-1-5",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "iso",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "dt",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "us",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "eu",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "dots",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "bad",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "true",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "yes",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "T",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "false",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "no",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "F",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "TRUE",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Y",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "t",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "False",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "n",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "maybe",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "flag",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "yn",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "tf",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "mix",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "name (2)",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "name (3)",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Column 5",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "value",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "x (2)",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "apple",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "banana",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "cherry",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "word",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "open quote\n2,3\n",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "bad\"x,1\n\"ok",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "sp",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "last",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "東京",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "😀",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "café",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "大阪",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "🎉",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Crème brûlée",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "naïve",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "👍🏽",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "ÉCOLE",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "名前",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "emoji",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "accent",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "  a  ",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "  b b  ",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "c   c",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "x\t",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "\ty",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "  z  ",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "first",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "second",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "third",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": " 6",
+  "v": "6",
+  "missing": false
+ },
+ {
+  "s": "11",
+  "v": "11",
+  "missing": false
+ },
+ {
+  "s": "12",
+  "v": "12",
+  "missing": false
+ },
+ {
+  "s": "13",
+  "v": "13",
+  "missing": false
+ },
+ {
+  "s": "14",
+  "v": "14",
+  "missing": false
+ },
+ {
+  "s": "15",
+  "v": "15",
+  "missing": false
+ },
+ {
+  "s": "16",
+  "v": "16",
+  "missing": false
+ },
+ {
+  "s": "17",
+  "v": "17",
+  "missing": false
+ },
+ {
+  "s": "n90",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "n80",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "b90",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "2023-10-24",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "West",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Product 18",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "482.33",
+  "v": "482.33",
+  "missing": false
+ },
+ {
+  "s": "gift wrap",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "2024-11-30",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Zürich",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Product 39",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "123.80",
+  "v": "123.8",
+  "missing": false
+ },
+ {
+  "s": "0.09",
+  "v": "0.09",
+  "missing": false
+ },
+ {
+  "s": "NO",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "ok",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "18,510",
+  "v": "18510",
+  "missing": false
+ },
+ {
+  "s": "2023-05-17",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Central",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Product 37",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "606.30",
+  "v": "606.3",
+  "missing": false
+ },
+ {
+  "s": "0.08",
+  "v": "0.08",
+  "missing": false
+ },
+ {
+  "s": "Yes",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "2468",
+  "v": "2468",
+  "missing": false
+ },
+ {
+  "s": "2023-11-26",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "east ",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "28",
+  "v": "28",
+  "missing": false
+ },
+ {
+  "s": "295.94",
+  "v": "295.94",
+  "missing": false
+ },
+ {
+  "s": "0.19",
+  "v": "0.19",
+  "missing": false
+ },
+ {
+  "s": "34,552",
+  "v": "34552",
+  "missing": false
+ },
+ {
+  "s": "2023-04-17",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "251.39",
+  "v": "251.39",
+  "missing": false
+ },
+ {
+  "s": "0.25",
+  "v": "0.25",
+  "missing": false
+ },
+ {
+  "s": "4936",
+  "v": "4936",
+  "missing": false
+ },
+ {
+  "s": "2024-05-03",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Product 28",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "22",
+  "v": "22",
+  "missing": false
+ },
+ {
+  "s": "876.26",
+  "v": "876.26",
+  "missing": false
+ },
+ {
+  "s": "0.03",
+  "v": "0.03",
+  "missing": false
+ },
+ {
+  "s": "27148",
+  "v": "27148",
+  "missing": false
+ },
+ {
+  "s": "2023-10-29",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "north",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Product 10",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "435.30",
+  "v": "435.3",
+  "missing": false
+ },
+ {
+  "s": "n/a",
+  "v": "NaN",
+  "missing": true
+ },
+ {
+  "s": "18510",
+  "v": "18510",
+  "missing": false
+ },
+ {
+  "s": "2023-10-10",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "North",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Product 31",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "105.41",
+  "v": "105.41",
+  "missing": false
+ },
+ {
+  "s": "2023-05-25",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "South",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Product 17",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "39",
+  "v": "39",
+  "missing": false
+ },
+ {
+  "s": "732.87",
+  "v": "732.87",
+  "missing": false
+ },
+ {
+  "s": "0.12",
+  "v": "0.12",
+  "missing": false
+ },
+ {
+  "s": "Late",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "48126",
+  "v": "48126",
+  "missing": false
+ },
+ {
+  "s": "2024-11-14",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Île-de-France",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Product 13",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "19",
+  "v": "19",
+  "missing": false
+ },
+ {
+  "s": "888.74",
+  "v": "888.74",
+  "missing": false
+ },
+ {
+  "s": "0.04",
+  "v": "0.04",
+  "missing": false
+ },
+ {
+  "s": "late",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "23,446",
+  "v": "23446",
+  "missing": false
+ },
+ {
+  "s": "2023-08-04",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Product 21",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "24",
+  "v": "24",
+  "missing": false
+ },
+ {
+  "s": "741.42",
+  "v": "741.42",
+  "missing": false
+ },
+ {
+  "s": "29616",
+  "v": "29616",
+  "missing": false
+ },
+ {
+  "s": "2024-01-25",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "97.62",
+  "v": "97.62",
+  "missing": false
+ },
+ {
+  "s": "has, comma \"12\"",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "49360",
+  "v": "49360",
+  "missing": false
+ },
+ {
+  "s": "2024-11-23",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Nordic",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Product 15",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "27",
+  "v": "27",
+  "missing": false
+ },
+ {
+  "s": "895.35",
+  "v": "895.35",
+  "missing": false
+ },
+ {
+  "s": "0.26",
+  "v": "0.26",
+  "missing": false
+ },
+ {
+  "s": "33,318",
+  "v": "33318",
+  "missing": false
+ },
+ {
+  "s": "2023-07-09",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "31",
+  "v": "31",
+  "missing": false
+ },
+ {
+  "s": "358.77",
+  "v": "358.77",
+  "missing": false
+ },
+ {
+  "s": "0.05",
+  "v": "0.05",
+  "missing": false
+ },
+ {
+  "s": "returned",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "38254",
+  "v": "38254",
+  "missing": false
+ },
+ {
+  "s": "2024-12-01",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Product 27",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "704.11",
+  "v": "704.11",
+  "missing": false
+ },
+ {
+  "s": "2023-02-11",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Product 29",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "13.11",
+  "v": "13.11",
+  "missing": false
+ },
+ {
+  "s": "0.23",
+  "v": "0.23",
+  "missing": false
+ },
+ {
+  "s": "12,340",
+  "v": "12340",
+  "missing": false
+ },
+ {
+  "s": "2023-03-30",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Product 35",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "942.71",
+  "v": "942.71",
+  "missing": false
+ },
+ {
+  "s": "18",
+  "v": "18",
+  "missing": false
+ },
+ {
+  "s": "2024-02-13",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Product 22",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "-2",
+  "v": "-2",
+  "missing": false
+ },
+ {
+  "s": "569.55",
+  "v": "569.55",
+  "missing": false
+ },
+ {
+  "s": "-2468",
+  "v": "-2468",
+  "missing": false
+ },
+ {
+  "s": "2023-01-31",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Product 19",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "845.87",
+  "v": "845.87",
+  "missing": false
+ },
+ {
+  "s": "17276",
+  "v": "17276",
+  "missing": false
+ },
+ {
+  "s": "2024-11-19",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "137.05",
+  "v": "137.05",
+  "missing": false
+ },
+ {
+  "s": "21",
+  "v": "21",
+  "missing": false
+ },
+ {
+  "s": "2024-06-28",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "338.60",
+  "v": "338.6",
+  "missing": false
+ },
+ {
+  "s": "0.11",
+  "v": "0.11",
+  "missing": false
+ },
+ {
+  "s": "has, comma \"21\"",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "6170",
+  "v": "6170",
+  "missing": false
+ },
+ {
+  "s": "2023-09-07",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Product 36",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "154.30",
+  "v": "154.3",
+  "missing": false
+ },
+ {
+  "s": "33318",
+  "v": "33318",
+  "missing": false
+ },
+ {
+  "s": "23",
+  "v": "23",
+  "missing": false
+ },
+ {
+  "s": "2023-11-12",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Product 40",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "37",
+  "v": "37",
+  "missing": false
+ },
+ {
+  "s": "287.59",
+  "v": "287.59",
+  "missing": false
+ },
+ {
+  "s": "0.22",
+  "v": "0.22",
+  "missing": false
+ },
+ {
+  "s": "45658",
+  "v": "45658",
+  "missing": false
+ },
+ {
+  "s": "2024-11-16",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "East",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Product 26",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "40.14",
+  "v": "40.14",
+  "missing": false
+ },
+ {
+  "s": "22212",
+  "v": "22212",
+  "missing": false
+ },
+ {
+  "s": "2024-04-28",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Product 12",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "964.54",
+  "v": "964.54",
+  "missing": false
+ },
+ {
+  "s": "14808",
+  "v": "14808",
+  "missing": false
+ },
+ {
+  "s": "26",
+  "v": "26",
+  "missing": false
+ },
+ {
+  "s": "2023-01-05",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Product 30",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "955.41",
+  "v": "955.41",
+  "missing": false
+ },
+ {
+  "s": "9,872",
+  "v": "9872",
+  "missing": false
+ },
+ {
+  "s": "2024-04-09",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "121.12",
+  "v": "121.12",
+  "missing": false
+ },
+ {
+  "s": "has, comma \"27\"",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "2024-04-24",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "38",
+  "v": "38",
+  "missing": false
+ },
+ {
+  "s": "858.50",
+  "v": "858.5",
+  "missing": false
+ },
+ {
+  "s": "0.01",
+  "v": "0.01",
+  "missing": false
+ },
+ {
+  "s": "46892",
+  "v": "46892",
+  "missing": false
+ },
+ {
+  "s": "29",
+  "v": "29",
+  "missing": false
+ },
+ {
+  "s": "2023-02-24",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "869.54",
+  "v": "869.54",
+  "missing": false
+ },
+ {
+  "s": "27,148",
+  "v": "27148",
+  "missing": false
+ },
+ {
+  "s": "2023-05-01",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Product 2",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "298.78",
+  "v": "298.78",
+  "missing": false
+ },
+ {
+  "s": "2024-06-14",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Ålesund",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Product 34",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "92.47",
+  "v": "92.47",
+  "missing": false
+ },
+ {
+  "s": "29,616",
+  "v": "29616",
+  "missing": false
+ },
+ {
+  "s": "32",
+  "v": "32",
+  "missing": false
+ },
+ {
+  "s": "2024-03-18",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "917.28",
+  "v": "917.28",
+  "missing": false
+ },
+ {
+  "s": "0.13",
+  "v": "0.13",
+  "missing": false
+ },
+ {
+  "s": "33",
+  "v": "33",
+  "missing": false
+ },
+ {
+  "s": "2023-02-14",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Product 38",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "510.59",
+  "v": "510.59",
+  "missing": false
+ },
+ {
+  "s": "0.29",
+  "v": "0.29",
+  "missing": false
+ },
+ {
+  "s": "48,126",
+  "v": "48126",
+  "missing": false
+ },
+ {
+  "s": "34",
+  "v": "34",
+  "missing": false
+ },
+ {
+  "s": "2024-02-09",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "394.50",
+  "v": "394.5",
+  "missing": false
+ },
+ {
+  "s": "0.24",
+  "v": "0.24",
+  "missing": false
+ },
+ {
+  "s": "2023-05-15",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Product 7",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "474.13",
+  "v": "474.13",
+  "missing": false
+ },
+ {
+  "s": "35,786",
+  "v": "35786",
+  "missing": false
+ },
+ {
+  "s": "36",
+  "v": "36",
+  "missing": false
+ },
+ {
+  "s": "2024-02-05",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "564.77",
+  "v": "564.77",
+  "missing": false
+ },
+ {
+  "s": "0.21",
+  "v": "0.21",
+  "missing": false
+ },
+ {
+  "s": "2023-02-21",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "618.23",
+  "v": "618.23",
+  "missing": false
+ },
+ {
+  "s": "25914",
+  "v": "25914",
+  "missing": false
+ },
+ {
+  "s": "2024-10-26",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "142.64",
+  "v": "142.64",
+  "missing": false
+ },
+ {
+  "s": "0.28",
+  "v": "0.28",
+  "missing": false
+ },
+ {
+  "s": "2023-06-22",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "857.66",
+  "v": "857.66",
+  "missing": false
+ },
+ {
+  "s": "0.06",
+  "v": "0.06",
+  "missing": false
+ },
+ {
+  "s": "41956",
+  "v": "41956",
+  "missing": false
+ },
+ {
+  "s": "2023-03-01",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "982.03",
+  "v": "982.03",
+  "missing": false
+ },
+ {
+  "s": "41",
+  "v": "41",
+  "missing": false
+ },
+ {
+  "s": "2023-01-29",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "903.24",
+  "v": "903.24",
+  "missing": false
+ },
+ {
+  "s": "0.3",
+  "v": "0.3",
+  "missing": false
+ },
+ {
+  "s": "8638",
+  "v": "8638",
+  "missing": false
+ },
+ {
+  "s": "42",
+  "v": "42",
+  "missing": false
+ },
+ {
+  "s": "2024-03-09",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Product 32",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "996.00",
+  "v": "996",
+  "missing": false
+ },
+ {
+  "s": "0.27",
+  "v": "0.27",
+  "missing": false
+ },
+ {
+  "s": "has, comma \"42\"",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "39488",
+  "v": "39488",
+  "missing": false
+ },
+ {
+  "s": "43",
+  "v": "43",
+  "missing": false
+ },
+ {
+  "s": "2023-11-08",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "841.22",
+  "v": "841.22",
+  "missing": false
+ },
+ {
+  "s": "0.15",
+  "v": "0.15",
+  "missing": false
+ },
+ {
+  "s": "28382",
+  "v": "28382",
+  "missing": false
+ },
+ {
+  "s": "44",
+  "v": "44",
+  "missing": false
+ },
+ {
+  "s": "2024-02-11",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "São Paulo",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "544.49",
+  "v": "544.49",
+  "missing": false
+ },
+ {
+  "s": "0.17",
+  "v": "0.17",
+  "missing": false
+ },
+ {
+  "s": "45",
+  "v": "45",
+  "missing": false
+ },
+ {
+  "s": "2024-04-08",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "302.35",
+  "v": "302.35",
+  "missing": false
+ },
+ {
+  "s": "24,680",
+  "v": "24680",
+  "missing": false
+ },
+ {
+  "s": "46",
+  "v": "46",
+  "missing": false
+ },
+ {
+  "s": "2023-08-29",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "347.52",
+  "v": "347.52",
+  "missing": false
+ },
+ {
+  "s": "47",
+  "v": "47",
+  "missing": false
+ },
+ {
+  "s": "2024-03-31",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Product 20",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "649.03",
+  "v": "649.03",
+  "missing": false
+ },
+ {
+  "s": "40,722",
+  "v": "40722",
+  "missing": false
+ },
+ {
+  "s": "48",
+  "v": "48",
+  "missing": false
+ },
+ {
+  "s": "2023-08-20",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Product 14",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "767.45",
+  "v": "767.45",
+  "missing": false
+ },
+ {
+  "s": "8,638",
+  "v": "8638",
+  "missing": false
+ },
+ {
+  "s": "49",
+  "v": "49",
+  "missing": false
+ },
+ {
+  "s": "2024-01-23",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "675.85",
+  "v": "675.85",
+  "missing": false
+ },
+ {
+  "s": "2023-10-27",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "878.01",
+  "v": "878.01",
+  "missing": false
+ },
+ {
+  "s": "51",
+  "v": "51",
+  "missing": false
+ },
+ {
+  "s": "2023-02-06",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Product 1",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "76.41",
+  "v": "76.41",
+  "missing": false
+ },
+ {
+  "s": "43190",
+  "v": "43190",
+  "missing": false
+ },
+ {
+  "s": "52",
+  "v": "52",
+  "missing": false
+ },
+ {
+  "s": "582.74",
+  "v": "582.74",
+  "missing": false
+ },
+ {
+  "s": "has, comma \"52\"",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "22,212",
+  "v": "22212",
+  "missing": false
+ },
+ {
+  "s": "53",
+  "v": "53",
+  "missing": false
+ },
+ {
+  "s": "2024-04-18",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "679.66",
+  "v": "679.66",
+  "missing": false
+ },
+ {
+  "s": "1234",
+  "v": "1234",
+  "missing": false
+ },
+ {
+  "s": "54",
+  "v": "54",
+  "missing": false
+ },
+ {
+  "s": "2023-07-13",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "919.26",
+  "v": "919.26",
+  "missing": false
+ },
+ {
+  "s": "0.2",
+  "v": "0.2",
+  "missing": false
+ },
+ {
+  "s": "55",
+  "v": "55",
+  "missing": false
+ },
+ {
+  "s": "2024-05-11",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "63.93",
+  "v": "63.93",
+  "missing": false
+ },
+ {
+  "s": "14,808",
+  "v": "14808",
+  "missing": false
+ },
+ {
+  "s": "56",
+  "v": "56",
+  "missing": false
+ },
+ {
+  "s": "2024-08-21",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Product 3",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "150.07",
+  "v": "150.07",
+  "missing": false
+ },
+ {
+  "s": "25,914",
+  "v": "25914",
+  "missing": false
+ },
+ {
+  "s": "57",
+  "v": "57",
+  "missing": false
+ },
+ {
+  "s": "2023-07-02",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "219.22",
+  "v": "219.22",
+  "missing": false
+ },
+ {
+  "s": "has, comma \"57\"",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "-1,234",
+  "v": "-1234",
+  "missing": false
+ },
+ {
+  "s": "58",
+  "v": "58",
+  "missing": false
+ },
+ {
+  "s": "669.71",
+  "v": "669.71",
+  "missing": false
+ },
+ {
+  "s": "44424",
+  "v": "44424",
+  "missing": false
+ },
+ {
+  "s": "59",
+  "v": "59",
+  "missing": false
+ },
+ {
+  "s": "2024-09-22",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "643.30",
+  "v": "643.3",
+  "missing": false
+ },
+ {
+  "s": "41,956",
+  "v": "41956",
+  "missing": false
+ },
+ {
+  "s": "60",
+  "v": "60",
+  "missing": false
+ },
+ {
+  "s": "2024-09-03",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Product 5",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "957.21",
+  "v": "957.21",
+  "missing": false
+ },
+ {
+  "s": "30850",
+  "v": "30850",
+  "missing": false
+ },
+ {
+  "s": "61",
+  "v": "61",
+  "missing": false
+ },
+ {
+  "s": "2024-11-29",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "828.76",
+  "v": "828.76",
+  "missing": false
+ },
+ {
+  "s": "28,382",
+  "v": "28382",
+  "missing": false
+ },
+ {
+  "s": "62",
+  "v": "62",
+  "missing": false
+ },
+ {
+  "s": "2024-07-28",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Product 23",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "97.33",
+  "v": "97.33",
+  "missing": false
+ },
+ {
+  "s": "has, comma \"62\"",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "35786",
+  "v": "35786",
+  "missing": false
+ },
+ {
+  "s": "63",
+  "v": "63",
+  "missing": false
+ },
+ {
+  "s": "2024-03-22",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "459.87",
+  "v": "459.87",
+  "missing": false
+ },
+ {
+  "s": "0.02",
+  "v": "0.02",
+  "missing": false
+ },
+ {
+  "s": "64",
+  "v": "64",
+  "missing": false
+ },
+ {
+  "s": "2023-09-25",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Product 4",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "999.31",
+  "v": "999.31",
+  "missing": false
+ },
+ {
+  "s": "65",
+  "v": "65",
+  "missing": false
+ },
+ {
+  "s": "Product 11",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "367.19",
+  "v": "367.19",
+  "missing": false
+ },
+ {
+  "s": "-2,468",
+  "v": "-2468",
+  "missing": false
+ },
+ {
+  "s": "66",
+  "v": "66",
+  "missing": false
+ },
+ {
+  "s": "2024-07-19",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Product 16",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "334.33",
+  "v": "334.33",
+  "missing": false
+ },
+ {
+  "s": "67",
+  "v": "67",
+  "missing": false
+ },
+ {
+  "s": "2024-03-26",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "948.51",
+  "v": "948.51",
+  "missing": false
+ },
+ {
+  "s": "68",
+  "v": "68",
+  "missing": false
+ },
+ {
+  "s": "2023-11-13",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "913.84",
+  "v": "913.84",
+  "missing": false
+ },
+ {
+  "s": "69",
+  "v": "69",
+  "missing": false
+ },
+ {
+  "s": "2024-07-21",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "853.77",
+  "v": "853.77",
+  "missing": false
+ },
+ {
+  "s": "20,978",
+  "v": "20978",
+  "missing": false
+ },
+ {
+  "s": "70",
+  "v": "70",
+  "missing": false
+ },
+ {
+  "s": "2023-12-08",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "94.48",
+  "v": "94.48",
+  "missing": false
+ },
+ {
+  "s": "11,106",
+  "v": "11106",
+  "missing": false
+ },
+ {
+  "s": "71",
+  "v": "71",
+  "missing": false
+ },
+ {
+  "s": "2024-02-18",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "900.43",
+  "v": "900.43",
+  "missing": false
+ },
+ {
+  "s": "72",
+  "v": "72",
+  "missing": false
+ },
+ {
+  "s": "515.66",
+  "v": "515.66",
+  "missing": false
+ },
+ {
+  "s": "37,020",
+  "v": "37020",
+  "missing": false
+ },
+ {
+  "s": "73",
+  "v": "73",
+  "missing": false
+ },
+ {
+  "s": "2023-01-20",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "540.90",
+  "v": "540.9",
+  "missing": false
+ },
+ {
+  "s": "74",
+  "v": "74",
+  "missing": false
+ },
+ {
+  "s": "2024-06-12",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "195.32",
+  "v": "195.32",
+  "missing": false
+ },
+ {
+  "s": "45,658",
+  "v": "45658",
+  "missing": false
+ },
+ {
+  "s": "75",
+  "v": "75",
+  "missing": false
+ },
+ {
+  "s": "2024-11-26",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "902.94",
+  "v": "902.94",
+  "missing": false
+ },
+ {
+  "s": "19,744",
+  "v": "19744",
+  "missing": false
+ },
+ {
+  "s": "76",
+  "v": "76",
+  "missing": false
+ },
+ {
+  "s": "2023-12-22",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "640.86",
+  "v": "640.86",
+  "missing": false
+ },
+ {
+  "s": "77",
+  "v": "77",
+  "missing": false
+ },
+ {
+  "s": "2023-09-29",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "520.56",
+  "v": "520.56",
+  "missing": false
+ },
+ {
+  "s": "32084",
+  "v": "32084",
+  "missing": false
+ },
+ {
+  "s": "78",
+  "v": "78",
+  "missing": false
+ },
+ {
+  "s": "2023-05-02",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "73.80",
+  "v": "73.8",
+  "missing": false
+ },
+ {
+  "s": "2,468",
+  "v": "2468",
+  "missing": false
+ },
+ {
+  "s": "79",
+  "v": "79",
+  "missing": false
+ },
+ {
+  "s": "2023-09-30",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "883.23",
+  "v": "883.23",
+  "missing": false
+ },
+ {
+  "s": "80",
+  "v": "80",
+  "missing": false
+ },
+ {
+  "s": "2023-03-25",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "745.20",
+  "v": "745.2",
+  "missing": false
+ },
+ {
+  "s": "81",
+  "v": "81",
+  "missing": false
+ },
+ {
+  "s": "2023-05-28",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "35.93",
+  "v": "35.93",
+  "missing": false
+ },
+ {
+  "s": "19744",
+  "v": "19744",
+  "missing": false
+ },
+ {
+  "s": "82",
+  "v": "82",
+  "missing": false
+ },
+ {
+  "s": "2024-04-02",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "696.80",
+  "v": "696.8",
+  "missing": false
+ },
+ {
+  "s": "has, comma \"82\"",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "44,424",
+  "v": "44424",
+  "missing": false
+ },
+ {
+  "s": "83",
+  "v": "83",
+  "missing": false
+ },
+ {
+  "s": "202.34",
+  "v": "202.34",
+  "missing": false
+ },
+ {
+  "s": "24680",
+  "v": "24680",
+  "missing": false
+ },
+ {
+  "s": "84",
+  "v": "84",
+  "missing": false
+ },
+ {
+  "s": "2024-10-04",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "59.65",
+  "v": "59.65",
+  "missing": false
+ },
+ {
+  "s": "has, comma \"84\"",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "12340",
+  "v": "12340",
+  "missing": false
+ },
+ {
+  "s": "85",
+  "v": "85",
+  "missing": false
+ },
+ {
+  "s": "2024-08-08",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "653.71",
+  "v": "653.71",
+  "missing": false
+ },
+ {
+  "s": "3,702",
+  "v": "3702",
+  "missing": false
+ },
+ {
+  "s": "86",
+  "v": "86",
+  "missing": false
+ },
+ {
+  "s": "2024-07-17",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "623.23",
+  "v": "623.23",
+  "missing": false
+ },
+ {
+  "s": "17,276",
+  "v": "17276",
+  "missing": false
+ },
+ {
+  "s": "87",
+  "v": "87",
+  "missing": false
+ },
+ {
+  "s": "555.43",
+  "v": "555.43",
+  "missing": false
+ },
+ {
+  "s": "0.14",
+  "v": "0.14",
+  "missing": false
+ },
+ {
+  "s": "88",
+  "v": "88",
+  "missing": false
+ },
+ {
+  "s": "2024-03-29",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "801.64",
+  "v": "801.64",
+  "missing": false
+ },
+ {
+  "s": "-1234",
+  "v": "-1234",
+  "missing": false
+ },
+ {
+  "s": "89",
+  "v": "89",
+  "missing": false
+ },
+ {
+  "s": "2023-07-22",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Product 8",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "476.27",
+  "v": "476.27",
+  "missing": false
+ },
+ {
+  "s": "38,254",
+  "v": "38254",
+  "missing": false
+ },
+ {
+  "s": "90",
+  "v": "90",
+  "missing": false
+ },
+ {
+  "s": "2023-12-15",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Product 33",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "859.59",
+  "v": "859.59",
+  "missing": false
+ },
+ {
+  "s": "has, comma \"90\"",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "91",
+  "v": "91",
+  "missing": false
+ },
+ {
+  "s": "2023-05-13",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "900.74",
+  "v": "900.74",
+  "missing": false
+ },
+ {
+  "s": "7,404",
+  "v": "7404",
+  "missing": false
+ },
+ {
+  "s": "92",
+  "v": "92",
+  "missing": false
+ },
+ {
+  "s": "2024-06-08",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "122.19",
+  "v": "122.19",
+  "missing": false
+ },
+ {
+  "s": "93",
+  "v": "93",
+  "missing": false
+ },
+ {
+  "s": "252.31",
+  "v": "252.31",
+  "missing": false
+ },
+ {
+  "s": "94",
+  "v": "94",
+  "missing": false
+ },
+ {
+  "s": "2023-10-06",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "827.09",
+  "v": "827.09",
+  "missing": false
+ },
+ {
+  "s": "has, comma \"94\"",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "32,084",
+  "v": "32084",
+  "missing": false
+ },
+ {
+  "s": "95",
+  "v": "95",
+  "missing": false
+ },
+ {
+  "s": "2023-10-04",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "505.36",
+  "v": "505.36",
+  "missing": false
+ },
+ {
+  "s": "20978",
+  "v": "20978",
+  "missing": false
+ },
+ {
+  "s": "96",
+  "v": "96",
+  "missing": false
+ },
+ {
+  "s": "2023-04-30",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Product 9",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "684.91",
+  "v": "684.91",
+  "missing": false
+ },
+ {
+  "s": "has, comma \"96\"",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "97",
+  "v": "97",
+  "missing": false
+ },
+ {
+  "s": "2023-03-12",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "744.61",
+  "v": "744.61",
+  "missing": false
+ },
+ {
+  "s": "98",
+  "v": "98",
+  "missing": false
+ },
+ {
+  "s": "2023-09-12",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "886.32",
+  "v": "886.32",
+  "missing": false
+ },
+ {
+  "s": "0.07",
+  "v": "0.07",
+  "missing": false
+ },
+ {
+  "s": "99",
+  "v": "99",
+  "missing": false
+ },
+ {
+  "s": "2024-03-06",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "776.13",
+  "v": "776.13",
+  "missing": false
+ },
+ {
+  "s": "100",
+  "v": "100",
+  "missing": false
+ },
+ {
+  "s": "2024-06-25",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Product 24",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "515.86",
+  "v": "515.86",
+  "missing": false
+ },
+ {
+  "s": "43,190",
+  "v": "43190",
+  "missing": false
+ },
+ {
+  "s": "101",
+  "v": "101",
+  "missing": false
+ },
+ {
+  "s": "2023-04-16",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "945.05",
+  "v": "945.05",
+  "missing": false
+ },
+ {
+  "s": "0.16",
+  "v": "0.16",
+  "missing": false
+ },
+ {
+  "s": "102",
+  "v": "102",
+  "missing": false
+ },
+ {
+  "s": "372.30",
+  "v": "372.3",
+  "missing": false
+ },
+ {
+  "s": "has, comma \"102\"",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "103",
+  "v": "103",
+  "missing": false
+ },
+ {
+  "s": "2024-07-24",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "616.84",
+  "v": "616.84",
+  "missing": false
+ },
+ {
+  "s": "104",
+  "v": "104",
+  "missing": false
+ },
+ {
+  "s": "2023-03-26",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "260.79",
+  "v": "260.79",
+  "missing": false
+ },
+ {
+  "s": "105",
+  "v": "105",
+  "missing": false
+ },
+ {
+  "s": "2024-01-12",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "724.77",
+  "v": "724.77",
+  "missing": false
+ },
+ {
+  "s": "40722",
+  "v": "40722",
+  "missing": false
+ },
+ {
+  "s": "106",
+  "v": "106",
+  "missing": false
+ },
+ {
+  "s": "2024-11-08",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "299.65",
+  "v": "299.65",
+  "missing": false
+ },
+ {
+  "s": "107",
+  "v": "107",
+  "missing": false
+ },
+ {
+  "s": "2023-07-25",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "507.45",
+  "v": "507.45",
+  "missing": false
+ },
+ {
+  "s": "0.18",
+  "v": "0.18",
+  "missing": false
+ },
+ {
+  "s": "has, comma \"107\"",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "108",
+  "v": "108",
+  "missing": false
+ },
+ {
+  "s": "2023-10-25",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "758.55",
+  "v": "758.55",
+  "missing": false
+ },
+ {
+  "s": "109",
+  "v": "109",
+  "missing": false
+ },
+ {
+  "s": "2023-12-12",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "377.32",
+  "v": "377.32",
+  "missing": false
+ },
+ {
+  "s": "39,488",
+  "v": "39488",
+  "missing": false
+ },
+ {
+  "s": "110",
+  "v": "110",
+  "missing": false
+ },
+ {
+  "s": "2023-02-16",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "732.72",
+  "v": "732.72",
+  "missing": false
+ },
+ {
+  "s": "111",
+  "v": "111",
+  "missing": false
+ },
+ {
+  "s": "2023-11-27",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "502.77",
+  "v": "502.77",
+  "missing": false
+ },
+ {
+  "s": "112",
+  "v": "112",
+  "missing": false
+ },
+ {
+  "s": "2023-12-14",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "626.22",
+  "v": "626.22",
+  "missing": false
+ },
+ {
+  "s": "4,936",
+  "v": "4936",
+  "missing": false
+ },
+ {
+  "s": "113",
+  "v": "113",
+  "missing": false
+ },
+ {
+  "s": "2023-02-28",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "463.73",
+  "v": "463.73",
+  "missing": false
+ },
+ {
+  "s": "has, comma \"113\"",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "114",
+  "v": "114",
+  "missing": false
+ },
+ {
+  "s": "2023-02-08",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "763.88",
+  "v": "763.88",
+  "missing": false
+ },
+ {
+  "s": "115",
+  "v": "115",
+  "missing": false
+ },
+ {
+  "s": "565.44",
+  "v": "565.44",
+  "missing": false
+ },
+ {
+  "s": "116",
+  "v": "116",
+  "missing": false
+ },
+ {
+  "s": "2024-03-04",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "14.08",
+  "v": "14.08",
+  "missing": false
+ },
+ {
+  "s": "117",
+  "v": "117",
+  "missing": false
+ },
+ {
+  "s": "2024-02-04",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "64.39",
+  "v": "64.39",
+  "missing": false
+ },
+ {
+  "s": "118",
+  "v": "118",
+  "missing": false
+ },
+ {
+  "s": "2023-07-20",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "585.42",
+  "v": "585.42",
+  "missing": false
+ },
+ {
+  "s": "has, comma \"118\"",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "119",
+  "v": "119",
+  "missing": false
+ },
+ {
+  "s": "2024-06-13",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "878.05",
+  "v": "878.05",
+  "missing": false
+ },
+ {
+  "s": "has, comma \"119\"",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "120",
+  "v": "120",
+  "missing": false
+ },
+ {
+  "s": "2024-03-19",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "654.96",
+  "v": "654.96",
+  "missing": false
+ },
+ {
+  "s": "121",
+  "v": "121",
+  "missing": false
+ },
+ {
+  "s": "2023-06-21",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "219.44",
+  "v": "219.44",
+  "missing": false
+ },
+ {
+  "s": "has, comma \"121\"",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "122",
+  "v": "122",
+  "missing": false
+ },
+ {
+  "s": "585.06",
+  "v": "585.06",
+  "missing": false
+ },
+ {
+  "s": "123",
+  "v": "123",
+  "missing": false
+ },
+ {
+  "s": "2023-10-12",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "183.90",
+  "v": "183.9",
+  "missing": false
+ },
+ {
+  "s": "37020",
+  "v": "37020",
+  "missing": false
+ },
+ {
+  "s": "124",
+  "v": "124",
+  "missing": false
+ },
+ {
+  "s": "2023-07-04",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "247.48",
+  "v": "247.48",
+  "missing": false
+ },
+ {
+  "s": "125",
+  "v": "125",
+  "missing": false
+ },
+ {
+  "s": "640.39",
+  "v": "640.39",
+  "missing": false
+ },
+ {
+  "s": "126",
+  "v": "126",
+  "missing": false
+ },
+ {
+  "s": "2024-09-12",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "12.96",
+  "v": "12.96",
+  "missing": false
+ },
+ {
+  "s": "127",
+  "v": "127",
+  "missing": false
+ },
+ {
+  "s": "2023-01-10",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "999.19",
+  "v": "999.19",
+  "missing": false
+ },
+ {
+  "s": "128",
+  "v": "128",
+  "missing": false
+ },
+ {
+  "s": "2024-02-25",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "208.60",
+  "v": "208.6",
+  "missing": false
+ },
+ {
+  "s": "129",
+  "v": "129",
+  "missing": false
+ },
+ {
+  "s": "823.13",
+  "v": "823.13",
+  "missing": false
+ },
+ {
+  "s": "has, comma \"129\"",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "130",
+  "v": "130",
+  "missing": false
+ },
+ {
+  "s": "388.28",
+  "v": "388.28",
+  "missing": false
+ },
+ {
+  "s": "131",
+  "v": "131",
+  "missing": false
+ },
+ {
+  "s": "2024-02-17",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Product 25",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "654.33",
+  "v": "654.33",
+  "missing": false
+ },
+ {
+  "s": "132",
+  "v": "132",
+  "missing": false
+ },
+ {
+  "s": "2024-08-17",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "531.49",
+  "v": "531.49",
+  "missing": false
+ },
+ {
+  "s": "3702",
+  "v": "3702",
+  "missing": false
+ },
+ {
+  "s": "133",
+  "v": "133",
+  "missing": false
+ },
+ {
+  "s": "2023-04-22",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "82.31",
+  "v": "82.31",
+  "missing": false
+ },
+ {
+  "s": "134",
+  "v": "134",
+  "missing": false
+ },
+ {
+  "s": "2024-04-23",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "977.04",
+  "v": "977.04",
+  "missing": false
+ },
+ {
+  "s": "135",
+  "v": "135",
+  "missing": false
+ },
+ {
+  "s": "2024-11-06",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "299.25",
+  "v": "299.25",
+  "missing": false
+ },
+ {
+  "s": "136",
+  "v": "136",
+  "missing": false
+ },
+ {
+  "s": "2023-05-19",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Product 6",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "17.02",
+  "v": "17.02",
+  "missing": false
+ },
+ {
+  "s": "has, comma \"136\"",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "137",
+  "v": "137",
+  "missing": false
+ },
+ {
+  "s": "541.97",
+  "v": "541.97",
+  "missing": false
+ },
+ {
+  "s": "has, comma \"137\"",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "138",
+  "v": "138",
+  "missing": false
+ },
+ {
+  "s": "2024-09-23",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "553.42",
+  "v": "553.42",
+  "missing": false
+ },
+ {
+  "s": "139",
+  "v": "139",
+  "missing": false
+ },
+ {
+  "s": "2024-01-05",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "791.24",
+  "v": "791.24",
+  "missing": false
+ },
+ {
+  "s": "140",
+  "v": "140",
+  "missing": false
+ },
+ {
+  "s": "2023-04-10",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "703.38",
+  "v": "703.38",
+  "missing": false
+ },
+ {
+  "s": "141",
+  "v": "141",
+  "missing": false
+ },
+ {
+  "s": "2023-06-14",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "356.86",
+  "v": "356.86",
+  "missing": false
+ },
+ {
+  "s": "142",
+  "v": "142",
+  "missing": false
+ },
+ {
+  "s": "2023-04-20",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "295.00",
+  "v": "295",
+  "missing": false
+ },
+ {
+  "s": "13574",
+  "v": "13574",
+  "missing": false
+ },
+ {
+  "s": "143",
+  "v": "143",
+  "missing": false
+ },
+ {
+  "s": "2023-11-19",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "699.54",
+  "v": "699.54",
+  "missing": false
+ },
+ {
+  "s": "144",
+  "v": "144",
+  "missing": false
+ },
+ {
+  "s": "131.64",
+  "v": "131.64",
+  "missing": false
+ },
+ {
+  "s": "145",
+  "v": "145",
+  "missing": false
+ },
+ {
+  "s": "841.41",
+  "v": "841.41",
+  "missing": false
+ },
+ {
+  "s": "146",
+  "v": "146",
+  "missing": false
+ },
+ {
+  "s": "2024-09-19",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "889.76",
+  "v": "889.76",
+  "missing": false
+ },
+ {
+  "s": "147",
+  "v": "147",
+  "missing": false
+ },
+ {
+  "s": "150.48",
+  "v": "150.48",
+  "missing": false
+ },
+ {
+  "s": "has, comma \"147\"",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "148",
+  "v": "148",
+  "missing": false
+ },
+ {
+  "s": "2023-05-18",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "982.79",
+  "v": "982.79",
+  "missing": false
+ },
+ {
+  "s": "149",
+  "v": "149",
+  "missing": false
+ },
+ {
+  "s": "2023-08-27",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "367.34",
+  "v": "367.34",
+  "missing": false
+ },
+ {
+  "s": "has, comma \"149\"",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "150",
+  "v": "150",
+  "missing": false
+ },
+ {
+  "s": "2023-09-10",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "528.98",
+  "v": "528.98",
+  "missing": false
+ },
+ {
+  "s": "151",
+  "v": "151",
+  "missing": false
+ },
+ {
+  "s": "2023-03-17",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "840.44",
+  "v": "840.44",
+  "missing": false
+ },
+ {
+  "s": "152",
+  "v": "152",
+  "missing": false
+ },
+ {
+  "s": "2024-02-06",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "123.13",
+  "v": "123.13",
+  "missing": false
+ },
+ {
+  "s": "has, comma \"152\"",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "153",
+  "v": "153",
+  "missing": false
+ },
+ {
+  "s": "2023-08-19",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "524.72",
+  "v": "524.72",
+  "missing": false
+ },
+ {
+  "s": "154",
+  "v": "154",
+  "missing": false
+ },
+ {
+  "s": "493.27",
+  "v": "493.27",
+  "missing": false
+ },
+ {
+  "s": "155",
+  "v": "155",
+  "missing": false
+ },
+ {
+  "s": "198.47",
+  "v": "198.47",
+  "missing": false
+ },
+ {
+  "s": "156",
+  "v": "156",
+  "missing": false
+ },
+ {
+  "s": "2024-03-12",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "666.49",
+  "v": "666.49",
+  "missing": false
+ },
+ {
+  "s": "157",
+  "v": "157",
+  "missing": false
+ },
+ {
+  "s": "2024-08-24",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "224.68",
+  "v": "224.68",
+  "missing": false
+ },
+ {
+  "s": "158",
+  "v": "158",
+  "missing": false
+ },
+ {
+  "s": "2023-04-13",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "820.13",
+  "v": "820.13",
+  "missing": false
+ },
+ {
+  "s": "159",
+  "v": "159",
+  "missing": false
+ },
+ {
+  "s": "2023-10-14",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "262.47",
+  "v": "262.47",
+  "missing": false
+ },
+ {
+  "s": "160",
+  "v": "160",
+  "missing": false
+ },
+ {
+  "s": "2023-05-27",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "683.59",
+  "v": "683.59",
+  "missing": false
+ },
+ {
+  "s": "161",
+  "v": "161",
+  "missing": false
+ },
+ {
+  "s": "2024-04-27",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "256.74",
+  "v": "256.74",
+  "missing": false
+ },
+ {
+  "s": "162",
+  "v": "162",
+  "missing": false
+ },
+ {
+  "s": "2023-10-26",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "49.70",
+  "v": "49.7",
+  "missing": false
+ },
+ {
+  "s": "163",
+  "v": "163",
+  "missing": false
+ },
+ {
+  "s": "2024-07-13",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "238.44",
+  "v": "238.44",
+  "missing": false
+ },
+ {
+  "s": "has, comma \"163\"",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "164",
+  "v": "164",
+  "missing": false
+ },
+ {
+  "s": "2023-03-16",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "383.27",
+  "v": "383.27",
+  "missing": false
+ },
+ {
+  "s": "34552",
+  "v": "34552",
+  "missing": false
+ },
+ {
+  "s": "165",
+  "v": "165",
+  "missing": false
+ },
+ {
+  "s": "2024-09-25",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "98.38",
+  "v": "98.38",
+  "missing": false
+ },
+ {
+  "s": "166",
+  "v": "166",
+  "missing": false
+ },
+ {
+  "s": "2024-02-21",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "357.04",
+  "v": "357.04",
+  "missing": false
+ },
+ {
+  "s": "167",
+  "v": "167",
+  "missing": false
+ },
+ {
+  "s": "930.41",
+  "v": "930.41",
+  "missing": false
+ },
+ {
+  "s": "168",
+  "v": "168",
+  "missing": false
+ },
+ {
+  "s": "2023-05-26",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "945.04",
+  "v": "945.04",
+  "missing": false
+ },
+ {
+  "s": "169",
+  "v": "169",
+  "missing": false
+ },
+ {
+  "s": "801.14",
+  "v": "801.14",
+  "missing": false
+ },
+ {
+  "s": "170",
+  "v": "170",
+  "missing": false
+ },
+ {
+  "s": "2023-12-30",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "311.91",
+  "v": "311.91",
+  "missing": false
+ },
+ {
+  "s": "has, comma \"170\"",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "171",
+  "v": "171",
+  "missing": false
+ },
+ {
+  "s": "2023-02-09",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "234.62",
+  "v": "234.62",
+  "missing": false
+ },
+ {
+  "s": "172",
+  "v": "172",
+  "missing": false
+ },
+ {
+  "s": "2024-11-18",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "469.06",
+  "v": "469.06",
+  "missing": false
+ },
+ {
+  "s": "173",
+  "v": "173",
+  "missing": false
+ },
+ {
+  "s": "2024-08-31",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "86.19",
+  "v": "86.19",
+  "missing": false
+ },
+ {
+  "s": "174",
+  "v": "174",
+  "missing": false
+ },
+ {
+  "s": "2023-08-16",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "373.02",
+  "v": "373.02",
+  "missing": false
+ },
+ {
+  "s": "175",
+  "v": "175",
+  "missing": false
+ },
+ {
+  "s": "2024-11-24",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "391.71",
+  "v": "391.71",
+  "missing": false
+ },
+ {
+  "s": "176",
+  "v": "176",
+  "missing": false
+ },
+ {
+  "s": "2024-10-06",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "262.12",
+  "v": "262.12",
+  "missing": false
+ },
+ {
+  "s": "177",
+  "v": "177",
+  "missing": false
+ },
+ {
+  "s": "2024-09-07",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "326.34",
+  "v": "326.34",
+  "missing": false
+ },
+ {
+  "s": "178",
+  "v": "178",
+  "missing": false
+ },
+ {
+  "s": "2024-01-10",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "589.72",
+  "v": "589.72",
+  "missing": false
+ },
+ {
+  "s": "30,850",
+  "v": "30850",
+  "missing": false
+ },
+ {
+  "s": "179",
+  "v": "179",
+  "missing": false
+ },
+ {
+  "s": "2024-05-28",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "473.85",
+  "v": "473.85",
+  "missing": false
+ },
+ {
+  "s": "180",
+  "v": "180",
+  "missing": false
+ },
+ {
+  "s": "2023-04-25",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "719.51",
+  "v": "719.51",
+  "missing": false
+ },
+ {
+  "s": "181",
+  "v": "181",
+  "missing": false
+ },
+ {
+  "s": "2024-10-18",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "299.34",
+  "v": "299.34",
+  "missing": false
+ },
+ {
+  "s": "182",
+  "v": "182",
+  "missing": false
+ },
+ {
+  "s": "2023-06-17",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "441.67",
+  "v": "441.67",
+  "missing": false
+ },
+ {
+  "s": "183",
+  "v": "183",
+  "missing": false
+ },
+ {
+  "s": "903.59",
+  "v": "903.59",
+  "missing": false
+ },
+ {
+  "s": "184",
+  "v": "184",
+  "missing": false
+ },
+ {
+  "s": "24.38",
+  "v": "24.38",
+  "missing": false
+ },
+ {
+  "s": "185",
+  "v": "185",
+  "missing": false
+ },
+ {
+  "s": "955.71",
+  "v": "955.71",
+  "missing": false
+ },
+ {
+  "s": "186",
+  "v": "186",
+  "missing": false
+ },
+ {
+  "s": "2024-01-01",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "389.96",
+  "v": "389.96",
+  "missing": false
+ },
+ {
+  "s": "187",
+  "v": "187",
+  "missing": false
+ },
+ {
+  "s": "672.99",
+  "v": "672.99",
+  "missing": false
+ },
+ {
+  "s": "has, comma \"187\"",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "188",
+  "v": "188",
+  "missing": false
+ },
+ {
+  "s": "2024-10-08",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "471.25",
+  "v": "471.25",
+  "missing": false
+ },
+ {
+  "s": "189",
+  "v": "189",
+  "missing": false
+ },
+ {
+  "s": "2023-02-26",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "665.29",
+  "v": "665.29",
+  "missing": false
+ },
+ {
+  "s": "190",
+  "v": "190",
+  "missing": false
+ },
+ {
+  "s": "281.45",
+  "v": "281.45",
+  "missing": false
+ },
+ {
+  "s": "191",
+  "v": "191",
+  "missing": false
+ },
+ {
+  "s": "2023-12-03",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "437.74",
+  "v": "437.74",
+  "missing": false
+ },
+ {
+  "s": "23446",
+  "v": "23446",
+  "missing": false
+ },
+ {
+  "s": "192",
+  "v": "192",
+  "missing": false
+ },
+ {
+  "s": "2023-06-18",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "119.60",
+  "v": "119.6",
+  "missing": false
+ },
+ {
+  "s": "193",
+  "v": "193",
+  "missing": false
+ },
+ {
+  "s": "2023-11-01",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "762.84",
+  "v": "762.84",
+  "missing": false
+ },
+ {
+  "s": "194",
+  "v": "194",
+  "missing": false
+ },
+ {
+  "s": "2024-08-20",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "522.17",
+  "v": "522.17",
+  "missing": false
+ },
+ {
+  "s": "195",
+  "v": "195",
+  "missing": false
+ },
+ {
+  "s": "537.61",
+  "v": "537.61",
+  "missing": false
+ },
+ {
+  "s": "has, comma \"195\"",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "196",
+  "v": "196",
+  "missing": false
+ },
+ {
+  "s": "2023-07-01",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "830.41",
+  "v": "830.41",
+  "missing": false
+ },
+ {
+  "s": "197",
+  "v": "197",
+  "missing": false
+ },
+ {
+  "s": "2023-05-08",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "100.20",
+  "v": "100.2",
+  "missing": false
+ },
+ {
+  "s": "198",
+  "v": "198",
+  "missing": false
+ },
+ {
+  "s": "2024-04-11",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "250.10",
+  "v": "250.1",
+  "missing": false
+ },
+ {
+  "s": "199",
+  "v": "199",
+  "missing": false
+ },
+ {
+  "s": "2023-05-20",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "346.83",
+  "v": "346.83",
+  "missing": false
+ },
+ {
+  "s": "200",
+  "v": "200",
+  "missing": false
+ },
+ {
+  "s": "2024-11-11",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "832.09",
+  "v": "832.09",
+  "missing": false
+ },
+ {
+  "s": "201",
+  "v": "201",
+  "missing": false
+ },
+ {
+  "s": "2024-10-14",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "114.00",
+  "v": "114",
+  "missing": false
+ },
+ {
+  "s": "202",
+  "v": "202",
+  "missing": false
+ },
+ {
+  "s": "2024-10-07",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "831.78",
+  "v": "831.78",
+  "missing": false
+ },
+ {
+  "s": "203",
+  "v": "203",
+  "missing": false
+ },
+ {
+  "s": "2024-08-29",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "708.61",
+  "v": "708.61",
+  "missing": false
+ },
+ {
+  "s": "6,170",
+  "v": "6170",
+  "missing": false
+ },
+ {
+  "s": "204",
+  "v": "204",
+  "missing": false
+ },
+ {
+  "s": "471.58",
+  "v": "471.58",
+  "missing": false
+ },
+ {
+  "s": "205",
+  "v": "205",
+  "missing": false
+ },
+ {
+  "s": "2023-07-15",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "383.13",
+  "v": "383.13",
+  "missing": false
+ },
+ {
+  "s": "206",
+  "v": "206",
+  "missing": false
+ },
+ {
+  "s": "2023-08-01",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "799.18",
+  "v": "799.18",
+  "missing": false
+ },
+ {
+  "s": "207",
+  "v": "207",
+  "missing": false
+ },
+ {
+  "s": "2023-11-20",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "956.16",
+  "v": "956.16",
+  "missing": false
+ },
+ {
+  "s": "208",
+  "v": "208",
+  "missing": false
+ },
+ {
+  "s": "698.14",
+  "v": "698.14",
+  "missing": false
+ },
+ {
+  "s": "209",
+  "v": "209",
+  "missing": false
+ },
+ {
+  "s": "2024-10-21",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "549.69",
+  "v": "549.69",
+  "missing": false
+ },
+ {
+  "s": "210",
+  "v": "210",
+  "missing": false
+ },
+ {
+  "s": "2023-11-10",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "536.68",
+  "v": "536.68",
+  "missing": false
+ },
+ {
+  "s": "211",
+  "v": "211",
+  "missing": false
+ },
+ {
+  "s": "2023-10-18",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "342.19",
+  "v": "342.19",
+  "missing": false
+ },
+ {
+  "s": "16,042",
+  "v": "16042",
+  "missing": false
+ },
+ {
+  "s": "212",
+  "v": "212",
+  "missing": false
+ },
+ {
+  "s": "2024-04-20",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "301.40",
+  "v": "301.4",
+  "missing": false
+ },
+ {
+  "s": "213",
+  "v": "213",
+  "missing": false
+ },
+ {
+  "s": "2024-10-13",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "724.68",
+  "v": "724.68",
+  "missing": false
+ },
+ {
+  "s": "214",
+  "v": "214",
+  "missing": false
+ },
+ {
+  "s": "2023-10-05",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "110.37",
+  "v": "110.37",
+  "missing": false
+ },
+ {
+  "s": "215",
+  "v": "215",
+  "missing": false
+ },
+ {
+  "s": "2023-08-14",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "936.95",
+  "v": "936.95",
+  "missing": false
+ },
+ {
+  "s": "216",
+  "v": "216",
+  "missing": false
+ },
+ {
+  "s": "2023-08-11",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "422.58",
+  "v": "422.58",
+  "missing": false
+ },
+ {
+  "s": "has, comma \"216\"",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "217",
+  "v": "217",
+  "missing": false
+ },
+ {
+  "s": "2023-05-10",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "340.31",
+  "v": "340.31",
+  "missing": false
+ },
+ {
+  "s": "218",
+  "v": "218",
+  "missing": false
+ },
+ {
+  "s": "461.17",
+  "v": "461.17",
+  "missing": false
+ },
+ {
+  "s": "219",
+  "v": "219",
+  "missing": false
+ },
+ {
+  "s": "692.04",
+  "v": "692.04",
+  "missing": false
+ },
+ {
+  "s": "220",
+  "v": "220",
+  "missing": false
+ },
+ {
+  "s": "2024-09-08",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "137.32",
+  "v": "137.32",
+  "missing": false
+ },
+ {
+  "s": "46,892",
+  "v": "46892",
+  "missing": false
+ },
+ {
+  "s": "221",
+  "v": "221",
+  "missing": false
+ },
+ {
+  "s": "2024-05-30",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "572.54",
+  "v": "572.54",
+  "missing": false
+ },
+ {
+  "s": "222",
+  "v": "222",
+  "missing": false
+ },
+ {
+  "s": "939.34",
+  "v": "939.34",
+  "missing": false
+ },
+ {
+  "s": "223",
+  "v": "223",
+  "missing": false
+ },
+ {
+  "s": "2023-01-25",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "478.25",
+  "v": "478.25",
+  "missing": false
+ },
+ {
+  "s": "224",
+  "v": "224",
+  "missing": false
+ },
+ {
+  "s": "794.02",
+  "v": "794.02",
+  "missing": false
+ },
+ {
+  "s": "49,360",
+  "v": "49360",
+  "missing": false
+ },
+ {
+  "s": "225",
+  "v": "225",
+  "missing": false
+ },
+ {
+  "s": "2024-09-14",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "458.45",
+  "v": "458.45",
+  "missing": false
+ },
+ {
+  "s": "226",
+  "v": "226",
+  "missing": false
+ },
+ {
+  "s": "2023-02-12",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "944.84",
+  "v": "944.84",
+  "missing": false
+ },
+ {
+  "s": "227",
+  "v": "227",
+  "missing": false
+ },
+ {
+  "s": "635.32",
+  "v": "635.32",
+  "missing": false
+ },
+ {
+  "s": "228",
+  "v": "228",
+  "missing": false
+ },
+ {
+  "s": "2024-01-30",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "63.02",
+  "v": "63.02",
+  "missing": false
+ },
+ {
+  "s": "229",
+  "v": "229",
+  "missing": false
+ },
+ {
+  "s": "2023-01-15",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "821.97",
+  "v": "821.97",
+  "missing": false
+ },
+ {
+  "s": "230",
+  "v": "230",
+  "missing": false
+ },
+ {
+  "s": "2024-02-15",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "872.57",
+  "v": "872.57",
+  "missing": false
+ },
+ {
+  "s": "231",
+  "v": "231",
+  "missing": false
+ },
+ {
+  "s": "2024-10-09",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "493.96",
+  "v": "493.96",
+  "missing": false
+ },
+ {
+  "s": "232",
+  "v": "232",
+  "missing": false
+ },
+ {
+  "s": "2023-03-04",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "442.55",
+  "v": "442.55",
+  "missing": false
+ },
+ {
+  "s": "233",
+  "v": "233",
+  "missing": false
+ },
+ {
+  "s": "687.27",
+  "v": "687.27",
+  "missing": false
+ },
+ {
+  "s": "234",
+  "v": "234",
+  "missing": false
+ },
+ {
+  "s": "2024-04-14",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "394.04",
+  "v": "394.04",
+  "missing": false
+ },
+ {
+  "s": "235",
+  "v": "235",
+  "missing": false
+ },
+ {
+  "s": "2024-06-26",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "838.99",
+  "v": "838.99",
+  "missing": false
+ },
+ {
+  "s": "236",
+  "v": "236",
+  "missing": false
+ },
+ {
+  "s": "2024-05-12",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "814.01",
+  "v": "814.01",
+  "missing": false
+ },
+ {
+  "s": "237",
+  "v": "237",
+  "missing": false
+ },
+ {
+  "s": "373.22",
+  "v": "373.22",
+  "missing": false
+ },
+ {
+  "s": "has, comma \"237\"",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "238",
+  "v": "238",
+  "missing": false
+ },
+ {
+  "s": "93.84",
+  "v": "93.84",
+  "missing": false
+ },
+ {
+  "s": "239",
+  "v": "239",
+  "missing": false
+ },
+ {
+  "s": "2024-03-15",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "790.44",
+  "v": "790.44",
+  "missing": false
+ },
+ {
+  "s": "240",
+  "v": "240",
+  "missing": false
+ },
+ {
+  "s": "998.08",
+  "v": "998.08",
+  "missing": false
+ },
+ {
+  "s": "241",
+  "v": "241",
+  "missing": false
+ },
+ {
+  "s": "2023-12-02",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "55.31",
+  "v": "55.31",
+  "missing": false
+ },
+ {
+  "s": "242",
+  "v": "242",
+  "missing": false
+ },
+ {
+  "s": "815.73",
+  "v": "815.73",
+  "missing": false
+ },
+ {
+  "s": "243",
+  "v": "243",
+  "missing": false
+ },
+ {
+  "s": "2024-10-29",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "784.27",
+  "v": "784.27",
+  "missing": false
+ },
+ {
+  "s": "244",
+  "v": "244",
+  "missing": false
+ },
+ {
+  "s": "2024-07-02",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "126.47",
+  "v": "126.47",
+  "missing": false
+ },
+ {
+  "s": "has, comma \"244\"",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "245",
+  "v": "245",
+  "missing": false
+ },
+ {
+  "s": "2023-07-31",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "9872",
+  "v": "9872",
+  "missing": false
+ },
+ {
+  "s": "246",
+  "v": "246",
+  "missing": false
+ },
+ {
+  "s": "2023-12-11",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "139.45",
+  "v": "139.45",
+  "missing": false
+ },
+ {
+  "s": "247",
+  "v": "247",
+  "missing": false
+ },
+ {
+  "s": "2023-06-05",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "356.36",
+  "v": "356.36",
+  "missing": false
+ },
+ {
+  "s": "248",
+  "v": "248",
+  "missing": false
+ },
+ {
+  "s": "283.60",
+  "v": "283.6",
+  "missing": false
+ },
+ {
+  "s": "249",
+  "v": "249",
+  "missing": false
+ },
+ {
+  "s": "2024-05-17",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "395.39",
+  "v": "395.39",
+  "missing": false
+ },
+ {
+  "s": "has, comma \"249\"",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "250",
+  "v": "250",
+  "missing": false
+ },
+ {
+  "s": "2023-07-03",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "939.24",
+  "v": "939.24",
+  "missing": false
+ },
+ {
+  "s": "251",
+  "v": "251",
+  "missing": false
+ },
+ {
+  "s": "2024-05-23",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "230.90",
+  "v": "230.9",
+  "missing": false
+ },
+ {
+  "s": "has, comma \"251\"",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "252",
+  "v": "252",
+  "missing": false
+ },
+ {
+  "s": "236.20",
+  "v": "236.2",
+  "missing": false
+ },
+ {
+  "s": "253",
+  "v": "253",
+  "missing": false
+ },
+ {
+  "s": "2024-02-24",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "139.85",
+  "v": "139.85",
+  "missing": false
+ },
+ {
+  "s": "254",
+  "v": "254",
+  "missing": false
+ },
+ {
+  "s": "2024-04-17",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "995.58",
+  "v": "995.58",
+  "missing": false
+ },
+ {
+  "s": "255",
+  "v": "255",
+  "missing": false
+ },
+ {
+  "s": "2023-04-09",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "591.18",
+  "v": "591.18",
+  "missing": false
+ },
+ {
+  "s": "256",
+  "v": "256",
+  "missing": false
+ },
+ {
+  "s": "2023-03-06",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "643.63",
+  "v": "643.63",
+  "missing": false
+ },
+ {
+  "s": "13,574",
+  "v": "13574",
+  "missing": false
+ },
+ {
+  "s": "257",
+  "v": "257",
+  "missing": false
+ },
+ {
+  "s": "2024-08-07",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "643.72",
+  "v": "643.72",
+  "missing": false
+ },
+ {
+  "s": "258",
+  "v": "258",
+  "missing": false
+ },
+ {
+  "s": "2024-01-22",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "886.70",
+  "v": "886.7",
+  "missing": false
+ },
+ {
+  "s": "259",
+  "v": "259",
+  "missing": false
+ },
+ {
+  "s": "2024-11-12",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "108.96",
+  "v": "108.96",
+  "missing": false
+ },
+ {
+  "s": "260",
+  "v": "260",
+  "missing": false
+ },
+ {
+  "s": "2024-03-08",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "270.27",
+  "v": "270.27",
+  "missing": false
+ },
+ {
+  "s": "date",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "region",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "product",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "qty",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "price",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "discount",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "active",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "note",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "revenue",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "A",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "B",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "item",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "2021",
+  "v": "2021",
+  "missing": false
+ },
+ {
+  "s": "2020",
+  "v": "2020",
+  "missing": false
+ },
+ {
+  "s": "__proto__",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "constructor",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "g0",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "g1",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "g2",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "g3",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "g4",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "g5",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "g6",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "g7",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "g8",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "g9",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "g10",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "g11",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "g12",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "g13",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "g14",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "g15",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "g16",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "g17",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "g18",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "g19",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "g20",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "g21",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "g22",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "g23",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "g24",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "g25",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "g26",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "g27",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "g28",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "g29",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "g30",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "g31",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "g32",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "g33",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "g34",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "g35",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "g36",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "cat",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "val",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "123456789012345678901",
+  "v": "123456789012345680000",
+  "missing": false
+ },
+ {
+  "s": "0.000001",
+  "v": "0.000001",
+  "missing": false
+ },
+ {
+  "s": "1e-300",
+  "v": "1e-300",
+  "missing": false
+ },
+ {
+  "s": "1e308",
+  "v": "1e+308",
+  "missing": false
+ },
+ {
+  "s": "-1e-310",
+  "v": "-1e-310",
+  "missing": false
+ },
+ {
+  "s": "big",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "small",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "-5",
+  "v": "-5",
+  "missing": false
+ },
+ {
+  "s": "-3",
+  "v": "-3",
+  "missing": false
+ },
+ {
+  "s": "ten",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "0b11",
+  "v": "3",
+  "missing": false
+ },
+ {
+  "s": "eleven",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "twelve",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "code",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "label",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Mar",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "2020-03-01",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Jan",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "2020-01-01",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Feb",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "2020-02-01",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "month",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "sales",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "when",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "2010",
+  "v": "2010",
+  "missing": false
+ },
+ {
+  "s": "2000",
+  "v": "2000",
+  "missing": false
+ },
+ {
+  "s": "1990",
+  "v": "1990",
+  "missing": false
+ },
+ {
+  "s": "2005",
+  "v": "2005",
+  "missing": false
+ },
+ {
+  "s": "year",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "1\t2",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "4\t5",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "a\tb",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "a;b",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "c\"d",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ",.",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "e0-x",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ",",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "x1",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "1232+-x",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "9E ",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "910 191,",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "+",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "00.",
+  "v": "0",
+  "missing": false
+ },
+ {
+  "s": "1,.",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "e20+",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "x123 +-0 ",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ".E9123E+10",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "x,0002",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ",E9e",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "e,000",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": " E,+ ",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "++.",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "123,0001123,000,000",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ",0009",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "..E99",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": " 2x2+x-,",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "E+.x123E01",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ",123x",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "  E,000",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "1E0.",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "-.e11",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "E1+",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "1.9e ",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "9E ,2E",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "1123e",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "123-E,000E+-1",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ".1210E",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "-eE+,000E",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "++.9E,00009",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": " +E",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "-+",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "E",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "9.1+2,000E",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "+22",
+  "v": "22",
+  "missing": false
+ },
+ {
+  "s": "2e,000,E2.",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "1x+9,-",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "99 -",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ",000,xE",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "2   +00",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "E.9123-e",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "+20109x",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "91232",
+  "v": "91232",
+  "missing": false
+ },
+ {
+  "s": ".91e9123",
+  "v": "Infinity",
+  "missing": false
+ },
+ {
+  "s": "-E-E-0,000",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ".123",
+  "v": "0.123",
+  "missing": false
+ },
+ {
+  "s": "x. ,,",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ", +x1",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "e.91",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ",000 123Ee 21",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "-,000",
+  "v": "-0",
+  "missing": false
+ },
+ {
+  "s": "2e123   2",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "-e,000x",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "120-",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ",123x9x",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "e 0. ex,",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "02.-",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "e9",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ".2,-+,000",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "- +.",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ". .09x-",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "e++",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "120,+-",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "-e11.Ex0",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "- 0,0001232 ",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "0,0,000+-123x",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "0x21123E+.",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "90E",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "-e-. ",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "900,1123",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ",000+Ee99+",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "-e123x,",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "E.,000x22 E",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ",000",
+  "v": "0",
+  "missing": false
+ },
+ {
+  "s": "E.E+.,0000",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "090+.-",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "2+",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ".Ex",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "2E. ",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "+2-.123",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "9,00092,22,000",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "91,",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "x111e9e",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "92x",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "21232",
+  "v": "21232",
+  "missing": false
+ },
+ {
+  "s": "10,00001230",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "E9 123E",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "x. 0,000",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "292",
+  "v": "292",
+  "missing": false
+ },
+ {
+  "s": "+92.+x",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "+x0e-",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "20e123",
+  "v": "2e+124",
+  "missing": false
+ },
+ {
+  "s": "xe+",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "E1e002.",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "E2,000",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ",0009,00002x,.",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "+x-x.",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ",.91eE+",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "10Ee9E9",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "9x",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "2+.",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "e9,000e",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "-E21231239 ",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "x,000E",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "-9.21E1",
+  "v": "-92.1",
+  "missing": false
+ },
+ {
+  "s": "eE",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ",123E",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ",,-E,000-123x",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "1E- -",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ",0002.,000+99",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "123123123e++",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "9-,-. 0",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": " ,000.x1,0001",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "0, 0,0001,",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "E02",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "+19,000,",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "-,0009exe1",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "1 -Ex ",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "E02,0002E",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ".-1",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "1.,E90",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "1 ,e",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "0.e0.",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "1e123EE,1",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "-+09",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "xEe,0,0002",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ",000-9e1+",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "xx+123",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "1123 2,0002",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ".,000+.e",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": " x",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "+-x",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "2,E 29",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "0+",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "123+12322e.123",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "E.e",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": " ,000e",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ".",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "2ex+e",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "+,0001",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "9x1ex9 9",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "1-+",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "+E.,",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ",000e0",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "E-09e-E",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "2 x,000-,",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "E,000x+-9,",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "e2,000",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "1239,",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "ee91+9,-",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ",000E",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "e1239.",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ",x2E.E",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ",,",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ",000-2  2",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ",11,0.0",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ".2x01230.",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "x1 ,e0",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "-9 x2e9",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ".02",
+  "v": "0.02",
+  "missing": false
+ },
+ {
+  "s": "1.009",
+  "v": "1.009",
+  "missing": false
+ },
+ {
+  "s": "910e9.e",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "+2x123123x",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "xEEEE",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "-1E",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ",. x 2123",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "e90 0,",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ",000xx.+E",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "1239.",
+  "v": "1239",
+  "missing": false
+ },
+ {
+  "s": ",91,000 123",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "0x,000,000,",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "+xE.2",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "123  .xe2x",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "123E ,",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "+,000-123++",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "E,000,00,2",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "eE01.,000.",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ".,000 00e20",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "123+9-",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "e91-x0",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "002",
+  "v": "2",
+  "missing": false
+ },
+ {
+  "s": ",,e123",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "2 ",
+  "v": "2",
+  "missing": false
+ },
+ {
+  "s": "1-1",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ",000e,000123,123",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": " ,e+.",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ",2x1+xx",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": " e+x,x x",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ",000e91-+-e",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "2123.123x ,0009",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": " .10.",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "-e123",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "E+902E",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ",--- ,9e",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "1232E,e9",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "x123-e.123.",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "2..1E9,000",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Eex. +,123",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ",0002-e E9",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "x 9",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "x-",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ",000++2e123",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "9E.E0",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ".+x,000123",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "E92 ",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ".-123x",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "e ",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "2123,",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ",000x",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ",0000123.",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ",1,9.+,000,000",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "123 9 +1",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ",000.9,000",
+  "v": "0.9",
+  "missing": false
+ },
+ {
+  "s": " e ",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ".1x-2- ",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ",000. x-E",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ",000. ",
+  "v": "0",
+  "missing": false
+ },
+ {
+  "s": "9123.E123e0e",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "9912,000 ",
+  "v": "9912000",
+  "missing": false
+ },
+ {
+  "s": " 9--E123 e",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ",1239.,123123",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "2e.,xE9",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "E9",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": " , +",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "+.0",
+  "v": "0",
+  "missing": false
+ },
+ {
+  "s": "-,,",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "Ee+ 0.e1",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "+9",
+  "v": "9",
+  "missing": false
+ },
+ {
+  "s": "123xx2,",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": " 91123",
+  "v": "91123",
+  "missing": false
+ },
+ {
+  "s": "0,000 ,+",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "01231,0009",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "xE,000..",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ",000E.. 9E,",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "0,000",
+  "v": "0",
+  "missing": false
+ },
+ {
+  "s": "9.1-,21",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "123.e-",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ",9-ex",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "10x",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "9 -",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "e09",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "+e E,+e+",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ",-123+",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "1e -,0001",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "E.0.",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ".123 +",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "+.",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "+ ,",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "xe",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "x9",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "ee.",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "123+1",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "91239123123 E",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "e,E",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "1231",
+  "v": "1231",
+  "missing": false
+ },
+ {
+  "s": "9.,000. 9.",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "+9.",
+  "v": "9",
+  "missing": false
+ },
+ {
+  "s": ",000eE0 +9",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ",9123x+00",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "2123.,9E",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "9.xE.-9",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "2,000",
+  "v": "2000",
+  "missing": false
+ },
+ {
+  "s": ",20",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "- E",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": " eE 1.9-",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "-9e",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "-E 123e",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "EE2,000ee",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "0E0 e100",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "+9-2 9",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "19 x.",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ",e,000",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "02-",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ",000 9",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "0,.1 ",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "...123",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "1+",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "eE2-,000",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "E.-e.",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ",000E-eE",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ".,000e1230e",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "exe",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "x00-1.99",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": " -2-",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "123E",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "2.,",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": " 1e",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "e2,000,0000-E-",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": " 0,000x9E,0009",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "E2,000+",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "-.,E,E",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ",000,+, 01",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "123+",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "+,,11,0009,",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "1123123",
+  "v": "1123123",
+  "missing": false
+ },
+ {
+  "s": "99e,123123-",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "1e+1 -Ee",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "0+x,123",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "123x.x  9",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "e11.",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "+21239. 1E",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "x+,000ex123 ",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ". .x1230",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ".9123",
+  "v": "0.9123",
+  "missing": false
+ },
+ {
+  "s": "123,000",
+  "v": "123000",
+  "missing": false
+ },
+ {
+  "s": " ,000,x9e",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "9 0EE2-1",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "09. ",
+  "v": "9",
+  "missing": false
+ },
+ {
+  "s": ",000 2",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ",000, 0xe",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "+ 0+",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "+.1E-,0009E",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "e,000E+e.0,",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "2.x",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "12.",
+  "v": "12",
+  "missing": false
+ },
+ {
+  "s": "9,000123e",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "920 10",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "12,123123",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "1.--.2.123",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "+e21Ee2",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "+11 x0.",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "123  9E0123",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "--,000,00092",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": " 2,0002E-+ ",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ",0001.1,000",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ",000E+-",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "1231-,0000",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ",000xx9+E,000",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": " 2 x2,000,000-",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ",000e+x,000",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ",000,000 21",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ".+.x1",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "9e,0001",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "0,000+ 1 ",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "-2-0,000Ee",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "E,+xe,",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": ",xx.19",
+  "v": "NaN",
+  "missing": false
+ },
+ {
+  "s": "x-,0001",
+  "v": "NaN",
+  "missing": false
+ }
+]

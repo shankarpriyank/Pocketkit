@@ -1,0 +1,380 @@
+{
+ "tools": [
+  {
+   "id": "unit-converter",
+   "name": "Unit Converter",
+   "impl": "unit-converter",
+   "preset": {},
+   "initial": {
+    "category": "length",
+    "from": "m",
+    "to": "ft",
+    "value": "1"
+   }
+  },
+  {
+   "id": "length-converter",
+   "name": "Length Converter",
+   "impl": "unit-converter",
+   "preset": {
+    "category": "length"
+   },
+   "initial": {
+    "category": "length",
+    "from": "m",
+    "to": "ft",
+    "value": "1"
+   }
+  },
+  {
+   "id": "weight-converter",
+   "name": "Weight Converter",
+   "impl": "unit-converter",
+   "preset": {
+    "category": "mass"
+   },
+   "initial": {
+    "category": "mass",
+    "from": "mg",
+    "to": "g",
+    "value": "1"
+   }
+  },
+  {
+   "id": "temperature-converter",
+   "name": "Temperature Converter",
+   "impl": "unit-converter",
+   "preset": {
+    "category": "temperature"
+   },
+   "initial": {
+    "category": "temperature",
+    "from": "c",
+    "to": "f",
+    "value": "1"
+   }
+  },
+  {
+   "id": "speed-converter",
+   "name": "Speed Converter",
+   "impl": "unit-converter",
+   "preset": {
+    "category": "speed"
+   },
+   "initial": {
+    "category": "speed",
+    "from": "mps",
+    "to": "kph",
+    "value": "1"
+   }
+  },
+  {
+   "id": "area-converter",
+   "name": "Area Converter",
+   "impl": "unit-converter",
+   "preset": {
+    "category": "area"
+   },
+   "initial": {
+    "category": "area",
+    "from": "mm2",
+    "to": "cm2",
+    "value": "1"
+   }
+  },
+  {
+   "id": "volume-converter",
+   "name": "Volume Converter",
+   "impl": "unit-converter",
+   "preset": {
+    "category": "volume"
+   },
+   "initial": {
+    "category": "volume",
+    "from": "ml",
+    "to": "l",
+    "value": "1"
+   }
+  },
+  {
+   "id": "bytes-converter",
+   "name": "Bytes Converter",
+   "impl": "unit-converter",
+   "preset": {
+    "category": "data"
+   },
+   "initial": {
+    "category": "data",
+    "from": "bit",
+    "to": "B",
+    "value": "1"
+   }
+  }
+ ],
+ "presets": [
+  {
+   "preset": {
+    "category": "length"
+   },
+   "initial": {
+    "category": "length",
+    "from": "m",
+    "to": "ft",
+    "value": "1"
+   }
+  },
+  {
+   "preset": {
+    "category": "area"
+   },
+   "initial": {
+    "category": "area",
+    "from": "mm2",
+    "to": "cm2",
+    "value": "1"
+   }
+  },
+  {
+   "preset": {
+    "category": "volume"
+   },
+   "initial": {
+    "category": "volume",
+    "from": "ml",
+    "to": "l",
+    "value": "1"
+   }
+  },
+  {
+   "preset": {
+    "category": "mass"
+   },
+   "initial": {
+    "category": "mass",
+    "from": "mg",
+    "to": "g",
+    "value": "1"
+   }
+  },
+  {
+   "preset": {
+    "category": "temperature"
+   },
+   "initial": {
+    "category": "temperature",
+    "from": "c",
+    "to": "f",
+    "value": "1"
+   }
+  },
+  {
+   "preset": {
+    "category": "speed"
+   },
+   "initial": {
+    "category": "speed",
+    "from": "mps",
+    "to": "kph",
+    "value": "1"
+   }
+  },
+  {
+   "preset": {
+    "category": "time"
+   },
+   "initial": {
+    "category": "time",
+    "from": "ns",
+    "to": "us",
+    "value": "1"
+   }
+  },
+  {
+   "preset": {
+    "category": "data"
+   },
+   "initial": {
+    "category": "data",
+    "from": "bit",
+    "to": "B",
+    "value": "1"
+   }
+  },
+  {
+   "preset": {
+    "category": "pressure"
+   },
+   "initial": {
+    "category": "pressure",
+    "from": "pa",
+    "to": "kpa",
+    "value": "1"
+   }
+  },
+  {
+   "preset": {
+    "category": "energy"
+   },
+   "initial": {
+    "category": "energy",
+    "from": "j",
+    "to": "kj",
+    "value": "1"
+   }
+  },
+  {
+   "preset": {
+    "category": "angle"
+   },
+   "initial": {
+    "category": "angle",
+    "from": "deg",
+    "to": "rad",
+    "value": "1"
+   }
+  },
+  {
+   "preset": {},
+   "initial": {
+    "category": "length",
+    "from": "m",
+    "to": "ft",
+    "value": "1"
+   }
+  },
+  {
+   "preset": {
+    "category": "nope"
+   },
+   "initial": {
+    "category": "length",
+    "from": "m",
+    "to": "ft",
+    "value": "1"
+   }
+  },
+  {
+   "preset": {
+    "category": "Length"
+   },
+   "initial": {
+    "category": "length",
+    "from": "m",
+    "to": "ft",
+    "value": "1"
+   }
+  },
+  {
+   "preset": {
+    "category": 5
+   },
+   "initial": {
+    "category": "length",
+    "from": "m",
+    "to": "ft",
+    "value": "1"
+   }
+  }
+ ],
+ "tabClicks": [
+  {
+   "category": "length",
+   "state": {
+    "category": "length",
+    "from": "nm",
+    "to": "um",
+    "value": "1"
+   }
+  },
+  {
+   "category": "area",
+   "state": {
+    "category": "area",
+    "from": "mm2",
+    "to": "cm2",
+    "value": "1"
+   }
+  },
+  {
+   "category": "volume",
+   "state": {
+    "category": "volume",
+    "from": "ml",
+    "to": "l",
+    "value": "1"
+   }
+  },
+  {
+   "category": "mass",
+   "state": {
+    "category": "mass",
+    "from": "mg",
+    "to": "g",
+    "value": "1"
+   }
+  },
+  {
+   "category": "temperature",
+   "state": {
+    "category": "temperature",
+    "from": "c",
+    "to": "f",
+    "value": "1"
+   }
+  },
+  {
+   "category": "speed",
+   "state": {
+    "category": "speed",
+    "from": "mps",
+    "to": "kph",
+    "value": "1"
+   }
+  },
+  {
+   "category": "time",
+   "state": {
+    "category": "time",
+    "from": "ns",
+    "to": "us",
+    "value": "1"
+   }
+  },
+  {
+   "category": "data",
+   "state": {
+    "category": "data",
+    "from": "bit",
+    "to": "B",
+    "value": "1"
+   }
+  },
+  {
+   "category": "pressure",
+   "state": {
+    "category": "pressure",
+    "from": "pa",
+    "to": "kpa",
+    "value": "1"
+   }
+  },
+  {
+   "category": "energy",
+   "state": {
+    "category": "energy",
+    "from": "j",
+    "to": "kj",
+    "value": "1"
+   }
+  },
+  {
+   "category": "angle",
+   "state": {
+    "category": "angle",
+    "from": "deg",
+    "to": "rad",
+    "value": "1"
+   }
+  }
+ ]
+}
