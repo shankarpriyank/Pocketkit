@@ -4,7 +4,8 @@ A personal, offline Android app that rebuilds the tools of jellykit.site as nati
 Kotlin Multiplatform and Compose Multiplatform so an iOS app can reuse almost everything later.
 
 > **Private.** Jellykit publishes no license. This app, its parity harness and fixtures are for
-> personal, sideloaded use only. Don't push this project to a public repo or share the APK.
+> personal, sideloaded use only. It lives in the private GitHub repo `shankarpriyank/Pocketkit`; never
+> make that public, push it anywhere else, or share the APK.
 
 ## What's in it
 

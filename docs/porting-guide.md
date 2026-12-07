@@ -5,9 +5,10 @@ rebuilds the tools of jellykit.site as native Kotlin. Every port is written **te
 site's own JavaScript as the reference answer. A tool appears in the app only once its engine exists
 and its parity tests pass.
 
-> **Private.** Jellykit publishes no license. The local copy, anything extracted from it, and this
-> project stay on this laptop. Never push them to a public repo, never upload them anywhere, and keep
-> the harness offline (no network calls).
+> **Private.** Jellykit publishes no license. The local copy of the site stays on this laptop. This
+> project, with what's extracted from the site, lives only here and in the private GitHub repo
+> `shankarpriyank/Pocketkit`: never make that public, never upload it anywhere else, and keep the
+> harness offline (no network calls).
 
 ## Where things are
 
