@@ -11,6 +11,8 @@ kotlin {
         testRuns["test"].executionTask.configure {
             useJUnit()
             systemProperty("pocketkit.fixtures", rootProject.file("parity/fixtures").absolutePath)
+            // The fixtures are read through the property above; declaring them makes a new fixture rerun the tests.
+            inputs.dir(rootProject.file("parity/fixtures")).withPropertyName("fixtures").withPathSensitivity(PathSensitivity.RELATIVE)
         }
     }
     iosArm64()

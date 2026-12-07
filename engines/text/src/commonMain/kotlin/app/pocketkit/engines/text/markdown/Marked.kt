@@ -44,6 +44,29 @@ internal class Cell(val text: String, val tokens: MutableList<Token>, val header
 private class LinkDef(val href: String, val title: String?)
 private class InlineJob(var src: String, val tokens: MutableList<Token>)
 
+/**
+ * A token whose raw and text are being extended (consecutive text lines or text runs). marked does
+ * `last.raw += …` each time; JavaScript engines make that cheap, but a Kotlin string copies, which made
+ * long runs quadratic. The parts collect here and are written back once, by [flush].
+ */
+private class Growing(val token: Token) {
+    val raw = StringBuilder(token.raw)
+    val text = StringBuilder(token.text)
+    var job: InlineJob? = null
+
+    /** marked's `appendRaw`: a newline between the parts unless the raw already ends with one. */
+    fun appendRawLine(part: String) {
+        if (raw.isEmpty() || raw[raw.length - 1] != '\n') raw.append('\n')
+        raw.append(part)
+    }
+
+    fun flush() {
+        token.raw = raw.toString()
+        token.text = text.toString()
+        job?.src = token.text
+    }
+}
+
 // ---- JS helpers ----
 
 private fun MatchResult.g(i: Int): String? = if (i < groups.size) groups[i]?.value else null
@@ -57,9 +80,6 @@ private fun Regex.replaceFirstFn(s: String, fn: (MatchResult) -> String): String
     val m = find(s) ?: return s
     return s.substring(0, m.range.first) + fn(m) + s.substring(m.range.last + 1)
 }
-
-/** `str.replace(regex, "$1")` with the first group's text (empty when it didn't take part). */
-private fun Regex.replaceAllWithGroup1(s: String): String = replace(s) { it.g(1) ?: "" }
 
 private fun Regex.replaceFirstWithGroup1(s: String): String = replaceFirstFn(s) { it.g(1) ?: "" }
 
@@ -96,20 +116,49 @@ private fun jsSlice(s: String, start: Int, end: Int): String {
     return if (to <= from) "" else s.substring(from, to)
 }
 
-/** marked's `escape(html, encode)`. */
+/**
+ * marked's `escape(html, encode)`, scanned by hand (a regex replacement with a lambda copies the whole
+ * string once per match on Android, and code blocks can be large).
+ */
 internal fun escapeHtml(e: String, encode: Boolean = false): String {
-    val test = if (encode) R.otherEscapeTest else R.otherEscapeTestNoEncode
-    if (!test.test(e)) return e
-    val re = if (encode) R.otherEscapeReplace else R.otherEscapeReplaceNoEncode
-    return re.replace(e) {
-        when (it.value) {
-            "&" -> "&amp;"
-            "<" -> "&lt;"
-            ">" -> "&gt;"
-            "\"" -> "&quot;"
-            else -> "&#39;"
-        }
+    var sb: StringBuilder? = null
+    var copied = 0
+    for (i in e.indices) {
+        val rep = when (e[i]) {
+            '<' -> "&lt;"
+            '>' -> "&gt;"
+            '"' -> "&quot;"
+            '\'' -> "&#39;"
+            '&' -> if (encode || !isEntityAt(e, i)) "&amp;" else null
+            else -> null
+        } ?: continue
+        if (sb == null) sb = StringBuilder(e.length + 16)
+        sb.append(e, copied, i).append(rep)
+        copied = i + 1
     }
+    if (sb == null) return e
+    sb.append(e, copied, e.length)
+    return sb.toString()
+}
+
+/** `&(#[0-9]{1,7}|#[Xx][a-fA-F0-9]{1,6}|[A-Za-z0-9_]+);` at [i]: a reference `escape` leaves alone when not encoding. */
+private fun isEntityAt(e: String, i: Int): Boolean {
+    val p = i + 1
+    if (p >= e.length) return false
+    if (e[p] == '#') {
+        var q = p + 1
+        while (q < e.length && e[q] in '0'..'9') q++
+        if (q - (p + 1) in 1..7 && q < e.length && e[q] == ';') return true
+        if (p + 1 < e.length && (e[p + 1] == 'x' || e[p + 1] == 'X')) {
+            var r = p + 2
+            while (r < e.length && (e[r] in '0'..'9' || e[r] in 'a'..'f' || e[r] in 'A'..'F')) r++
+            if (r - (p + 2) in 1..6 && r < e.length && e[r] == ';') return true
+        }
+        return false
+    }
+    var q = p
+    while (q < e.length && (e[q] in 'A'..'Z' || e[q] in 'a'..'z' || e[q] in '0'..'9' || e[q] == '_')) q++
+    return q > p && q < e.length && e[q] == ';'
 }
 
 /** marked's `cleanUrl`: `encodeURI(href).replace(/%25/g, "%")`, or null when encodeURI throws. */
@@ -213,6 +262,170 @@ private fun expandTabs(e: String, start: Int = 0): String {
 }
 
 // ---- Lexer and tokenizer ----
+//
+// marked slices off the rest of the document after every token and runs its rules on that rest. On
+// Android a regex call copies its whole input (and a `replace` with a lambda copies it once per match),
+// so that grows with the square of the document: 490 KB took about 50 s on the emulator. This port
+// reads by position instead. Each rule gets a window of the text that it provably cannot read past
+// (its line and the newlines after it, two lines for rules that look for a table head, up to the next
+// special character for inline text); fenced code and HTML blocks, which can run to the end of the
+// document, have their first line matched by the site's own rule and their end found by scanning.
+// The seeded corpus in parity/harness/markdown-editor/fuzz.mjs checks the result against marked.
+
+/** Windows of text that hold everything a rule can read from a position. */
+private object Win {
+    /** End of the line at [i]: the index of its '\n', or the length. */
+    fun lineEnd(s: String, i: Int): Int = s.indexOf('\n', i).let { if (it < 0) s.length else it }
+
+    /** End of: the line at [i], the newlines after it, and one more character. */
+    fun blockEnd(s: String, i: Int): Int {
+        var e = lineEnd(s, i)
+        while (e < s.length && s[e] == '\n') e++
+        return minOf(s.length, e + 1)
+    }
+
+    /** The line at [i], the newlines after it, and one more character. */
+    fun block(s: String, i: Int): String = s.substring(i, blockEnd(s, i))
+
+    /** Two lines from [i] and what follows them as in [block] (the stop rules include a table head). */
+    fun twoLines(s: String, i: Int): String {
+        val first = lineEnd(s, i)
+        return if (first >= s.length) s.substring(i) else s.substring(i, blockEnd(s, first + 1))
+    }
+
+    /** `[^\n]*\n*` from [i]: the rest of the line and the newlines after it. */
+    fun restOfLine(s: String, i: Int): Int {
+        var e = lineEnd(s, i)
+        while (e < s.length && s[e] == '\n') e++
+        return e
+    }
+
+    /**
+     * `[\s\S]*?(?:(?:\n[ \t]*)+\n|$)` from [from]: the end of the first blank line (after the last
+     * newline of the run of blank lines, as the greedy group backs off), or the end of the text.
+     */
+    fun untilBlankLine(s: String, from: Int): Int {
+        var k = s.indexOf('\n', from)
+        while (k >= 0) {
+            var j = k
+            var count = 0
+            var lastNewline = k
+            while (j < s.length && s[j] == '\n') {
+                count++
+                lastNewline = j
+                j++
+                while (j < s.length && (s[j] == ' ' || s[j] == '\t')) j++
+            }
+            if (count >= 2) return lastNewline + 1
+            k = s.indexOf('\n', k + 1)
+        }
+        return s.length
+    }
+
+    /** [needle] in [s] from [from], ignoring ASCII case only (as JavaScript's and Java's `i` flag do here). */
+    fun indexOfAsciiIgnoreCase(s: String, needle: String, from: Int): Int {
+        var i = from
+        val last = s.length - needle.length
+        while (i <= last) {
+            var k = 0
+            while (k < needle.length && asciiLower(s[i + k]) == asciiLower(needle[k])) k++
+            if (k == needle.length) return i
+            i++
+        }
+        return -1
+    }
+
+    private fun asciiLower(c: Char): Char = if (c in 'A'..'Z') c + 32 else c
+
+    /**
+     * The character after up to three spaces at [i], or '\u0000' at the end of the text. Block rules
+     * all start with ` {0,3}` and a few possible characters, so this rules most of them out without a
+     * regex call (each costs a native call and a copy on Android).
+     */
+    fun lead(s: String, i: Int): Char {
+        var p = i
+        while (p < i + 3 && p < s.length && s[p] == ' ') p++
+        return if (p < s.length) s[p] else '\u0000'
+    }
+
+    /** [lead] of the line after the one at [i], or '\u0000' when there is none. */
+    fun nextLead(s: String, i: Int): Char {
+        val e = lineEnd(s, i)
+        return if (e < s.length) lead(s, e + 1) else '\u0000'
+    }
+
+    /** True when the line at [i] holds only JavaScript whitespace before its newline (or is empty). */
+    fun blankLine(s: String, i: Int): Boolean {
+        var p = i
+        while (p < s.length && s[p] != '\n') {
+            if (!JsText.isWhitespace(s[p])) return false
+            p++
+        }
+        return true
+    }
+
+    // Lead characters each stop rule can start with (after up to three spaces); a space or tab covers
+    // the rules for indented code, blank lines and more spaces.
+    const val PARAGRAPH_STOP = "-_*#>`~+1< \t\n"
+    const val BLOCKQUOTE_STOP = "-_*#>`~+0123456789< \t\n"
+    const val TABLE_ROW_STOP = "-_*#>`~+1< \t\n"
+    const val LHEADING_START = "*+-0123456789 \t`~>#<|:"
+    const val LHEADING_STOP = "*+-0123456789`~>#_<|: \t\n"
+    const val TABLE_DELIMITER = "|:-"
+}
+
+// Markers for [replaceEach]: noncharacters, which text practically never contains.
+private const val MATCH_OPEN = '\uFDD0'
+private const val MATCH_CLOSE = '\uFDD1'
+
+/**
+ * `regex.replace(input) { transform(it.value) }` in one pass. Kotlin's lambda replacement starts a new
+ * matcher for each match, and on Android each matcher copies the whole input, so a long paragraph
+ * with many matches took quadratic time. A plain replacement runs one matcher over the input; here it
+ * brackets every match with markers, and the matches are then transformed by hand.
+ */
+internal fun Regex.replaceEach(input: String, transform: (String) -> String): String {
+    if (input.indexOf(MATCH_OPEN) >= 0 || input.indexOf(MATCH_CLOSE) >= 0) return replace(input) { transform(it.value) }
+    val marked = replace(input, "$MATCH_OPEN\$0$MATCH_CLOSE")
+    if (marked.length == input.length) return input
+    val sb = StringBuilder(input.length)
+    var i = 0
+    while (true) {
+        val open = marked.indexOf(MATCH_OPEN, i)
+        if (open < 0) {
+            sb.append(marked, i, marked.length)
+            return sb.toString()
+        }
+        sb.append(marked, i, open)
+        val close = marked.indexOf(MATCH_CLOSE, open + 1)
+        sb.append(transform(marked.substring(open + 1, close)))
+        i = close + 1
+    }
+}
+
+/** The regexes a list item's continuation lines are checked with, for each indent (0-3 spaces). */
+private class ListItemStops(n: Int) {
+    val nextBullet = Regex("^ {0,$n}(?:[*+-]|[0-9]{1,9}[.)])((?:[ \t][^\\n]*)?(?:\\n|(?![\\s\\S])))")
+    val hr = Regex("^ {0,$n}((?:-[ \t]*){3,}|(?:_[ \t]*){3,}|(?:\\*[ \t]*){3,})(?:\\n+|(?![\\s\\S]))")
+    val fencesBegin = Regex("^ {0,$n}(?:```|~~~)")
+    val headingBegin = Regex("^ {0,$n}#")
+    val htmlBegin = Regex("^ {0,$n}(?:</?(?:${Lexer.BLOCK_TAGS})(?: +|(?![\\s\\S])|/?>)|<(?:script|pre|style|textarea|!--))", RegexOption.IGNORE_CASE)
+    val blockquoteBegin = Regex("^ {0,$n}>")
+
+    companion object {
+        private val byIndent = Array(4) { n -> lazy { ListItemStops(n) } }
+        fun forIndent(n: Int): ListItemStops = byIndent[n].value
+
+        private val items = HashMap<String, Lazy<Regex>>().apply {
+            for (bull in listOf("\\-", "\\*", "\\+", "[0-9]{1,9}\\.", "[0-9]{1,9}\\)")) {
+                put(bull, lazy { Regex("^( {0,3}$bull)((?:[\t ][^\\n]*)?(?:\\n|(?![\\s\\S])))") })
+            }
+        }
+
+        /** The item rule for a bullet (`\\-`, `[0-9]{1,9}\\.` …); built once. */
+        fun item(bull: String): Regex = items.getValue(bull).value
+    }
+}
 
 internal class Lexer {
     val tokens: MutableList<Token> = mutableListOf()
@@ -222,9 +435,13 @@ internal class Lexer {
     private var inRawBlock = false
     private var linkEmitted = false
     private var top = true
+    private val fenceCloses = HashMap<String, Regex>()
+    private var noHeadingIn: String? = null
+    private var noHeadingUntil = -1
 
     fun lex(src: String): MutableList<Token> {
-        blockTokens(R.otherCarriageReturn.replace(src) { "\n" }, tokens)
+        // `src.replace(/\r\n|\r/g, "\n")`
+        blockTokens(src.replace("\r\n", "\n").replace('\r', '\n'), tokens)
         var i = 0
         while (i < inlineQueue.size) {
             val job = inlineQueue[i]
@@ -240,106 +457,121 @@ internal class Lexer {
         return tokens
     }
 
-    private fun appendRaw(last: Token, raw: String) {
-        last.raw += (if (last.raw.endsWith("\n")) "" else "\n") + raw
-    }
+    /** JS `src.substring(token.raw.length)`: clamped, since a blockquote's raw can be longer than what's left. */
+    private fun advance(src: String, pos: Int, t: Token): Int = minOf(src.length, pos + t.raw.length)
 
-    fun blockTokens(source: String, tokens: MutableList<Token> = mutableListOf(), clipped: Boolean = false): MutableList<Token> {
-        var src = source
+    fun blockTokens(src: String, tokens: MutableList<Token> = mutableListOf(), clipped: Boolean = false): MutableList<Token> {
+        var pos = 0
         var lastParagraphClipped = clipped
         var guard = Int.MAX_VALUE
-        while (src.isNotEmpty()) {
-            if (src.length < guard) guard = src.length else error("Infinite loop on byte: ${src[0].code}")
+        var growing: Growing? = null
+        fun grow(last: Token): Growing {
+            growing?.let { if (it.token === last) return it else it.flush() }
+            return Growing(last).also { growing = it }
+        }
+        fun add(t: Token) {
+            growing?.flush()
+            growing = null
+            tokens.add(t)
+        }
+        while (pos < src.length) {
+            val remaining = src.length - pos
+            if (remaining < guard) guard = remaining else error("Infinite loop on byte: ${src[pos].code}")
             var t: Token?
-            t = space(src)
+            t = space(src, pos)
             if (t != null) {
-                src = src.substring(t.raw.length)
+                pos = advance(src, pos, t)
                 val last = tokens.lastOrNull()
-                if (t.raw.length == 1 && last != null) last.raw += "\n" else tokens.add(t)
+                if (t.raw.length == 1 && last != null) grow(last).raw.append('\n') else add(t)
                 continue
             }
-            t = code(src)
+            t = code(src, pos)
             if (t != null) {
-                src = src.substring(t.raw.length)
+                pos = advance(src, pos, t)
                 val last = tokens.lastOrNull()
                 if (last?.type == "paragraph" || last?.type == "text") {
-                    appendRaw(last, t.raw)
-                    last.text += "\n" + t.text
-                    inlineQueue.last().src = last.text
+                    val g = grow(last)
+                    g.appendRawLine(t.raw)
+                    g.text.append('\n').append(t.text)
+                    g.job = inlineQueue.last()
                 } else {
-                    tokens.add(t)
+                    add(t)
                 }
                 continue
             }
-            t = fences(src) ?: heading(src) ?: hr(src) ?: blockquote(src) ?: list(src) ?: html(src)
+            t = fences(src, pos) ?: heading(src, pos) ?: hr(src, pos) ?: blockquote(src, pos) ?: list(src, pos) ?: html(src, pos)
             if (t != null) {
-                src = src.substring(t.raw.length)
-                tokens.add(t)
+                pos = advance(src, pos, t)
+                add(t)
                 continue
             }
-            t = def(src)
+            t = def(src, pos)
             if (t != null) {
-                src = src.substring(t.raw.length)
+                pos = advance(src, pos, t)
                 val last = tokens.lastOrNull()
                 if (last?.type == "paragraph" || last?.type == "text") {
-                    appendRaw(last, t.raw)
-                    last.text += "\n" + t.raw
-                    inlineQueue.last().src = last.text
+                    val g = grow(last)
+                    g.appendRawLine(t.raw)
+                    g.text.append('\n').append(t.raw)
+                    g.job = inlineQueue.last()
                 } else if (!links.containsKey(t.text)) {
                     links[t.text] = LinkDef(t.href, t.title)
-                    tokens.add(t)
+                    add(t)
                 }
                 continue
             }
-            t = table(src) ?: lheading(src)
+            t = table(src, pos) ?: lheading(src, pos)
             if (t != null) {
-                src = src.substring(t.raw.length)
-                tokens.add(t)
+                pos = advance(src, pos, t)
+                add(t)
                 continue
             }
-            val cutSrc = src
             if (top) {
-                t = paragraph(cutSrc)
+                t = paragraph(src, pos)
                 if (t != null) {
                     val last = tokens.lastOrNull()
                     if (lastParagraphClipped && last?.type == "paragraph") {
-                        appendRaw(last, t.raw)
-                        last.text += "\n" + t.text
+                        val g = grow(last)
+                        g.appendRawLine(t.raw)
+                        g.text.append('\n').append(t.text)
                         inlineQueue.removeAt(inlineQueue.size - 1)
-                        inlineQueue.last().src = last.text
+                        g.job = inlineQueue.last()
                     } else {
-                        tokens.add(t)
+                        add(t)
                     }
-                    lastParagraphClipped = cutSrc.length != src.length
-                    src = src.substring(t.raw.length)
+                    // marked: `cutSrc.length !== src.length`; only extensions cut the source, so never.
+                    lastParagraphClipped = false
+                    pos = advance(src, pos, t)
                     continue
                 }
             }
-            t = text(src)
+            t = text(src, pos)
             if (t != null) {
-                src = src.substring(t.raw.length)
+                pos = advance(src, pos, t)
                 val last = tokens.lastOrNull()
                 if (last?.type == "text") {
-                    appendRaw(last, t.raw)
-                    last.text += "\n" + t.text
+                    val g = grow(last)
+                    g.appendRawLine(t.raw)
+                    g.text.append('\n').append(t.text)
                     inlineQueue.removeAt(inlineQueue.size - 1)
-                    inlineQueue.last().src = last.text
+                    g.job = inlineQueue.last()
                 } else {
-                    tokens.add(t)
+                    add(t)
                 }
                 continue
             }
-            if (src.isNotEmpty()) error("Infinite loop on byte: ${src[0].code}")
+            if (pos < src.length) error("Infinite loop on byte: ${src[pos].code}")
         }
+        growing?.flush()
         top = true
         return tokens
     }
 
-    // -- block tokenizers --
+    // -- block tokenizers (each reads [src] from [at]) --
 
     /** `block.newline` (`^(?:[ \t]*(?:\n|$))+`), scanned by hand. */
-    private fun space(src: String): Token? {
-        var p = 0
+    private fun space(src: String, at: Int): Token? {
+        var p = at
         while (true) {
             var q = p
             while (q < src.length && (src[q] == ' ' || src[q] == '\t')) q++
@@ -350,12 +582,12 @@ internal class Lexer {
             if (q == src.length) p = q
             break
         }
-        return if (p > 0) Token("space", src.substring(0, p)) else null
+        return if (p > at) Token("space", src.substring(at, p)) else null
     }
 
     /** `block.code` (indented code), scanned by hand: indented lines, each with the blank lines after it. */
-    private fun code(src: String): Token? {
-        var p = 0
+    private fun code(src: String, at: Int): Token? {
+        var p = at
         var matched = false
         while (p < src.length) {
             val contentStart = when {
@@ -368,7 +600,7 @@ internal class Lexer {
             }
             if (contentStart < 0) break
             matched = true
-            p = src.indexOf('\n', contentStart).let { if (it < 0) src.length else it }
+            p = Win.lineEnd(src, contentStart)
             if (p < src.length) {
                 p++ // the newline, then any blank lines
                 while (true) {
@@ -384,19 +616,60 @@ internal class Lexer {
             }
         }
         if (!matched) return null
-        val raw = trimTrailingBlankLines(src.substring(0, p))
-        val text = R.otherCodeRemoveIndent.replace(raw) { "" }
+        val raw = trimTrailingBlankLines(src.substring(at, p))
+        val text = R.otherCodeRemoveIndent.replace(raw, "")
         return Token("code", raw, text)
     }
 
-    private fun fences(src: String): Token? {
-        val m = R.blockFences.exec(src) ?: return null
-        val raw = m.value
-        val text = indentCodeCompensation(raw, m.g(3) ?: "")
-        val lang2 = m.g(2)
-        return Token("code", raw, text).also {
-            it.lang = if (lang2.truthy()) R.inlineAnyPunctuation.replaceAllWithGroup1(JsText.trim(lang2!!)) else lang2
+    /**
+     * `block.fences`: the opening line by the site's rule, then (like its lazy `[\s\S]*?`) the first
+     * line that closes the fence, or the end of the text.
+     */
+    private fun fences(src: String, at: Int): Token? {
+        val lead = Win.lead(src, at)
+        if (lead != '`' && lead != '~') return null
+        val open = R.partFenceOpen.matchAt(Win.block(src, at), 0) ?: return null
+        val fence = open.g(1)!!
+        val bodyStart = at + open.value.length
+        var bodyEnd = -1 // the code group didn't take part
+        var end: Int
+        if (bodyStart >= src.length) {
+            end = src.length
+        } else {
+            end = fenceClose(src, bodyStart, fence)
+            if (end < 0) {
+                var k = bodyStart
+                while (true) {
+                    val nl = src.indexOf('\n', k)
+                    if (nl < 0 || nl + 1 == src.length) {
+                        bodyEnd = if (nl < 0) src.length else nl
+                        end = src.length
+                        break
+                    }
+                    val close = fenceClose(src, nl + 1, fence)
+                    if (close >= 0) {
+                        bodyEnd = nl
+                        end = close
+                        break
+                    }
+                    k = nl + 1
+                }
+            }
         }
+        val raw = src.substring(at, end)
+        val text = indentCodeCompensation(raw, if (bodyEnd >= 0) src.substring(bodyStart, bodyEnd) else "")
+        val lang2 = open.g(2)
+        return Token("code", raw, text).also {
+            it.lang = if (lang2.truthy()) R.inlineAnyPunctuation.replace(JsText.trim(lang2!!), "\$1") else lang2
+        }
+    }
+
+    /** ` {0,3}FENCE[~`]* *(?=\n|$)` on the line at [lineStart]: where it ends, or -1. */
+    private fun fenceClose(src: String, lineStart: Int, fence: String): Int {
+        // The fence is only backticks or tildes, which need no escaping.
+        val re = fenceCloses.getOrPut(fence) { Regex(" {0,3}$fence[~`]* *(?=\\n|(?![\\s\\S]))") }
+        val m = re.matchAt(src.substring(lineStart, minOf(src.length, Win.lineEnd(src, lineStart) + 1)), 0) ?: return -1
+        return lineStart + m.value.length
     }
 
     private fun indentCodeCompensation(raw: String, text: String): String {
@@ -409,8 +682,9 @@ internal class Lexer {
         }
     }
 
-    private fun heading(src: String): Token? {
-        val m = R.blockHeading.exec(src) ?: return null
+    private fun heading(src: String, at: Int): Token? {
+        if (Win.lead(src, at) != '#') return null
+        val m = R.blockHeading.matchAt(Win.block(src, at), 0) ?: return null
         var text = JsText.trim(m.g(2) ?: "")
         if (R.otherEndingHash.test(text)) {
             val trimmed = rtrim(text, '#')
@@ -419,8 +693,9 @@ internal class Lexer {
         return Token("heading", rtrim(m.value, '\n'), text, inline(text)).also { it.depth = m.g(1)!!.length }
     }
 
-    private fun hr(src: String): Token? {
-        val m = R.blockHr.exec(src) ?: return null
+    private fun hr(src: String, at: Int): Token? {
+        if (Win.lead(src, at) !in "-_*") return null
+        val m = R.blockHr.matchAt(Win.block(src, at), 0) ?: return null
         return Token("hr", rtrim(m.value, '\n'))
     }
 
@@ -428,8 +703,8 @@ internal class Lexer {
      * `block.blockquote`, scanned by hand: lines starting with `>`, each with the lazy paragraph
      * continuation lines that follow it. Returns the length of the match, or -1.
      */
-    private fun blockquoteLength(src: String): Int {
-        var p = 0
+    private fun blockquoteLength(src: String, at: Int): Int {
+        var p = at
         var matched = false
         while (p < src.length) {
             var q = p
@@ -437,13 +712,13 @@ internal class Lexer {
             if (q >= src.length || src[q] != '>') break
             q++
             if (q < src.length && src[q] == ' ') q++
-            val lineEnd = src.indexOf('\n', q).let { if (it < 0) src.length else it }
+            val lineEnd = Win.lineEnd(src, q)
             var end = lineEnd
             if (lineEnd > q) {
                 while (end < src.length) {
                     val next = end + 1
-                    if (R.partBlockquoteStop.matchAt(src, next) != null) break
-                    val nl = src.indexOf('\n', next).let { if (it < 0) src.length else it }
+                    if (Win.lead(src, next) in Win.BLOCKQUOTE_STOP && R.partBlockquoteStop.matchAt(Win.twoLines(src, next), 0) != null) break
+                    val nl = Win.lineEnd(src, next)
                     if (nl == next) break
                     end = nl
                 }
@@ -451,13 +726,13 @@ internal class Lexer {
             matched = true
             p = if (end < src.length) end + 1 else end
         }
-        return if (matched) p else -1
+        return if (matched) p - at else -1
     }
 
-    private fun blockquote(src: String): Token? {
-        val length = blockquoteLength(src)
+    private fun blockquote(src: String, at: Int): Token? {
+        val length = blockquoteLength(src, at)
         if (length < 0) return null
-        var lines = rtrim(src.substring(0, length), '\n').split("\n")
+        var lines = rtrim(src.substring(at, at + length), '\n').split("\n")
         var raw = ""
         var text = ""
         val tokens = mutableListOf<Token>()
@@ -478,9 +753,7 @@ internal class Lexer {
             }
             lines = lines.subList(i, lines.size)
             val currentRaw = currentLines.joinToString("\n")
-            val currentText = R.otherBlockquoteSetextReplace2.replace(
-                R.otherBlockquoteSetextReplace.replace(currentRaw) { "\n    " + (it.g(1) ?: "") },
-            ) { "" }
+            val currentText = R.otherBlockquoteSetextReplace2.replace(R.otherBlockquoteSetextReplace.replace(currentRaw, "\n    \$1"), "")
             raw = if (raw.isNotEmpty()) "$raw\n$currentRaw" else currentRaw
             text = if (text.isNotEmpty()) "$text\n$currentText" else currentText
             val wasTop = top
@@ -492,10 +765,10 @@ internal class Lexer {
             if (lastToken?.type == "code") break
             if (lastToken?.type == "blockquote") {
                 val oldToken = lastToken
-                val newText = oldToken.raw + "\n" + R.otherBlockquoteSetextReplace2.replace(lines.joinToString("\n")) { "" }
-                val newToken = blockquote(newText)!!
+                val newText = oldToken.raw + "\n" + R.otherBlockquoteSetextReplace2.replace(lines.joinToString("\n"), "")
+                val newToken = blockquote(newText, 0)!!
                 tokens[tokens.size - 1] = newToken
-                val rest = Regex("^\\n").replaceFirst(jsSubstring(newText, newToken.raw.length), "")
+                val rest = jsSubstring(newText, newToken.raw.length).removePrefix("\n")
                 val restLines = if (rest.isNotEmpty()) rest.split("\n").size else 0
                 val consumed = if (restLines != 0) lines.subList(0, maxOf(0, lines.size - restLines)) else lines
                 if (consumed.isNotEmpty()) raw = "$raw\n${consumed.joinToString("\n")}"
@@ -505,7 +778,7 @@ internal class Lexer {
             if (lastToken?.type == "list") {
                 val oldToken = lastToken
                 val newText = oldToken.raw + "\n" + lines.joinToString("\n")
-                val newToken = list(newText)!!
+                val newToken = list(newText, 0)!!
                 tokens[tokens.size - 1] = newToken
                 raw = jsSubstring(raw, 0, raw.length - oldToken.raw.length) + newToken.raw
                 text = jsSubstring(text, 0, text.length - oldToken.raw.length) + newToken.raw
@@ -516,9 +789,10 @@ internal class Lexer {
         return Token("blockquote", raw, text, tokens)
     }
 
-    private fun list(source: String): Token? {
-        var src = source
-        var cap = R.blockList.exec(src) ?: return null
+    private fun list(src: String, at: Int): Token? {
+        val lead = Win.lead(src, at)
+        if (lead !in "*+-" && lead !in '0'..'9') return null
+        var cap = R.blockList.matchAt(Win.block(src, at), 0) ?: return null
         var bull = JsText.trim(cap.g(1)!!)
         val isOrdered = bull.length > 1
         val list = Token("list", "").also {
@@ -527,20 +801,24 @@ internal class Lexer {
             it.loose = false
         }
         bull = if (isOrdered) "[0-9]{1,9}\\" + bull.last() else "\\" + bull
-        val itemRegex = Regex("^( {0,3}$bull)((?:[\t ][^\\n]*)?(?:\\n|(?![\\s\\S])))")
+        val itemRegex = ListItemStops.item(bull)
         var endsWithBlankLine = false
-        while (src.isNotEmpty()) {
+        val listRaw = StringBuilder()
+        var q = at
+        while (q < src.length) {
             var endEarly = false
-            var raw: String
-            var itemContents = ""
-            cap = itemRegex.find(src) ?: break
-            if (R.blockHr.test(src)) break
-            raw = cap.value
-            src = src.substring(raw.length)
+            // Built up line by line, so StringBuilders (a long item would make `+=` quadratic).
+            val raw = StringBuilder()
+            val itemContents = StringBuilder()
+            val window = Win.block(src, q)
+            cap = itemRegex.matchAt(window, 0) ?: break
+            if (R.blockHr.matchAt(window, 0) != null) break
+            raw.append(cap.value)
+            q += cap.value.length
             val line0 = firstLine(cap.g(2)!!)
             val indentCol = cap.g(1)!!.length
             var line = R.otherLeadingSpaceTab.replaceFirstFn(line0) { expandTabs(it.value, indentCol) }
-            var nextLine = firstLine(src)
+            var nextLine = src.substring(q, Win.lineEnd(src, q))
             var blankLine = JsText.trim(line).isEmpty()
             var indent: Int
             if (blankLine) {
@@ -548,53 +826,54 @@ internal class Lexer {
             } else {
                 indent = R.otherNonSpaceChar.search(line)
                 indent = if (indent > 4) 1 else indent
-                itemContents = line.substring(indent)
+                itemContents.append(line.substring(indent))
                 indent += indentCol
             }
             if (blankLine && R.otherBlankLine.test(nextLine)) {
-                raw += nextLine + "\n"
-                src = jsSubstring(src, nextLine.length + 1)
+                raw.append(nextLine).append('\n')
+                q = minOf(src.length, q + nextLine.length + 1)
                 endEarly = true
             }
             if (!endEarly) {
-                val nextBullet = Regex("^ {0,${minOf(3, indent - 1).coerceAtLeast(0)}}(?:[*+-]|[0-9]{1,9}[.)])((?:[ \t][^\\n]*)?(?:\\n|(?![\\s\\S])))")
-                val hrRegex = Regex("^ {0,${minOf(3, indent - 1).coerceAtLeast(0)}}((?:-[ \t]*){3,}|(?:_[ \t]*){3,}|(?:\\*[ \t]*){3,})(?:\\n+|(?![\\s\\S]))")
-                val fencesBegin = Regex("^ {0,${minOf(3, indent - 1).coerceAtLeast(0)}}(?:```|~~~)")
-                val headingBegin = Regex("^ {0,${minOf(3, indent - 1).coerceAtLeast(0)}}#")
-                val htmlBegin = Regex(
-                    "^ {0,${minOf(3, indent - 1).coerceAtLeast(0)}}(?:</?(?:$BLOCK_TAGS)(?: +|(?![\\s\\S])|/?>)|<(?:script|pre|style|textarea|!--))",
-                    RegexOption.IGNORE_CASE,
-                )
-                val blockquoteBegin = Regex("^ {0,${minOf(3, indent - 1).coerceAtLeast(0)}}>")
-                while (src.isNotEmpty()) {
-                    val rawLine = firstLine(src)
+                val stops = ListItemStops.forIndent(minOf(3, indent - 1).coerceAtLeast(0))
+                val nextBullet = stops.nextBullet
+                val hrRegex = stops.hr
+                val fencesBegin = stops.fencesBegin
+                val headingBegin = stops.headingBegin
+                val htmlBegin = stops.htmlBegin
+                val blockquoteBegin = stops.blockquoteBegin
+                while (q < src.length) {
+                    val rawLine = src.substring(q, Win.lineEnd(src, q))
                     nextLine = rawLine
                     val nextLineWithoutTabs = R.otherLeadingSpaceTab.replaceFirstFn(nextLine) { m -> m.value.replace("\t", "    ") }
                     if (fencesBegin.test(nextLine) || headingBegin.test(nextLine) || htmlBegin.test(nextLine) ||
                         blockquoteBegin.test(nextLine) || nextBullet.test(nextLine) || hrRegex.test(nextLine)
                     ) break
                     if (R.otherNonSpaceChar.search(nextLineWithoutTabs) >= indent || JsText.trim(nextLine).isEmpty()) {
-                        itemContents += "\n" + nextLineWithoutTabs.substring(minOf(indent, nextLineWithoutTabs.length))
+                        itemContents.append('\n').append(nextLineWithoutTabs.substring(minOf(indent, nextLineWithoutTabs.length)))
                     } else {
                         if (blankLine) break
                         if (R.otherNonSpaceChar.search(line.replace("\t", "    ")) >= 4) break
                         if (fencesBegin.test(line)) break
                         if (headingBegin.test(line)) break
                         if (hrRegex.test(line)) break
-                        itemContents += "\n" + nextLine
+                        itemContents.append('\n').append(nextLine)
                     }
                     blankLine = JsText.trim(nextLine).isEmpty()
-                    raw += rawLine + "\n"
-                    src = jsSubstring(src, rawLine.length + 1)
+                    raw.append(rawLine).append('\n')
+                    q = minOf(src.length, q + rawLine.length + 1)
                     line = nextLineWithoutTabs.substring(minOf(indent, nextLineWithoutTabs.length))
                 }
             }
+            val itemRaw = raw.toString()
+            val itemText = itemContents.toString()
             if (!list.loose) {
-                if (endsWithBlankLine) list.loose = true else if (R.otherDoubleBlankLine.test(raw)) endsWithBlankLine = true
+                if (endsWithBlankLine) list.loose = true else if (R.otherDoubleBlankLine.test(itemRaw)) endsWithBlankLine = true
             }
-            list.items.add(Token("list_item", raw, itemContents, mutableListOf()).also { it.task = R.otherListIsTask.test(itemContents) })
-            list.raw += raw
+            list.items.add(Token("list_item", itemRaw, itemText, mutableListOf()).also { it.task = R.otherListIsTask.test(itemText) })
+            listRaw.append(itemRaw)
         }
+        list.raw = listRaw.toString()
         val lastItem = list.items.lastOrNull() ?: return null
         lastItem.raw = JsText.trimEnd(lastItem.raw)
         lastItem.text = JsText.trimEnd(lastItem.text)
@@ -649,34 +928,103 @@ internal class Lexer {
         return list
     }
 
-    private fun html(src: String): Token? {
-        val m = R.blockHtml.exec(src) ?: return null
-        val raw = trimTrailingBlankLines(m.value)
+    /**
+     * `block.html`: the site's rule is `^ {0,3}(?:` eight alternatives `)`, each a start and then a lazy
+     * `[\s\S]*?` up to its terminator (or the end, so once a start matches the rule matches). The
+     * starts are matched on the first line (`part.htmlStart1..8`); the terminators are found by scanning.
+     */
+    private fun html(src: String, at: Int): Token? {
+        var q = at
+        while (q < at + 3 && q < src.length && src[q] == ' ') q++
+        if (q >= src.length || src[q] != '<') return null
+        val line = Win.block(src, q)
+        val end = htmlBlockEnd(src, q, line) ?: return null
+        val raw = trimTrailingBlankLines(src.substring(at, end))
         return Token("html", raw, raw)
     }
 
-    private fun def(src: String): Token? {
-        val m = R.blockDef.exec(src) ?: return null
-        val tag = R.otherMultipleSpaceGlobal.replace(normalizeLabel(m.g(1)!!)) { " " }
-        val href = if (m.g(2).truthy()) R.inlineAnyPunctuation.replaceAllWithGroup1(R.otherHrefBrackets.replaceFirstWithGroup1(m.g(2)!!)) else ""
+    private fun htmlBlockEnd(src: String, q: Int, line: String): Int? {
+        // 1. <script>, <pre>, <style>, <textarea>: up to the matching end tag, then the rest of its line.
+        R.partHtmlStart1.matchAt(line, 0)?.let { m ->
+            val close = "</" + m.g(1)!! + ">"
+            val k = Win.indexOfAsciiIgnoreCase(src, close, q + m.value.length)
+            return if (k < 0) src.length else Win.restOfLine(src, k + close.length)
+        }
+        // 2. A comment: `<!-->`, `<!--->`, or up to `-->`; then the rest of the line.
+        if (R.partHtmlStart2.matchAt(line, 0) != null) {
+            val p = q + 4
+            val after = when {
+                src.startsWith("->", p) -> p + 2
+                src.startsWith(">", p) -> p + 1
+                else -> src.indexOf("-->", p).let { if (it < 0) src.length else it + 3 }
+            }
+            return Win.restOfLine(src, after)
+        }
+        // 3-5. Processing instructions, declarations, CDATA.
+        for ((start, close) in listOf(R.partHtmlStart3 to "?>", R.partHtmlStart4 to ">", R.partHtmlStart5 to "]]>")) {
+            val m = start.matchAt(line, 0) ?: continue
+            val k = src.indexOf(close, q + m.value.length)
+            return if (k < 0) src.length else Win.restOfLine(src, k + close.length)
+        }
+        // 6, 7. Block tags, and any other complete open tag alone on its line: up to a blank line.
+        for (start in listOf(R.partHtmlStart6, R.partHtmlStart7)) {
+            val m = start.matchAt(line, 0) ?: continue
+            return Win.untilBlankLine(src, q + m.value.length)
+        }
+        // 8. A closing tag alone on its line (its `\s*` before `>` may span lines): up to a blank line.
+        var w = q + 2
+        while (w < src.length && (src[w] in 'a'..'z' || src[w] in 'A'..'Z' || src[w] in '0'..'9' || src[w] == '-')) w++
+        while (w < src.length && JsText.isWhitespace(src[w])) w++
+        val m = R.partHtmlStart8.matchAt(src.substring(q, Win.blockEnd(src, minOf(w, src.length))), 0) ?: return null
+        return Win.untilBlankLine(src, q + m.value.length)
+    }
+
+    /**
+     * `block.def`. Its title may span lines, so the rule runs on the rest of the text, but only after a
+     * cheap check of what it needs first: ` {0,3}[label]:`.
+     */
+    private fun def(src: String, at: Int): Token? {
+        if (!startsLikeDef(src, at)) return null
+        val m = R.blockDef.matchAt(src.substring(at), 0) ?: return null
+        val tag = R.otherMultipleSpaceGlobal.replace(normalizeLabel(m.g(1)!!), " ")
+        val href = if (m.g(2).truthy()) R.inlineAnyPunctuation.replace(R.otherHrefBrackets.replaceFirstWithGroup1(m.g(2)!!), "\$1") else ""
         val t3 = m.g(3)
-        val title = if (t3.truthy()) R.inlineAnyPunctuation.replaceAllWithGroup1(t3!!.substring(1, t3.length - 1)) else t3
+        val title = if (t3.truthy()) R.inlineAnyPunctuation.replace(t3!!.substring(1, t3.length - 1), "\$1") else t3
         return Token("def", rtrim(m.value, '\n'), tag).also {
             it.href = href
             it.title = title
         }
     }
 
+    /** ` {0,3}\[` then a label (backslash pairs, no unescaped `[`) closed by `]:`. Necessary for `block.def`. */
+    private fun startsLikeDef(src: String, at: Int): Boolean {
+        var p = at
+        while (p < at + 3 && p < src.length && src[p] == ' ') p++
+        if (p >= src.length || src[p] != '[') return false
+        p++
+        val labelStart = p
+        while (p < src.length) {
+            when (src[p]) {
+                '\\' -> if (p + 1 < src.length) p += 2 else return false
+                '[' -> return false
+                ']' -> return p > labelStart && p + 1 < src.length && src[p + 1] == ':'
+                else -> p++
+            }
+        }
+        return false
+    }
+
     /** `block.table`: the header and delimiter rows by regex, the body rows scanned by hand. */
-    private fun table(src: String): Token? {
-        val head = R.partTableHead.matchAt(src, 0) ?: return null
-        var end = head.range.last + 1
+    private fun table(src: String, at: Int): Token? {
+        if (Win.nextLead(src, at) !in Win.TABLE_DELIMITER) return null
+        val head = R.partTableHead.matchAt(Win.twoLines(src, at), 0) ?: return null
+        var end = at + head.value.length
         var rowsText: String? = null
         if (end < src.length && src[end] == '\n') {
             val rowsStart = end + 1
             var p = rowsStart
             while (p < src.length) {
-                if (R.partTableRowStop.matchAt(src, p) != null) break
+                if (Win.lead(src, p) in Win.TABLE_ROW_STOP && R.partTableRowStop.matchAt(Win.twoLines(src, p), 0) != null) break
                 var q = p
                 while (q < src.length && src[q] != '\n' && src[q] != '\r' && src[q] != '\u2028' && src[q] != '\u2029') q++
                 if (q < src.length) {
@@ -695,9 +1043,9 @@ internal class Lexer {
         val g2 = head.g(2)!!
         if (!R.otherTableDelimiter.test(g2)) return null
         val headers = splitCells(g1)
-        val aligns = R.otherTableAlignChars.replace(g2) { "" }.split("|")
+        val aligns = R.otherTableAlignChars.replace(g2, "").split("|")
         val rows = if (rowsText != null && JsText.trim(rowsText).isNotEmpty()) R.otherTableRowBlankLine.replaceFirst(rowsText, "").split("\n") else emptyList()
-        val item = Token("table", rtrim(src.substring(0, end), '\n'))
+        val item = Token("table", rtrim(src.substring(at, end), '\n'))
         if (headers.size != aligns.size) return null
         for (a in aligns) {
             item.align.add(
@@ -720,50 +1068,64 @@ internal class Lexer {
      * `block.lheading`, scanned by hand (the regex repeats a group once per character): the text up to
      * the first line followed by a `===` or `---` underline, as long as no block starts on the way.
      */
-    private fun lheading(src: String): Token? {
-        if (R.partLheadingStart.matchAt(src, 0) != null) return null
-        var i = 0
+    private fun lheading(src: String, at: Int): Token? {
+        if (Win.lead(src, at) in Win.LHEADING_START && R.partLheadingStart.matchAt(Win.twoLines(src, at), 0) != null) return null
+        // A scan that found no underline before stopping at index S also answers for every later start
+        // up to S. Without this, a tight list item (one text token per line, each trying this rule
+        // first) is rescanned to its end for every line. marked's regex rescans too, natively.
+        if (src === noHeadingIn && at <= noHeadingUntil) return null
+        val none = { stop: Int ->
+            noHeadingIn = src
+            noHeadingUntil = stop
+            null
+        }
+        var i = at
         while (i < src.length) {
             val c = src[i]
             if (c == '\n') {
-                if (i >= 1) {
-                    val u = R.partLheadingUnderline.matchAt(src, i)
+                if (i > at && Win.lead(src, i + 1).let { it == '=' || it == '-' }) {
+                    val u = R.partLheadingUnderline.matchAt(src.substring(i, Win.blockEnd(src, minOf(i + 1, src.length))), 0)
                     if (u != null) {
-                        val text = JsText.trim(src.substring(0, i))
-                        val raw = rtrim(src.substring(0, u.range.last + 1), '\n')
+                        val text = JsText.trim(src.substring(at, i))
+                        val raw = rtrim(src.substring(at, i + u.value.length), '\n')
                         return Token("heading", raw, text, inline(text)).also { it.depth = if (u.g(1)!![0] == '=') 1 else 2 }
                     }
                 }
-                if (R.partLheadingStop.matchAt(src, i + 1) != null) return null
+                val stopLead = Win.lead(src, i + 1)
+                if ((stopLead in Win.LHEADING_STOP || Win.blankLine(src, i + 1)) && R.partLheadingStop.matchAt(Win.twoLines(src, i + 1), 0) != null) return none(i)
             } else if (c == '\r' || c == '\u2028' || c == '\u2029') {
-                return null
+                return none(i)
             }
             i++
         }
-        return null
+        return none(src.length)
     }
 
     /** `block.paragraph`, scanned by hand: the first line, then each next line unless a block starts there. */
-    private fun paragraph(src: String): Token? {
-        var end = src.indexOf('\n').let { if (it < 0) src.length else it }
-        if (end == 0) return null
+    private fun paragraph(src: String, at: Int): Token? {
+        var end = Win.lineEnd(src, at)
+        if (end == at) return null
         while (end < src.length) {
             val next = end + 1
-            if (R.partParagraphStop.matchAt(src, next) != null) break
-            val lineEnd = src.indexOf('\n', next).let { if (it < 0) src.length else it }
+            val stops = Win.lead(src, next) in Win.PARAGRAPH_STOP || Win.nextLead(src, next) in Win.TABLE_DELIMITER
+            if (stops && R.partParagraphStop.matchAt(Win.twoLines(src, next), 0) != null) break
+            val lineEnd = Win.lineEnd(src, next)
             if (lineEnd == next) break
             end = lineEnd
         }
-        val text = src.substring(0, end)
+        val text = src.substring(at, end)
         return Token("paragraph", text, text, inline(text))
     }
 
-    private fun text(src: String): Token? {
-        val m = R.blockText.exec(src) ?: return null
-        return Token("text", m.value, m.value, inline(m.value))
+    /** `block.text` (`^[^\n]+`). */
+    private fun text(src: String, at: Int): Token? {
+        val end = Win.lineEnd(src, at)
+        if (end == at) return null
+        val t = src.substring(at, end)
+        return Token("text", t, t, inline(t))
     }
 
-    // -- inline --
+    // -- inline (each tokenizer reads [src] from [at]) --
 
     private fun linkInText(e: String): Boolean {
         if (!e.contains('[')) return false
@@ -792,73 +1154,273 @@ internal class Lexer {
         return "[" + "a".repeat(r.length - 2) + "]"
     }
 
-    fun inlineTokens(source: String, tokens: MutableList<Token> = mutableListOf()): MutableList<Token> {
-        var src = source
-        var masked = src
-        if (src.contains('[')) masked = R.inlineReflinkSearch.replace(masked) { maskReflinks(it.value) }
-        masked = R.inlineAnyPunctuation.replace(masked) { "+".repeat(it.value.length) }
-        masked = R.inlineBlockSkip.replace(masked) { m ->
-            val r = m.g(2)
-            val n = if (r.truthy()) r!!.length else 0
-            m.value.substring(0, n) + "[" + "a".repeat(m.value.length - n - 2) + "]"
+    /** `src.replace(inline.anyPunctuation, m => "+".repeat(m.length))`, scanned by hand. */
+    private fun maskEscapes(s: String): String {
+        var i = s.indexOf('\\')
+        if (i < 0) return s
+        val sb = StringBuilder(s)
+        while (i >= 0 && i + 1 < s.length) {
+            val n = 1 + charCount(s.cpAt(i + 1))
+            if (R.inlineAnyPunctuation.matchAt(s.substring(i, i + n), 0) != null) {
+                for (k in i until i + n) sb[k] = '+'
+                i = s.indexOf('\\', i + n)
+            } else {
+                i = s.indexOf('\\', i + 1)
+            }
         }
+        return sb.toString()
+    }
+
+    fun inlineTokens(src: String, tokens: MutableList<Token> = mutableListOf()): MutableList<Token> {
+        // The masked copy has the same length as src: link texts, escapes, code spans and tags blanked out.
+        var masked = src
+        // Masking reference links changes nothing unless the document defines some.
+        if (links.isNotEmpty() && src.contains('[')) masked = R.inlineReflinkSearch.replaceEach(masked) { maskReflinks(it) }
+        masked = maskEscapes(masked)
+        // marked keeps `match[2].length` characters, but that group is empty or absent, so always none.
+        masked = R.inlineBlockSkip.replaceEach(masked) { m -> "[" + "a".repeat(m.length - 2) + "]" }
+        var pos = 0
         var keepPrevChar = false
         var prevChar = ""
         var guard = Int.MAX_VALUE
-        while (src.isNotEmpty()) {
-            if (src.length < guard) guard = src.length else error("Infinite loop on byte: ${src[0].code}")
+        var growing: Growing? = null
+        fun add(t: Token) {
+            growing?.flush()
+            growing = null
+            tokens.add(t)
+        }
+        fun merge(last: Token, t: Token) {
+            val g = growing?.takeIf { it.token === last } ?: run {
+                growing?.flush()
+                Growing(last).also { growing = it }
+            }
+            g.raw.append(t.raw)
+            g.text.append(t.text)
+        }
+        while (pos < src.length) {
+            val remaining = src.length - pos
+            if (remaining < guard) guard = remaining else error("Infinite loop on byte: ${src[pos].code}")
             if (!keepPrevChar) prevChar = ""
             keepPrevChar = false
-            var t: Token? = escape(src) ?: tag(src) ?: link(src)
+            var t: Token? = escape(src, pos) ?: tag(src, pos) ?: link(src, pos)
             if (t != null) {
-                src = src.substring(t.raw.length)
-                tokens.add(t)
+                pos = advance(src, pos, t)
+                add(t)
                 continue
             }
-            t = reflink(src)
+            t = reflink(src, pos)
             if (t != null) {
-                src = src.substring(t.raw.length)
+                pos = advance(src, pos, t)
                 val last = tokens.lastOrNull()
-                if (t.type == "text" && last?.type == "text") {
-                    last.raw += t.raw
-                    last.text += t.text
-                } else {
-                    tokens.add(t)
-                }
+                if (t.type == "text" && last?.type == "text") merge(last, t) else add(t)
                 continue
             }
-            t = emStrong(src, masked, prevChar) ?: codespan(src) ?: br(src) ?: del(src, masked, prevChar) ?: autolink(src) ?: (if (!inLink) url(src) else null)
+            t = emStrong(src, pos, masked, prevChar) ?: codespan(src, pos) ?: br(src, pos) ?: del(src, pos, masked, prevChar) ?:
+                autolink(src, pos) ?: (if (!inLink) url(src, pos) else null)
             if (t != null) {
-                src = src.substring(t.raw.length)
-                tokens.add(t)
+                pos = advance(src, pos, t)
+                add(t)
                 continue
             }
-            t = inlineText(src)
+            t = inlineText(src, pos)
             if (t != null) {
-                src = src.substring(t.raw.length)
+                pos = advance(src, pos, t)
                 if (!t.raw.endsWith("_")) prevChar = t.raw.substring(t.raw.length - 1)
                 keepPrevChar = true
                 val last = tokens.lastOrNull()
-                if (last?.type == "text") {
-                    last.raw += t.raw
-                    last.text += t.text
-                } else {
-                    tokens.add(t)
-                }
+                if (last?.type == "text") merge(last, t) else add(t)
                 continue
             }
-            if (src.isNotEmpty()) error("Infinite loop on byte: ${src[0].code}")
+            if (pos < src.length) error("Infinite loop on byte: ${src[pos].code}")
         }
+        growing?.flush()
         return tokens
     }
 
-    private fun escape(src: String): Token? {
-        val m = R.inlineEscape.exec(src) ?: return null
+    private fun escape(src: String, at: Int): Token? {
+        if (src[at] != '\\') return null
+        val m = R.inlineEscape.matchAt(src.substring(at, minOf(src.length, at + 2)), 0) ?: return null
         return Token("escape", m.value, m.g(1)!!)
     }
 
-    private fun tag(src: String): Token? {
-        val m = R.inlineTag.exec(src) ?: return null
+    /** `inline.tag` at [at]: every alternative starts with `<`. */
+    private fun tagMatch(src: String, at: Int): MatchResult? =
+        if (at < src.length && src[at] == '<') R.inlineTag.matchAt(src.substring(at, tagReach(src, at)), 0) else null
+
+    /**
+     * How far `inline.tag` can read from the `<` at [at]: a comment to `-->`, a declaration or CDATA
+     * section to its `>`, an end tag to its `>`, a processing instruction to `?>`, and an open tag
+     * through its attributes (quoted values may hold `>` and newlines) to its `>`. Two characters of
+     * slack; the end of the text when a construct doesn't close.
+     */
+    private fun tagReach(s: String, at: Int): Int {
+        val n = s.length
+        fun after(needle: String, from: Int): Int = s.indexOf(needle, from).let { if (it < 0) n else it + needle.length }
+        val reach = when (s.getOrNull(at + 1)) {
+            '!' -> maxOf(after("-->", at + 4), after(">", at + 2), after("]]>", at + 2))
+            '?' -> after("?>", at + 2)
+            '/' -> {
+                var q = at + 2
+                while (q < n && (s[q].isLetterOrDigit() || s[q] == '-')) q++
+                while (q < n && JsText.isWhitespace(s[q])) q++
+                q + 1
+            }
+            else -> openTagReach(s, at)
+        }
+        return minOf(n, reach + 2)
+    }
+
+    /** `<name (attr(=value)?)* /?>`, scanned as the rule reads it (each step has one way to go). */
+    private fun openTagReach(s: String, at: Int): Int {
+        val n = s.length
+        var q = at + 1
+        while (q < n && (s[q].isLetterOrDigit() || s[q] == '-')) q++
+        while (true) {
+            var w = q
+            while (w < n && JsText.isWhitespace(s[w])) w++
+            if (w >= n) return n
+            if (s[w] == '/' || s[w] == '>') return w + 2
+            if (w == q) return w + 1 // an attribute needs whitespace before it
+            val c = s[w]
+            if (!(c in 'a'..'z' || c in 'A'..'Z' || c == ':' || c == '_')) return w + 1
+            var e = w + 1
+            while (e < n && (s[e] in 'a'..'z' || s[e] in 'A'..'Z' || s[e] in '0'..'9' || s[e] in "_.:-")) e++
+            var v = e
+            while (v < n && JsText.isWhitespace(s[v])) v++
+            if (v < n && s[v] == '=') {
+                v++
+                while (v < n && JsText.isWhitespace(s[v])) v++
+                if (v >= n) return n
+                q = when (s[v]) {
+                    '"', '\'' -> s.indexOf(s[v], v + 1).let { if (it < 0) return n else it + 1 }
+                    else -> {
+                        var u = v
+                        while (u < n && !JsText.isWhitespace(s[u]) && s[u] !in "\"'=<>`") u++
+                        if (u == v) return v + 1
+                        u
+                    }
+                }
+            } else {
+                q = e
+            }
+        }
+    }
+
+    /**
+     * Where a link label (`!?\[` at [open]) closes: the index of its `]`, or -1 if it can't close, or
+     * [UNKNOWN] when the rule could read it more than one way. Its items: brackets nested two deep,
+     * backslash pairs, a backtick run closed by the next run, and anything else.
+     */
+    private fun labelEnd(s: String, open: Int): Int {
+        val n = s.length
+        var p = open + 1
+        while (p < n) {
+            when (s[p]) {
+                ']' -> return p
+                '\\' -> if (p + 1 < n) p += 2 else return -1
+                '[' -> {
+                    var q = p + 1
+                    var depth = 1
+                    while (q < n && depth > 0) {
+                        when (s[q]) {
+                            '\\' -> q++
+                            '[' -> if (depth == 2) return -1 else depth++
+                            ']' -> depth--
+                        }
+                        q++
+                    }
+                    if (depth > 0) return -1
+                    p = q
+                }
+                '`' -> {
+                    val runEnd = runEnd(s, p, '`')
+                    // `` ``+(?=\]) `` is a second reading when the run is followed by `]`.
+                    if (runEnd - p >= 2 && runEnd < n && s[runEnd] == ']') return UNKNOWN
+                    val next = s.indexOf('`', runEnd)
+                    if (next < 0) return -1
+                    p = runEnd(s, next, '`')
+                }
+                else -> p++
+            }
+        }
+        return -1
+    }
+
+    /** How far `inline.link` can read from [at] (see [labelEnd]); the end of the text when unsure. */
+    private fun linkReach(s: String, at: Int): Int {
+        val n = s.length
+        val open = if (s[at] == '!') at + 1 else at
+        val label = labelEnd(s, open)
+        if (label < 0) return n // can't close, or more than one reading: let the rule read the rest
+        if (label + 1 >= n || s[label + 1] != '(') return minOf(n, label + 3)
+        var h = label + 2
+        while (h < n && JsText.isWhitespace(s[h])) h++
+        // The destination: `<…>` (within the line), or a run up to a space or control character.
+        var reach = h + 1
+        val ends = mutableListOf<Int>()
+        if (h < n && s[h] == '<') {
+            var q = h + 1
+            while (q < n && s[q] != '>' && s[q] != '\n' && s[q] != '<') q += if (s[q] == '\\' && q + 1 < n && s[q + 1] != '\n') 2 else 1
+            reach = maxOf(reach, q + 1)
+            if (q < n && s[q] == '>') ends += q + 1
+        }
+        var r = h
+        while (r < n && s[r] != ' ' && s[r] >= ' ') r++
+        reach = maxOf(reach, r + 1)
+        ends += r
+        // An optional title after spaces (and at most one newline), then whitespace and `)`.
+        for (from in ends) {
+            var t = from
+            while (t < n && (s[t] == ' ' || s[t] == '\t')) t++
+            if (t < n && s[t] == '\n') t++
+            while (t < n && (s[t] == ' ' || s[t] == '\t')) t++
+            var end = t
+            if (t < n && s[t] in "\"'(") {
+                val close = if (s[t] == '(') ')' else s[t]
+                var q = t + 1
+                while (q < n && !(s[q] == close && s[q - 1] != '\\')) q++
+                if (q >= n) return n
+                end = q + 1
+            }
+            while (end < n && JsText.isWhitespace(s[end])) end++
+            reach = maxOf(reach, end + 1)
+        }
+        return minOf(n, reach + 2)
+    }
+
+    /** How far `inline.reflink` and then `inline.nolink` can read from [at]. */
+    private fun reflinkReach(s: String, at: Int): Int {
+        val n = s.length
+        val open = if (s[at] == '!') at + 1 else at
+        val label = labelEnd(s, open)
+        if (label == UNKNOWN) return n
+        var reach = open + 2
+        if (label >= 0) {
+            reach = label + 2
+            if (label + 1 < n && s[label + 1] == '[') reach = maxOf(reach, simpleLabelEnd(s, label + 1) + 2)
+        } else {
+            return n
+        }
+        // nolink: a plain label (no brackets inside), then an optional `[]`.
+        reach = maxOf(reach, simpleLabelEnd(s, open) + 4)
+        return minOf(n, reach + 2)
+    }
+
+    /** `\[(?:\\[\s\S]|[^\[\]\\]++)+\]` from [open]: the index of the `]`, or where it fails. */
+    private fun simpleLabelEnd(s: String, open: Int): Int {
+        var p = open + 1
+        while (p < s.length) {
+            when (s[p]) {
+                ']', '[' -> return p
+                '\\' -> p += 2
+                else -> p++
+            }
+        }
+        return s.length
+    }
+
+    private fun tag(src: String, at: Int): Token? {
+        val m = tagMatch(src, at) ?: return null
         val raw = m.value
         if (!inLink && R.otherStartATag.test(raw)) inLink = true else if (inLink && R.otherEndATag.test(raw)) inLink = false
         if (!inRawBlock && R.otherStartPreScriptTag.test(raw)) inRawBlock = true else if (inRawBlock && R.otherEndPreScriptTag.test(raw)) inRawBlock = false
@@ -866,7 +1428,7 @@ internal class Lexer {
     }
 
     /** Is there raw HTML or an autolink inside the link text that runs past it? */
-    private fun htmlInLinkText(src: String, text: String, offset: Int): Boolean {
+    private fun htmlInLinkText(src: String, at: Int, text: String, offset: Int): Boolean {
         if (!text.contains('<')) return false
         var s = 0
         while (s < text.length) {
@@ -885,8 +1447,8 @@ internal class Lexer {
                 s++
                 continue
             }
-            val rest = src.substring(minOf(src.length, offset + s))
-            val l = R.inlineTag.exec(rest) ?: R.inlineAutolink.exec(rest)
+            val p = minOf(src.length, at + offset + s)
+            val l = tagMatch(src, p) ?: autolinkMatch(src, p)
             if (l != null) {
                 if (l.value.length > text.length - s) return true
                 s += l.value.length
@@ -912,11 +1474,16 @@ internal class Lexer {
         return if (level > 0) -2 else -1
     }
 
-    private fun link(src: String): Token? {
-        val m = R.inlineLink.exec(src) ?: return null
+    /** `!?\[` at [at]: links, images and reference links start this way. */
+    private fun startsLink(src: String, at: Int): Boolean =
+        src[at] == '[' || (src[at] == '!' && at + 1 < src.length && src[at + 1] == '[')
+
+    private fun link(src: String, at: Int): Token? {
+        if (!startsLink(src, at)) return null
+        val m = R.inlineLink.matchAt(src.substring(at, linkReach(src, at)), 0) ?: return null
         val cap = arrayOf(m.value, m.g(1) ?: "", m.g(2) ?: "", m.g(3))
         val offset = if (cap[0]!![0] == '!') 2 else 1
-        if (htmlInLinkText(src, cap[1]!!, offset)) return null
+        if (htmlInLinkText(src, at, cap[1]!!, offset)) return null
         val trimmedUrl = JsText.trim(cap[2]!!)
         if (R.otherStartAngleBracket.test(trimmedUrl)) {
             if (!R.otherEndAngleBracket.test(trimmedUrl)) return null
@@ -939,14 +1506,14 @@ internal class Lexer {
         if (R.otherStartAngleBracket.test(href)) href = href.substring(1, maxOf(1, href.length - 1))
         return outputLink(
             cap,
-            if (href.isNotEmpty()) R.inlineAnyPunctuation.replaceAllWithGroup1(href) else href,
-            if (title.isNotEmpty()) R.inlineAnyPunctuation.replaceAllWithGroup1(title) else title,
+            if (href.isNotEmpty()) R.inlineAnyPunctuation.replace(href, "\$1") else href,
+            if (title.isNotEmpty()) R.inlineAnyPunctuation.replace(title, "\$1") else title,
             cap[0]!!,
         )
     }
 
     private fun outputLink(cap: Array<String?>, href: String, title: String?, raw: String): Token? {
-        val text = R.otherOutputLinkReplace.replaceAllWithGroup1(cap[1]!!)
+        val text = R.otherOutputLinkReplace.replace(cap[1]!!, "\$1")
         val isImage = cap[0]!![0] == '!'
         inLink = true
         val prevEmitted = linkEmitted
@@ -969,11 +1536,13 @@ internal class Lexer {
         }
     }
 
-    private fun reflink(src: String): Token? {
-        val m = R.inlineReflink.exec(src) ?: R.inlineNolink.exec(src) ?: return null
+    private fun reflink(src: String, at: Int): Token? {
+        if (!startsLink(src, at)) return null
+        val rest = src.substring(at, reflinkReach(src, at))
+        val m = R.inlineReflink.exec(rest) ?: R.inlineNolink.exec(rest) ?: return null
         val offset = if (m.value[0] == '!') 2 else 1
-        if (htmlInLinkText(src, m.g(1) ?: "", offset)) return null
-        val key = normalizeLabel(R.otherMultipleSpaceGlobal.replace(if (m.g(2).truthy()) m.g(2)!! else m.g(1) ?: "") { " " })
+        if (htmlInLinkText(src, at, m.g(1) ?: "", offset)) return null
+        val key = normalizeLabel(R.otherMultipleSpaceGlobal.replace(if (m.g(2).truthy()) m.g(2)!! else m.g(1) ?: "", " "))
         val def = links[key]
         if (def == null) {
             val c = m.value.substring(0, 1)
@@ -982,8 +1551,66 @@ internal class Lexer {
         return outputLink(arrayOf(m.value, m.g(1) ?: "", m.g(2), null), def.href, def.title, m.value)
     }
 
-    private fun emStrong(src: String, maskedSrc: String, prevChar: String): Token? {
-        val match = R.inlineEmStrongLDelim.exec(src) ?: return null
+    /** The end of the run of [c] starting at [at]. */
+    private fun runEnd(s: String, at: Int, c: Char): Int {
+        var q = at
+        while (q < s.length && s[q] == c) q++
+        return q
+    }
+
+    /**
+     * `re.exec(masked.slice(base))` from [from] for the closing-delimiter rules, without copying the
+     * rest of the text: the window ends two characters after the next run of [delim] (as far as those
+     * rules read from any position before that run ends); a match that starts before the run ends is
+     * exact, otherwise the window grows. The rules' `^` alternative (tried at [base] only) reads up to
+     * [firstReach]. Returns the match with its offsets relative to [base].
+     */
+    private fun findDelimiter(re: Regex, masked: String, base: Int, from: Int, delim: Char, firstReach: Int): Delimiter? {
+        val start = base + from
+        if (start > masked.length) return null
+        // From the second search on, start the window one character early so `^` can't match at its start.
+        val windowStart = if (from == 0) base else start - 1
+        var runs = 1
+        while (true) {
+            var q = start
+            var lastRunEnd = -1
+            for (k in 0 until runs) {
+                val r = masked.indexOf(delim, q)
+                if (r < 0) {
+                    lastRunEnd = -1
+                    break
+                }
+                q = runEnd(masked, r, delim)
+                lastRunEnd = q
+            }
+            var end = if (lastRunEnd < 0) masked.length else minOf(masked.length, lastRunEnd + 3)
+            if (from == 0) end = maxOf(end, firstReach)
+            val m = re.find(masked.substring(windowStart, end), start - windowStart)
+            if (end == masked.length) return m?.let { Delimiter(it, windowStart - base) }
+            if (m != null && windowStart + m.range.first < lastRunEnd) return Delimiter(m, windowStart - base)
+            runs *= 2
+        }
+    }
+
+    /** How far the `^` alternative of the em/strong closing rules can read: past five `*` or `_` characters. */
+    private fun emStrongFirstReach(masked: String, base: Int): Int {
+        var seen = 0
+        var i = base
+        while (i < masked.length) {
+            val c = masked[i]
+            if (c == '*' || c == '_') {
+                seen++
+                if (seen == 6) return minOf(masked.length, i + 2)
+            }
+            i++
+        }
+        return masked.length
+    }
+
+    private fun emStrong(src: String, at: Int, maskedSrc: String, prevChar: String): Token? {
+        val c0 = src[at]
+        if (c0 != '*' && c0 != '_') return null
+        val match = R.inlineEmStrongLDelim.matchAt(src.substring(at, minOf(src.length, runEnd(src, at, c0) + 2)), 0) ?: return null
         val g = { i: Int -> match.g(i).truthy() }
         if (!g(1) && !g(2) && !g(3) && !g(4)) return null
         if (g(4) && R.otherUnicodeAlphaNumeric.test(prevChar)) return null
@@ -994,11 +1621,13 @@ internal class Lexer {
         val lastCharLength0 = match.value[0]
         val prevIsSame = prevChar == lastCharLength0.toString()
         val endReg = if (lastCharLength0 == '*') R.inlineEmStrongRDelimAst else R.inlineEmStrongRDelimUnd
-        val masked = jsSlice(maskedSrc, -1 * src.length + lLength)
+        // marked: `maskedSrc.slice(-1 * src.length + lLength)`, i.e. the masked text from at + lLength.
+        val base = at + lLength
+        val firstReach = emStrongFirstReach(maskedSrc, base)
         var pos = 0
         while (true) {
-            val m = endReg.find(masked, pos) ?: break
-            pos = m.range.last + 1
+            val m = findDelimiter(endReg, maskedSrc, base, pos, lastCharLength0, firstReach) ?: break
+            pos = m.end
             val rDelim = (1..6).firstNotNullOfOrNull { i -> m.g(i).takeIf { it.truthy() } } ?: continue
             var rLength = cpCount(rDelim)
             if (m.g(3).truthy() || m.g(4).truthy()) {
@@ -1016,7 +1645,7 @@ internal class Lexer {
             if (delimTotal > 0) continue
             rLength = minOf(rLength, rLength + delimTotal + midDelimTotal)
             val firstLen = charCount(m.value.cpAt(0))
-            val raw = jsSlice(src, 0, lLength + m.range.first + firstLen + rLength)
+            val raw = src.substring(at, minOf(src.length, at + lLength + m.start + firstLen + rLength))
             if (minOf(lLength, rLength) % 2 != 0) {
                 val text = jsSlice(raw, 1, -1)
                 return Token("em", raw, text, inlineTokens(text))
@@ -1027,8 +1656,27 @@ internal class Lexer {
         return null
     }
 
-    private fun codespan(src: String): Token? {
-        val m = R.inlineCode.exec(src) ?: return null
+    /**
+     * `inline.code`: an opening backtick run, then up to the first later run of exactly as many backticks
+     * (the content has no such run), so the window ends one character after that run.
+     */
+    private fun codespan(src: String, at: Int): Token? {
+        if (src[at] != '`') return null
+        val openEnd = runEnd(src, at, '`')
+        val open = openEnd - at
+        var end = src.length
+        var p = openEnd + 1
+        while (p < src.length) {
+            val r = src.indexOf('`', p)
+            if (r < 0) break
+            val q = runEnd(src, r, '`')
+            if (q - r == open) {
+                end = minOf(src.length, q + 1)
+                break
+            }
+            p = q
+        }
+        val m = R.inlineCode.matchAt(src.substring(at, end), 0) ?: return null
         var text = m.g(2)!!.replace("\n", " ")
         val hasNonSpace = R.otherNonSpaceChar.test(text)
         val hasSpaceAtEnds = R.otherStartingSpaceChar.test(text) && R.otherEndingSpaceChar.test(text)
@@ -1036,21 +1684,29 @@ internal class Lexer {
         return Token("codespan", m.value, text)
     }
 
-    private fun br(src: String): Token? {
-        val m = R.inlineBr.exec(src) ?: return null
+    /** `inline.br` (`^( {2,}|\\)\n(?!\s*$)[ \t]*`): reads to the first non-space character after the newline. */
+    private fun br(src: String, at: Int): Token? {
+        val c = src[at]
+        if (c != ' ' && c != '\\') return null
+        var q = if (c == '\\') at + 1 else runEnd(src, at, ' ')
+        if (q >= src.length || src[q] != '\n') return null
+        q++
+        while (q < src.length && JsText.isWhitespace(src[q])) q++
+        val m = R.inlineBr.matchAt(src.substring(at, minOf(src.length, q + 1)), 0) ?: return null
         return Token("br", m.value)
     }
 
-    private fun del(src: String, maskedSrc: String, prevChar: String): Token? {
-        val match = R.inlineDelLDelim.exec(src) ?: return null
+    private fun del(src: String, at: Int, maskedSrc: String, prevChar: String): Token? {
+        if (src[at] != '~') return null
+        val match = R.inlineDelLDelim.matchAt(src.substring(at, minOf(src.length, at + 4)), 0) ?: return null
         if (match.g(1).truthy() && prevChar.isNotEmpty() && R.inlinePunctuation.exec(prevChar) == null) return null
         val lLength = cpCount(match.value) - 1
         var delimTotal = lLength
-        val masked = jsSlice(maskedSrc, -1 * src.length + lLength)
+        val base = at + lLength
         var pos = 0
         while (true) {
-            val m = R.inlineDelRDelim.find(masked, pos) ?: break
-            pos = m.range.last + 1
+            val m = findDelimiter(R.inlineDelRDelim, maskedSrc, base, pos, '~', base) ?: break
+            pos = m.end
             val rDelim = (1..6).firstNotNullOfOrNull { i -> m.g(i).takeIf { it.truthy() } } ?: continue
             var rLength = cpCount(rDelim)
             if (rLength != lLength) continue
@@ -1062,15 +1718,23 @@ internal class Lexer {
             if (delimTotal > 0) continue
             rLength = minOf(rLength, rLength + delimTotal)
             val firstLen = charCount(m.value.cpAt(0))
-            val raw = jsSlice(src, 0, lLength + m.range.first + firstLen + rLength)
+            val raw = src.substring(at, minOf(src.length, at + lLength + m.start + firstLen + rLength))
             val text = jsSlice(raw, lLength, -lLength)
             return Token("del", raw, text, inlineTokens(text))
         }
         return null
     }
 
-    private fun autolink(src: String): Token? {
-        val m = R.inlineAutolink.exec(src) ?: return null
+    /** `inline.autolink`: `<`, then characters up to the first space, `<` or `>` and one more. */
+    private fun autolinkMatch(src: String, at: Int): MatchResult? {
+        if (at >= src.length || src[at] != '<') return null
+        var q = at + 1
+        while (q < src.length && !JsText.isWhitespace(src[q]) && src[q] != '<' && src[q] != '>' && src[q] >= ' ') q++
+        return R.inlineAutolink.matchAt(src.substring(at, minOf(src.length, q + 2)), 0)
+    }
+
+    private fun autolink(src: String, at: Int): Token? {
+        val m = autolinkMatch(src, at) ?: return null
         val text = m.g(1)!!
         val href = if (m.g(2) == "@") "mailto:$text" else text
         return Token("link", m.value, text, mutableListOf(Token("text", text, text))).also {
@@ -1079,8 +1743,12 @@ internal class Lexer {
         }
     }
 
-    private fun url(src: String): Token? {
-        val m = R.inlineUrl.exec(src) ?: return null
+    /** `inline.url`: every alternative stays within a run of characters other than spaces and `<`. */
+    private fun url(src: String, at: Int): Token? {
+        if (!mayStartUrl(src, at)) return null
+        var q = at
+        while (q < src.length && !JsText.isWhitespace(src[q]) && src[q] != '<') q++
+        val m = R.inlineUrl.matchAt(src.substring(at, minOf(src.length, q + 2)), 0) ?: return null
         var raw = m.value
         val text: String
         val href: String
@@ -1102,18 +1770,83 @@ internal class Lexer {
         }
     }
 
-    private fun inlineText(src: String): Token? {
-        val m = R.inlineText.exec(src) ?: return null
-        val raw = m.value
-        val text = if (inRawBlock) raw else R.otherNumericCharacterReference.replace(raw) { r ->
-            val dec = r.g(1)
-            val n = if (dec == null) r.g(2)!!.toLong(16) else dec.toLong()
-            if (n == 0L || n > 1114111L || n in 55296L..57343L) "�" else StringBuilder().appendCodePoint(n.toInt()).toString()
+    /**
+     * Every `inline.url` alternative starts with `mailto:`, `xmpp:`, `http://`, `https://`, `ftp://`,
+     * `www.` or a run of address characters followed by `@`.
+     */
+    private fun mayStartUrl(s: String, at: Int): Boolean {
+        if (s.startsWith("mailto:", at) || s.startsWith("xmpp:", at) || s.startsWith("www.", at)) return true
+        val c = s[at]
+        if (c == 'h' || c == 'H' || c == 'f' || c == 'F') {
+            var i = at + 1
+            while (i < s.length && i < at + 6 && s[i].isLetter()) i++
+            if (s.startsWith("://", i)) return true
         }
+        var i = at
+        while (i < s.length && (s[i] in 'a'..'z' || s[i] in 'A'..'Z' || s[i] in '0'..'9' || s[i] in "._+-")) i++
+        return i > at && i < s.length && s[i] == '@'
+    }
+
+    /**
+     * How far `inline.text` can read from [at]. Its lazy body stops for certain at a special character
+     * (`\ < ! [ ` * ~ _`), "http", "ftp://" or "www."; lookaheads before that point read at most six
+     * characters on, or along a run of e-mail address characters.
+     */
+    private fun inlineTextReach(src: String, at: Int): Int {
+        val c = src[at]
+        var stop = at + 1
+        if (c == '`' || c == '~') stop = runEnd(src, at, c)
+        while (stop < src.length && !certainTextStop(src, stop)) stop++
+        if (stop >= src.length) return src.length
+        var q = stop
+        while (q < src.length && isEmailChar(src[q])) q++
+        return minOf(src.length, maxOf(q + 1, stop + 7))
+    }
+
+    private fun certainTextStop(s: String, i: Int): Boolean = when (s[i]) {
+        '\\', '<', '!', '[', '`', '*', '~', '_' -> true
+        'h', 'H' -> i + 3 < s.length && s[i + 1] in "tT" && s[i + 2] in "tT" && s[i + 3] in "pP"
+        'f', 'F' -> i + 5 < s.length && s[i + 1] in "tT" && s[i + 2] in "pP" && s[i + 3] == ':' && s[i + 4] == '/' && s[i + 5] == '/'
+        'w' -> s.startsWith("ww.", i + 1)
+        else -> false
+    }
+
+    private fun isEmailChar(c: Char): Boolean =
+        c in 'a'..'z' || c in 'A'..'Z' || c in '0'..'9' || c in ".!#$%&'*+/=?_`{|}~-"
+
+    private fun inlineText(src: String, at: Int): Token? {
+        val m = R.inlineText.matchAt(src.substring(at, inlineTextReach(src, at)), 0) ?: return null
+        val raw = m.value
+        val text = if (inRawBlock) raw else decodeNumericReferences(raw)
         return Token("text", raw, text).also { it.escaped = inRawBlock }
     }
 
+    /** `raw.replace(other.numericCharacterReference, …)`, scanned by hand (a match is at most ten characters). */
+    private fun decodeNumericReferences(raw: String): String {
+        var i = raw.indexOf("&#")
+        if (i < 0) return raw
+        val sb = StringBuilder()
+        var copied = 0
+        while (i >= 0) {
+            val r = R.otherNumericCharacterReference.matchAt(raw.substring(i, minOf(raw.length, i + 10)), 0)
+            if (r == null) {
+                i = raw.indexOf("&#", i + 1)
+                continue
+            }
+            val dec = r.g(1)
+            val n = if (dec == null) r.g(2)!!.toLong(16) else dec.toLong()
+            sb.append(raw, copied, i)
+            sb.append(if (n == 0L || n > 1114111L || n in 55296L..57343L) "�" else StringBuilder().appendCodePoint(n.toInt()).toString())
+            copied = i + r.value.length
+            i = raw.indexOf("&#", copied)
+        }
+        sb.append(raw, copied, raw.length)
+        return sb.toString()
+    }
+
     companion object {
+        private const val UNKNOWN = -2
+
         const val BLOCK_TAGS =
             "address|article|aside|base|basefont|blockquote|body|caption|center|col|colgroup|dd|details|dialog|dir|div|dl|dt|fieldset|" +
                 "figcaption|figure|footer|form|frame|frameset|h[1-6]|head|header|hr|html|iframe|legend|li|link|main|menu|menuitem|meta|nav|" +
@@ -1122,6 +1855,14 @@ internal class Lexer {
         /** JS `+str` for the ordered-list start (digits only here). */
         private fun jsNumber(s: String): Int = s.toLongOrNull()?.coerceAtMost(Int.MAX_VALUE.toLong())?.toInt() ?: 0
     }
+}
+
+/** A closing-delimiter match, with offsets relative to the search base. */
+private class Delimiter(private val m: MatchResult, private val shift: Int) {
+    val value: String get() = m.value
+    val start: Int get() = m.range.first + shift
+    val end: Int get() = m.range.last + 1 + shift
+    fun g(i: Int): String? = m.g(i)
 }
 
 // ---- Parser and renderer ----

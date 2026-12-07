@@ -20,10 +20,13 @@ kotlin {
         commonMain {
             kotlin.srcDir(rootProject.file("core/engine-api/src/commonMain/kotlin"))
             engineDirs.forEach { kotlin.srcDir(it.resolve("src/commonMain/kotlin")) }
+            kotlin.srcDir(rootProject.file("engines/text-platform/src/commonMain/kotlin"))
             dependencies { implementation(libs.kotlinx.coroutines.core) }
         }
         androidMain {
             kotlin.srcDir(rootProject.file("core/engine-api/src/jvmMain/kotlin"))
+            // The ICU word segmenter (Chinese, Japanese, Thai…), tested against Intl.Segmenter fixtures.
+            kotlin.srcDir(rootProject.file("engines/text-platform/src/androidMain/kotlin"))
         }
         val androidInstrumentedTest by getting {
             kotlin.srcDir(rootProject.file("core/engine-api/src/jvmTest/kotlin"))

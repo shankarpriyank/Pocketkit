@@ -89,7 +89,8 @@ enum class FileKind(val defaultLabel: String) {
     }
 }
 
-data class SavedLocation(val uri: String, val label: String)
+/** Where a file was saved; [name] is the name it got (the system adds " (1)" when the name is taken). */
+data class SavedLocation(val uri: String, val label: String, val name: String? = null)
 
 class StorageFullException(val neededBytes: Long, val freeBytes: Long) : Exception("Not enough space to save")
 

@@ -36,6 +36,26 @@ internal object MarkedRules {
     /** marked `part.lheadingUnderline` (flags `none`). */
     val partLheadingUnderline: Regex by lazy { Regex("\\n {0,3}(=+|-+) *(?:\\n+|(?![\\s\\S]))") }
 
+    // The first line of a fenced code block, and the start of each kind of HTML block (in order).
+    /** marked `part.fenceOpen` (flags `none`). */
+    val partFenceOpen: Regex by lazy { Regex("^ {0,3}(`{3,}(?=[^`\\n]*(?:\\n|(?![\\s\\S])))|~{3,})([^\\n]*)(?:\\n|(?![\\s\\S]))") }
+    /** marked `part.htmlStart1` (flags `i`). */
+    val partHtmlStart1: Regex by lazy { Regex("<(script|pre|style|textarea)[\\t\\n\\x0B\\f\\r \\u00A0\\u1680\\u2000-\\u200A\\u2028\\u2029\\u202F\\u205F\\u3000\\uFEFF>]", setOf(RegexOption.IGNORE_CASE)) }
+    /** marked `part.htmlStart2` (flags `i`). */
+    val partHtmlStart2: Regex by lazy { Regex("<!--", setOf(RegexOption.IGNORE_CASE)) }
+    /** marked `part.htmlStart3` (flags `i`). */
+    val partHtmlStart3: Regex by lazy { Regex("<\\?", setOf(RegexOption.IGNORE_CASE)) }
+    /** marked `part.htmlStart4` (flags `i`). */
+    val partHtmlStart4: Regex by lazy { Regex("<![A-Z]", setOf(RegexOption.IGNORE_CASE)) }
+    /** marked `part.htmlStart5` (flags `i`). */
+    val partHtmlStart5: Regex by lazy { Regex("<!\\[CDATA\\[", setOf(RegexOption.IGNORE_CASE)) }
+    /** marked `part.htmlStart6` (flags `i`). */
+    val partHtmlStart6: Regex by lazy { Regex("</?(address|article|aside|base|basefont|blockquote|body|caption|center|col|colgroup|dd|details|dialog|dir|div|dl|dt|fieldset|figcaption|figure|footer|form|frame|frameset|h[1-6]|head|header|hr|html|iframe|legend|li|link|main|menu|menuitem|meta|nav|noframes|ol|optgroup|option|p|param|search|section|summary|table|tbody|td|tfoot|th|thead|title|tr|track|ul)(?: +|\\n|/?>)", setOf(RegexOption.IGNORE_CASE)) }
+    /** marked `part.htmlStart7` (flags `i`). */
+    val partHtmlStart7: Regex by lazy { Regex("<(?!script|pre|style|textarea)([a-z][a-z0-9-]*)(?: +[a-zA-Z:_][A-Za-z0-9_.:-]*(?: *= *\"[^\"\\n]*\"| *= *'[^'\\n]*'| *= *[^\\t\\n\\x0B\\f\\r \\u00A0\\u1680\\u2000-\\u200A\\u2028\\u2029\\u202F\\u205F\\u3000\\uFEFF\"'=<>`]+)?)*? */?>(?=[ \\t]*(?:\\n|(?![\\s\\S])))", setOf(RegexOption.IGNORE_CASE)) }
+    /** marked `part.htmlStart8` (flags `i`). */
+    val partHtmlStart8: Regex by lazy { Regex("</(?!script|pre|style|textarea)[a-z][a-z0-9-]*[\\t\\n\\x0B\\f\\r \\u00A0\\u1680\\u2000-\\u200A\\u2028\\u2029\\u202F\\u205F\\u3000\\uFEFF]*>(?=[ \\t]*(?:\\n|(?![\\s\\S])))", setOf(RegexOption.IGNORE_CASE)) }
+
     /** marked `inline._backpedal` (flags `none`). */
     val inlineBackpedal: Regex by lazy { Regex("(?:[^?!.,:;*_'\"~()&]+|\\([^)]*\\)|&(?![a-zA-Z0-9]+;(?![\\s\\S]))|[?!.,:;*_'\"~)]+(?!(?![\\s\\S])))+") }
     /** marked `inline.anyPunctuation` (flags `gu`). */

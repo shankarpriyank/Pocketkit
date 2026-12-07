@@ -47,6 +47,35 @@ class MarkdownParityTest {
         assertTrue(failures.isEmpty(), "${failures.size}/${cases.size * 2} differ:\n" + failures.joinToString("\n"))
     }
 
+    /**
+     * The harness serialises with jsdom, which leaves `<` and `>` raw inside attribute values; current
+     * browsers (Chrome 138+, Firefox 140+), where the site runs, escape them, and so does the port.
+     */
+    private fun browserAttributes(html: String): String =
+        Regex("=\"([^\"]*)\"").replace(html) { "=\"" + it.groupValues[1].replace("<", "&lt;").replace(">", "&gt;") + "\"" }
+
+    /** Seeded random documents (parity/harness/markdown-editor/fuzz.mjs): every rule, edge cases, far-reaching blocks. */
+    @Test
+    fun fuzzDocumentsMatchSite() {
+        val cases = Fixtures.load("markdown-editor/fuzz.json")["cases"]!!.arr
+        val failures = mutableListOf<String>()
+        var compared = 0
+        for (c in cases) {
+            val o = c.obj
+            val markdown = o["markdown"]!!.str
+            compared++
+            val actual = runCatching { Marked.parse(markdown) }.getOrElse { "EXCEPTION $it " + it.stackTraceToString().lines().take(8).joinToString(" / ") }
+            if (actual != o["marked"]!!.str) failures += "${o["name"]!!.str} (marked) ${esc(markdown.take(200))}:\n${diff(o["marked"]!!.str, actual)}"
+            val html = o["html"] ?: continue
+            compared++
+            val rendered = runCatching { MarkdownRendering.render(markdown, false) }.getOrElse { "EXCEPTION $it" }
+            val expected = browserAttributes(html.str)
+            if (rendered != expected) failures += "${o["name"]!!.str} (html) ${esc(markdown.take(300))}:\n${diff(expected, rendered)}"
+        }
+        System.getProperty("pocketkit.dumpFailures")?.let { java.io.File(it).writeText(failures.joinToString("\n\n")) }
+        assertTrue(failures.isEmpty(), "${failures.size}/$compared differ:\n" + failures.take(12).joinToString("\n"))
+    }
+
     @Test
     fun engineReturnsHtmlForTheNativePreview() = runBlocking {
         val engine = MarkdownEditorEngine()

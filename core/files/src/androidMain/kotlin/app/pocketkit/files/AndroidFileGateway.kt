@@ -2,6 +2,7 @@ package app.pocketkit.files
 
 import android.content.ClipData
 import android.content.ClipboardManager
+import android.content.ComponentName
 import android.content.ContentValues
 import android.content.Context
 import android.content.Intent
@@ -139,23 +140,57 @@ class AndroidFileGateway(private val context: Context) : FileGateway {
             FileKind.Documents -> MediaStore.Files.getContentUri(MediaStore.VOLUME_EXTERNAL_PRIMARY) to "${Environment.DIRECTORY_DOCUMENTS}/Pocketkit"
             FileKind.Other -> MediaStore.Downloads.getContentUri(MediaStore.VOLUME_EXTERNAL_PRIMARY) to "${Environment.DIRECTORY_DOWNLOADS}/Pocketkit"
         }
+        // Not inserted as pending: MediaStore picks the final name at insert time (numbering a taken
+        // one), so a clash shows there and can be retried. Publishing a pending entry later renames it,
+        // and a clash then fails without a way to recover the entry.
         val values = ContentValues().apply {
             put(MediaStore.MediaColumns.DISPLAY_NAME, fileName)
             put(MediaStore.MediaColumns.MIME_TYPE, mimeType)
             put(MediaStore.MediaColumns.RELATIVE_PATH, relative)
-            put(MediaStore.MediaColumns.IS_PENDING, 1)
         }
-        val uri = resolver.insert(collection, values) ?: throw IOException("Couldn't create $fileName")
+        val uri = insertWithFreeName(collection, values, fileName)
         try {
             resolver.openOutputStream(uri)?.use { out -> source.inputStream().use { it.copyTo(out) } } ?: throw IOException("Couldn't write $fileName")
-            resolver.update(uri, ContentValues().apply { put(MediaStore.MediaColumns.IS_PENDING, 0) }, null, null)
         } catch (e: Exception) {
             resolver.delete(uri, null, null)
             throw e
         }
         val label = relative.replace("/", " / ")
-        return SavedLocation(uri.toString(), label)
+        return SavedLocation(uri.toString(), label, displayName(uri))
     }
+
+    /**
+     * Inserts the MediaStore entry. MediaStore adds " (1)" for a name whose file exists, but an entry
+     * whose file was deleted outside MediaStore makes the insert fail ("UNIQUE constraint failed:
+     * files._data"); then try "name (2).ext", "name (3).ext" and so on.
+     */
+    private fun insertWithFreeName(collection: Uri, values: ContentValues, fileName: String): Uri {
+        var last: Exception? = null
+        for (attempt in 1..20) {
+            val name = if (attempt == 1) fileName else numbered(fileName, attempt)
+            values.put(MediaStore.MediaColumns.DISPLAY_NAME, name)
+            try {
+                context.contentResolver.insert(collection, values)?.let { return it }
+            } catch (e: SecurityException) {
+                throw e
+            } catch (e: RuntimeException) {
+                last = e
+            }
+        }
+        throw IOException("Couldn't create $fileName", last)
+    }
+
+    private fun numbered(fileName: String, n: Int): String {
+        val dot = fileName.lastIndexOf('.')
+        return if (dot > 0) "${fileName.substring(0, dot)} ($n)${fileName.substring(dot)}" else "$fileName ($n)"
+    }
+
+    /** The name the provider actually gave the file. */
+    private fun displayName(uri: Uri): String? = runCatching {
+        context.contentResolver.query(uri, arrayOf(android.provider.OpenableColumns.DISPLAY_NAME), null, null, null)?.use { c ->
+            if (c.moveToFirst()) c.getString(0) else null
+        }
+    }.getOrNull()
 
     private fun saveToTree(source: File, tree: Uri, fileName: String, mimeType: String, label: String): SavedLocation {
         val parent = DocumentsContract.buildDocumentUriUsingTree(tree, DocumentsContract.getTreeDocumentId(tree))
@@ -163,7 +198,7 @@ class AndroidFileGateway(private val context: Context) : FileGateway {
             ?: throw IOException("Couldn't create $fileName in $label")
         context.contentResolver.openOutputStream(created)?.use { out -> source.inputStream().use { it.copyTo(out) } }
             ?: throw IOException("Couldn't write $fileName")
-        return SavedLocation(created.toString(), label)
+        return SavedLocation(created.toString(), label, displayName(created))
     }
 
     private fun contentUri(file: LocalFile): Uri = FileProvider.getUriForFile(context, authority, File(file.path))
@@ -198,10 +233,16 @@ class AndroidFileGateway(private val context: Context) : FileGateway {
         clipboard.setPrimaryClip(ClipData.newUri(context.contentResolver, file.name, contentUri(file)))
     }
 
+    /**
+     * "Open with" for a saved file, leaving Pocketkit itself out (it would only offer its own tools
+     * again). With no other app for the type, the system chooser says so rather than nothing happening.
+     */
     override fun openSaved(uri: String, mimeType: String) {
-        val intent = Intent(Intent.ACTION_VIEW).setDataAndType(Uri.parse(uri), mimeType)
-            .addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION or Intent.FLAG_ACTIVITY_NEW_TASK)
-        runCatching { context.startActivity(intent) }
+        val view = Intent(Intent.ACTION_VIEW).setDataAndType(Uri.parse(uri), mimeType).addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
+        val chooser = Intent.createChooser(view, null)
+            .putExtra(Intent.EXTRA_EXCLUDE_COMPONENTS, arrayOf(ComponentName(context.packageName, "app.pocketkit.android.MainActivity")))
+            .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_GRANT_READ_URI_PERMISSION)
+        runCatching { context.startActivity(chooser) }
     }
 
     override suspend fun cacheSizeBytes(): Long = withContext(Dispatchers.IO) { jobsDir.walkBottomUp().filter { it.isFile }.sumOf { it.length() } }

@@ -29,6 +29,7 @@ include(":engines:utilities")
 // Multiplatform modules with Android-specific code.
 include(":core:storage")
 include(":core:files")
+include(":engines:text-platform")
 include(":shared:ui")
 
 // The Android app: entry points, manifest, services, widget.

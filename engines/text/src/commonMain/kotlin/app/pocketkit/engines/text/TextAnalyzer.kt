@@ -19,7 +19,6 @@ import app.pocketkit.engines.text.unicode.Collator
 import app.pocketkit.engines.text.unicode.Graphemes
 import app.pocketkit.engines.text.unicode.Sentences
 import app.pocketkit.engines.text.unicode.Unicode
-import app.pocketkit.engines.text.unicode.Words
 import app.pocketkit.engines.text.unicode.charCount
 import app.pocketkit.engines.text.unicode.cpAt
 import kotlin.math.floor
@@ -59,8 +58,9 @@ object TextAnalysis {
     private val paragraphBreak = Regex("\n[${JsText.WHITESPACE_CLASS}]*\n")
     private val collator = Collator()
 
-    fun analyze(text: String, wpm: Int = DEFAULT_WPM, speakWpm: Int = SPEAKING_WPM): TextStats {
-        val words = Words.words(text)
+    /** [segmenter] finds the words (see [WordSegmenter]: exact for Chinese, Japanese and Thai only with a platform dictionary). */
+    fun analyze(text: String, wpm: Int = DEFAULT_WPM, speakWpm: Int = SPEAKING_WPM, segmenter: WordSegmenter = RuleWordSegmenter): TextStats {
+        val words = segmenter.words(text)
         val counts = LinkedHashMap<String, Int>()
         var longest = ""
         var letters = 0
@@ -133,7 +133,7 @@ object TextAnalysis {
  * Presets `{ focus: words | characters | time }` only change which figure leads the summary,
  * as the site shows the same statistics for all of them.
  */
-class TextAnalyzerEngine : ToolEngine {
+class TextAnalyzerEngine(private val segmenter: WordSegmenter = RuleWordSegmenter) : ToolEngine {
     override val implId: String = "text-analyzer"
 
     override fun spec(preset: Preset): ToolSpec = ToolSpec(
@@ -161,7 +161,7 @@ class TextAnalyzerEngine : ToolEngine {
     override suspend fun run(input: ToolInput, options: Options, progress: (Float) -> Unit): ToolResult {
         val text = (input as? ToolInput.Text)?.value ?: ""
         val wpm = max(50, options.int("wpm", TextAnalysis.DEFAULT_WPM))
-        val stats = TextAnalysis.analyze(text, wpm)
+        val stats = TextAnalysis.analyze(text, wpm, segmenter = segmenter)
         return report(stats, options.string("focus"))
     }
 

@@ -2,8 +2,13 @@ package app.pocketkit.android
 
 import android.graphics.Bitmap
 import androidx.compose.ui.test.ExperimentalTestApi
+import androidx.compose.ui.test.assertCountEquals
 import androidx.compose.ui.test.hasClickAction
+import androidx.compose.ui.test.hasContentDescription
 import androidx.compose.ui.test.hasText
+import androidx.compose.ui.test.onAllNodesWithText
+import androidx.compose.ui.test.onNodeWithText
+import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.compose.ui.test.onAllNodesWithTag
 import androidx.compose.ui.test.performClick
@@ -23,6 +28,7 @@ import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import java.io.File
+import kotlin.test.assertTrue
 import kotlin.test.fail
 
 /**
@@ -130,6 +136,54 @@ class AllToolsTest {
         }
         File(outDir, "report.tsv").writeText(report.toString())
         if (problems.isNotEmpty()) fail(problems.joinToString("; "))
+    }
+
+    /** JSON Viewer draws a tree, the CSV table tools a table, CSV Charts real charts (as the site does). */
+    @Test
+    fun dataViewsAppearInTheirTools() {
+        val app = rule.activity.application as PocketkitApplication
+        val graph = app.graph
+        runBlocking { graph.store.updateSettings { it.copy(welcomeDone = true) } }
+        rule.waitForIdle()
+        val outDir = File(app.getExternalFilesDir(null), "data-views").apply { deleteRecursively(); mkdirs() }
+
+        fun open(toolId: String, input: String) {
+            val inputId = graph.park(PendingInput.Text(input))
+            rule.runOnUiThread { graph.requestOpen(OpenRequest.Tool(toolId, inputId)) }
+            rule.waitUntil(10_000) { rule.onAllNodesWithTag("tool:$toolId", useUnmergedTree = true).fetchSemanticsNodes().isNotEmpty() }
+            rule.waitUntil(15_000) { statusTag(toolId)?.startsWith("status:done") == true }
+            rule.waitForIdle()
+        }
+        fun back() {
+            rule.runOnUiThread { rule.activity.onBackPressedDispatcher.onBackPressed() }
+            rule.waitForIdle()
+        }
+
+        open("json-viewer", JSON)
+        rule.onNodeWithText("Tree").assertExists()
+        rule.onNodeWithText("\"customer\": \"Aiko Tanaka\"").performScrollTo().assertExists()
+        screenshot(File(outDir, "json-viewer-tree.png"))
+        back()
+
+        open("json-formatter", JSON)
+        rule.onAllNodesWithText("Tree").assertCountEquals(0)
+        back()
+
+        open("csv-sort-filter", CSV)
+        rule.onNodeWithText("Table").assertExists()
+        rule.onAllNodesWithText("Osaka").fetchSemanticsNodes().let { assertTrue(it.isNotEmpty(), "the table shows its cells") }
+        rule.onNodeWithText("5 rows").performScrollTo().assertExists()
+        screenshot(File(outDir, "csv-table.png"))
+        back()
+
+        open("csv-chart", "city,amount\nTokyo,120\nOsaka,80\nKyoto,95\nTokyo,40\n")
+        for ((chip, description) in listOf("Pie" to "Pie chart", "Line" to "Line chart", "Area" to "Area chart")) {
+            rule.onNode(hasText(chip) and hasClickAction()).performScrollTo().performClick()
+            rule.waitUntil(10_000) { rule.onAllNodes(hasContentDescription(description, substring = true)).fetchSemanticsNodes().isNotEmpty() }
+            rule.onNode(hasContentDescription(description, substring = true)).performScrollTo()
+            screenshot(File(outDir, "csv-chart-${chip.lowercase()}.png"))
+        }
+        back()
     }
 
     private fun statusTag(toolId: String): String? {

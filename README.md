@@ -32,6 +32,7 @@ Kotlin Multiplatform and Compose Multiplatform so an iOS app can reuse almost ev
 | `core/storage` | Favourites, recents, saved-file names, settings in DataStore. Pure Kotlin. |
 | `core/files` | Picker imports, job cache, MediaStore / folder saves, FileProvider shares. Common interface, Android implementation. |
 | `engines/*` | Native engines per family (text, developer, data, security, utilities). Pure Kotlin, `commonMain`. |
+| `engines/text-platform` | Word breaks with ICU's dictionaries (Chinese, Japanese, Thai…) for the text engine's `WordSegmenter`: Android's ICU, iOS's Foundation. |
 | `shared/ui` | The whole UI in Compose Multiplatform: theme, components, screens, navigation. |
 | `androidApp` | Manifest, activities, tile, widget, long-job service, shortcuts. |
 | `parity/` | Node harnesses (reference code extracted from the site) and generated fixtures. Never shipped. |

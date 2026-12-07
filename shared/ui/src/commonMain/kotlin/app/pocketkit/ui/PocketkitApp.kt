@@ -271,6 +271,12 @@ private fun AdaptiveApp(graph: AppGraph) {
                 if (!wide && tab != null) BottomNav(tab) { selected -> nav.goToTab(selected) }
             }
             if (wide) {
+                // Back closes the tool in the side pane first, as it closes the tool on a phone; without
+                // this it went to the list, and at Home that left the app.
+                app.pocketkit.ui.platform.PlatformBackHandler(enabled = sessions.paneTool != null) {
+                    sessions.paneTool?.let { sessions.release(it.key) }
+                    sessions.paneTool = null
+                }
                 Box(Modifier.weight(1f).fillMaxHeight()) {
                     val current = sessions.paneTool
                     val tool = current?.let { graph.directory[it.id] }

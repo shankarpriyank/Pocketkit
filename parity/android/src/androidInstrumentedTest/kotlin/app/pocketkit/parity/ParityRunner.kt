@@ -10,7 +10,8 @@ class ParityRunner : AndroidJUnitRunner() {
     override fun onCreate(arguments: Bundle?) {
         val context = context // the test APK's own context holds the assets
         val target = File(targetContext.cacheDir, "fixtures")
-        if (!target.exists()) copyTree(context.assets, "fixtures", target)
+        target.deleteRecursively() // never test against fixtures left by an earlier build
+        copyTree(context.assets, "fixtures", target)
         System.setProperty("pocketkit.fixtures", target.absolutePath)
         super.onCreate(arguments)
     }

@@ -31,7 +31,7 @@ object MarkdownRendering {
  * Markdown Editor and Markdown Preview (`markdown-editor`; the preview preset `{ layout: "preview" }`
  * only changes how the site lays out its panes). Markdown in, sanitised HTML out for the native preview.
  */
-class MarkdownEditorEngine : ToolEngine {
+class MarkdownEditorEngine(private val segmenter: WordSegmenter = RuleWordSegmenter) : ToolEngine {
     override val implId: String = "markdown-editor"
 
     override fun spec(preset: Preset): ToolSpec = ToolSpec(
@@ -62,7 +62,7 @@ class MarkdownEditorEngine : ToolEngine {
             // Lists or quotes nested a hundred levels deep can exhaust the thread's stack.
             if (e::class.simpleName == "StackOverflowError") fail(ToolError.Unsupported("This document is nested too deeply to preview")) else throw e
         }
-        val stats = TextAnalysis.analyze(markdown)
+        val stats = TextAnalysis.analyze(markdown, segmenter = segmenter)
         val words = TextAnalysis.formatNumber(stats.words.toDouble())
         val lines = TextAnalysis.formatNumber(stats.lines.toDouble())
         return ToolResult.Text(

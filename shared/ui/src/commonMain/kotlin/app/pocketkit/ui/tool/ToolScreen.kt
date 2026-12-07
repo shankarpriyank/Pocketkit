@@ -21,6 +21,7 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
@@ -131,47 +132,50 @@ fun ToolScreen(
         is RunStatus.Working -> "status:working"
         RunStatus.Idle -> "status:idle"
     }
-    Column(Modifier.fillMaxSize().background(Pk.colors.paper).testTag("tool:${tool.id}")) {
-        // Test hook: the run state, read by the on-device tool sweep.
-        Box(Modifier.size(0.dp).testTag(statusTag))
-        ToolTopBar(tool.name, tool.category, onBack) {
-            FavouriteStar(tool.name, isFavourite, { vm.toggleFavourite() })
-            PkIconButton(PkIcons.MoreVertical, "More options", { showDetails = true })
-        }
-        Box(Modifier.weight(1f).fillMaxWidth()) {
-            Column(
-                Modifier.fillMaxSize().verticalScroll(rememberScrollState()).imePadding().padding(start = 20.dp, end = 20.dp, top = 4.dp, bottom = 24.dp),
-                verticalArrangement = Arrangement.spacedBy(18.dp),
-            ) {
-                if (state.busy) DelayedBusyBar(colors)
-                when (spec.layout) {
-                    ToolLayout.Generator -> GeneratorBody(vm, state, colors)
-                    ToolLayout.Text -> TextBody(vm, state, colors, onOpenFile = picker::launch)
-                    ToolLayout.Code -> CodeBody(vm, state, colors, onOpenFile = picker::launch)
-                    ToolLayout.Calculator -> CalculatorBody(vm, state, colors)
-                    ToolLayout.Image -> ImageBody(vm, state, colors)
-                    ToolLayout.Files, ToolLayout.Report -> FilesBody(
-                        vm, state, colors, tool,
-                        onChoose = picker::launch, onBrowse = browse::launch, onCamera = camera::launch,
-                        onOpenTool = onOpenTool, onCancel = { showCancel = true },
-                    )
-                }
-                state.importProblem?.let { NoticeBanner(it, Tone.Warning, colors) }
-                if (!spec.layout.isFileLayout) {
-                    state.saved?.let { saved ->
-                        Banner(
-                            icon = PkIcons.CheckCircle,
-                            title = "Saved to ${saved.label}",
-                            tint = Pk.colors.success.copy(alpha = 0.12f),
-                            tone = Pk.colors.success,
-                            trailing = { PkButton("Open", vm::openSaved, kind = ButtonKind.Text, tone = Pk.colors.success) },
+    val hints = remember(tool.impl, state.options) { resultHints(tool.impl, state.options) }
+    CompositionLocalProvider(LocalResultHints provides hints) {
+        Column(Modifier.fillMaxSize().background(Pk.colors.paper).testTag("tool:${tool.id}")) {
+            // Test hook: the run state, read by the on-device tool sweep.
+            Box(Modifier.size(0.dp).testTag(statusTag))
+            ToolTopBar(tool.name, tool.category, onBack) {
+                FavouriteStar(tool.name, isFavourite, { vm.toggleFavourite() })
+                PkIconButton(PkIcons.MoreVertical, "More options", { showDetails = true })
+            }
+            Box(Modifier.weight(1f).fillMaxWidth()) {
+                Column(
+                    Modifier.fillMaxSize().verticalScroll(rememberScrollState()).imePadding().padding(start = 20.dp, end = 20.dp, top = 4.dp, bottom = 24.dp),
+                    verticalArrangement = Arrangement.spacedBy(18.dp),
+                ) {
+                    if (state.busy) DelayedBusyBar(colors)
+                    when (spec.layout) {
+                        ToolLayout.Generator -> GeneratorBody(vm, state, colors)
+                        ToolLayout.Text -> TextBody(vm, state, colors, onOpenFile = picker::launch)
+                        ToolLayout.Code -> CodeBody(vm, state, colors, onOpenFile = picker::launch)
+                        ToolLayout.Calculator -> CalculatorBody(vm, state, colors)
+                        ToolLayout.Image -> ImageBody(vm, state, colors)
+                        ToolLayout.Files, ToolLayout.Report -> FilesBody(
+                            vm, state, colors, tool,
+                            onChoose = picker::launch, onBrowse = browse::launch, onCamera = camera::launch,
+                            onOpenTool = onOpenTool, onCancel = { showCancel = true },
                         )
                     }
+                    state.importProblem?.let { NoticeBanner(it, Tone.Warning, colors) }
+                    if (!spec.layout.isFileLayout) {
+                        state.saved?.let { saved ->
+                            Banner(
+                                icon = PkIcons.CheckCircle,
+                                title = "Saved to ${saved.label}",
+                                tint = Pk.colors.success.copy(alpha = 0.12f),
+                                tone = Pk.colors.success,
+                                trailing = { PkButton("Open", vm::openSaved, kind = ButtonKind.Text, tone = Pk.colors.success) },
+                            )
+                        }
+                    }
                 }
+                ToastPill(state.toast, Modifier.align(Alignment.BottomCenter).padding(bottom = 12.dp))
             }
-            ToastPill(state.toast, Modifier.align(Alignment.BottomCenter).padding(bottom = 12.dp))
+            ToolActions(vm, state, colors, onSave = ::onSave, onMain = ::onMainAction, onCancel = { showCancel = true })
         }
-        ToolActions(vm, state, colors, onSave = ::onSave, onMain = ::onMainAction, onCancel = { showCancel = true })
     }
 
     if (showDetails) {

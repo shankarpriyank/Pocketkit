@@ -7,6 +7,17 @@ import purifyModule from "./purify.module.js";
 
 const JSDOM_PATH = "/Users/priyank/Projects/LabelMyEmailsWebsite/labelmyemailswebsite/node_modules/jsdom/lib/api.js";
 const { JSDOM } = (await import(JSDOM_PATH)).default ?? (await import(JSDOM_PATH));
+// jsdom 16.7's parser adapter foster-parents text with `parentNode._append(text, table)`, but `_append`
+// takes one argument, so the text lands at the end instead of before the table ("<table>foo</table>"
+// gives "<table></table>foo"; the HTML standard and browsers give "foo<table></table>"). Later jsdom
+// releases fixed this; here `_append` honours the reference node.
+const NODE_IMPL_PATH = JSDOM_PATH.replace(/api\.js$/, "jsdom/living/nodes/Node-impl.js");
+const NodeImpl = ((await import(NODE_IMPL_PATH)).default ?? (await import(NODE_IMPL_PATH))).implementation;
+const append = NodeImpl.prototype._append;
+NodeImpl.prototype._append = function (node, reference) {
+  return reference ? this._preInsert(node, reference) : append.call(this, node);
+};
+
 const dom = new JSDOM("<!doctype html><html><body></body></html>");
 globalThis.window = dom.window;
 
@@ -36,6 +47,10 @@ export const { sanitizeMarkdownHtml } = sanitize;
 export function markdownToHtml(md) {
   return marked.parse(md, { gfm: !0, breaks: !1, async: !1 });
 }
+// DOMPurify's mXSS check tests with one shared /g regex, so its lastIndex carries over from one
+// sanitize call to the next. Sanitizing "<p>x</p>" (a failing test) puts it back to 0, so each
+// fixture is what a freshly loaded page would show, whatever was rendered before it.
 export function render(md, allowRemoteImages = false) {
+  sanitizeMarkdownHtml("<p>x</p>", {});
   return sanitizeMarkdownHtml(markdownToHtml(md), { allowRemoteImages });
 }

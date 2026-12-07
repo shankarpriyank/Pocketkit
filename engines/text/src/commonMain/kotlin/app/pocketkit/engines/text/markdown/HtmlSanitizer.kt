@@ -10,7 +10,8 @@ import app.pocketkit.engines.text.unicode.appendCodePoint
  * block HTML, but not every error-recovery rule of a browser (foster parenting, the adoption agency).
  */
 internal object HtmlSanitizer {
-    private val checkbox = Regex("<input (checked=\"\" )?disabled=\"\" type=\"checkbox\"[\\t\\n\\u000B\\f\\r \\u00A0\\u1680\\u2000-\\u200A\\u2028\\u2029\\u202F\\u205F\\u3000\\uFEFF]*/?>")
+    private val checkbox = Regex("<input disabled=\"\" type=\"checkbox\"[\\t\\n\\u000B\\f\\r \\u00A0\\u1680\\u2000-\\u200A\\u2028\\u2029\\u202F\\u205F\\u3000\\uFEFF]*/?>")
+    private val checkedBox = Regex("<input checked=\"\" disabled=\"\" type=\"checkbox\"[\\t\\n\\u000B\\f\\r \\u00A0\\u1680\\u2000-\\u200A\\u2028\\u2029\\u202F\\u205F\\u3000\\uFEFF]*/?>")
     private val forbidTags = setOf("style", "iframe", "form", "input", "button", "textarea", "select", "object", "embed")
     private val allowedUri = Regex("^(?:(?:https?|mailto|tel):|#|/|\\.|[^a-z]|[a-z+.-]+(?:[^a-z+.\\-:]|(?![\\s\\S])))", RegexOption.IGNORE_CASE)
     private val attrWhitespace = Regex("[\\u0000-\\u0020\\u00A0\\u1680\\u180E\\u2000-\\u2029\\u205F\\u3000]")
@@ -22,9 +23,15 @@ internal object HtmlSanitizer {
     private val remoteImage = Regex("^[\\t\\n\\u000B\\f\\r \\u00A0\\u1680\\u2000-\\u200A\\u2028\\u2029\\u202F\\u205F\\u3000\\uFEFF]*(https?:|//)", RegexOption.IGNORE_CASE)
 
     fun sanitize(html: String, allowRemoteImages: Boolean = false): String {
-        val replaced = checkbox.replace(html) { if (it.groups[1] != null) "☑ " else "☐ " }
+        // Two passes with plain replacements (a lambda replacement copies the whole string per match on Android).
+        val replaced = checkedBox.replace(checkbox.replace(html, "☐\u00A0"), "☑\u00A0")
         val body = HtmlParser(replaced).parse()
-        sanitizeChildren(body, allowRemoteImages)
+        val mxss = MxssCheck()
+        // DOMPurify parses a whole document (where leading whitespace is dropped) and then puts the
+        // input's leading whitespace back at the start of the body.
+        val lead = replaced.takeWhile { it == '\r' || it == '\n' || it == '\t' || it == ' ' }
+        if (lead.isNotEmpty()) body.children.add(0, Text(lead).also { it.parent = body })
+        sanitizeChildren(body, allowRemoteImages, mxss)
         val out = StringBuilder()
         for (child in body.children) serialize(child, out)
         return out.toString()
@@ -32,7 +39,40 @@ internal object HtmlSanitizer {
 
     // ---- DOMPurify ----
 
-    private fun sanitizeChildren(parent: Element, allowRemote: Boolean) {
+    /**
+     * DOMPurify's mXSS check: an element whose children are only text and comments, and whose text and
+     * then HTML both contain `<` followed by `/`, `!` or a word character, is removed with its content.
+     * The site's DOMPurify tests with one shared `/<[/\w!]/g` regex, so a search starts where the last
+     * successful one ended (lastIndex), even in another string; a failed search starts over at 0.
+     */
+    private class MxssCheck {
+        private var lastIndex = 0
+
+        fun test(s: String): Boolean {
+            if (lastIndex <= s.length) {
+                var i = s.indexOf('<', lastIndex)
+                while (i >= 0 && i + 1 < s.length) {
+                    val c = s[i + 1]
+                    if (c == '/' || c == '!' || c == '_' || c in 'a'..'z' || c in 'A'..'Z' || c in '0'..'9') {
+                        lastIndex = i + 2
+                        return true
+                    }
+                    i = s.indexOf('<', i + 1)
+                }
+            }
+            lastIndex = 0
+            return false
+        }
+
+        fun removes(el: Element): Boolean =
+            el.children.isNotEmpty() && el.children.none { it is Element } && test(textContent(el)) && test(innerHtml(el))
+
+        private fun textContent(el: Element): String = el.children.filterIsInstance<Text>().joinToString("") { it.data }
+
+        private fun innerHtml(el: Element): String = StringBuilder().also { out -> for (c in el.children) serialize(c, out) }.toString()
+    }
+
+    private fun sanitizeChildren(parent: Element, allowRemote: Boolean, mxss: MxssCheck) {
         var i = 0
         while (i < parent.children.size) {
             val node = parent.children[i]
@@ -41,37 +81,25 @@ internal object HtmlSanitizer {
                 is Comment -> parent.children.removeAt(i)
                 is Element -> {
                     val name = node.name
-                    if (name !in SanitizerData.allowedTags || name in forbidTags) {
+                    if (mxss.removes(node)) {
+                        parent.children.removeAt(i)
+                    } else if (name !in SanitizerData.allowedTags || name in forbidTags) {
                         parent.children.removeAt(i)
                         if (name !in SanitizerData.forbidContents) {
-                            // KEEP_CONTENT: the children take its place and are sanitised in turn.
+                            // KEEP_CONTENT: the children take its place and are sanitised in turn. Text
+                            // nodes are not merged (as in the DOM): merging would shift the nodes still to visit.
                             for ((k, child) in node.children.withIndex()) {
                                 child.parent = parent
                                 parent.children.add(i + k, child)
                             }
                         }
-                        mergeTexts(parent)
                     } else {
                         sanitizeAttributes(node)
                         hook(node, allowRemote)
-                        sanitizeChildren(node, allowRemote)
+                        sanitizeChildren(node, allowRemote, mxss)
                         i++
                     }
                 }
-            }
-        }
-    }
-
-    private fun mergeTexts(parent: Element) {
-        var i = 0
-        while (i + 1 < parent.children.size) {
-            val a = parent.children[i]
-            val b = parent.children[i + 1]
-            if (a is Text && b is Text) {
-                a.data += b.data
-                parent.children.removeAt(i + 1)
-            } else {
-                i++
             }
         }
     }
@@ -197,6 +225,17 @@ internal class Element(val name: String, val attributes: MutableList<Pair<String
         attributes.removeAll { it.first == name }
     }
 
+    /** Moves [node] here as the last child, without merging text (the DOM's appendChild). */
+    fun adopt(node: Node) {
+        node.parent = this
+        children.add(node)
+    }
+
+    fun detach() {
+        parent?.children?.remove(this)
+        parent = null
+    }
+
     fun append(node: Node) {
         if (node is Text) {
             val last = children.lastOrNull()
@@ -217,6 +256,14 @@ internal class HtmlParser(private val input: String) {
     private val stack = mutableListOf(body)
     private var formOpen: Element? = null
     private var ignoreNextLineFeed = false
+
+    // The document parse before <body> exists ("initial" to "after head" modes): whitespace is dropped,
+    // comments go to the document, head elements (<script>, <style>, <meta>…) go into <head>, stray
+    // end tags are ignored. A leading <!DOCTYPE html> switches quirks mode off.
+    private var bodyStarted = false
+    private var initialMode = true
+    private var quirks = true
+    private val headElements = setOf("base", "basefont", "bgsound", "link", "meta", "title", "noframes", "style", "script")
 
     private val current: Element get() = stack.last()
 
@@ -244,16 +291,31 @@ internal class HtmlParser(private val input: String) {
 
     private fun text(s: String) {
         var t = s
+        if (!bodyStarted) {
+            t = t.trimStart { it == '\t' || it == '\n' || it == '\u000C' || it == '\r' || it == ' ' }
+            if (t.isEmpty()) return
+            startBody()
+        }
         if (ignoreNextLineFeed) {
             ignoreNextLineFeed = false
             if (t.startsWith("\n")) t = t.substring(1)
         }
-        if (t.isNotEmpty()) current.append(Text(t))
+        if (t.isEmpty()) return
+        // In a table (not in a cell), text with anything but whitespace is moved before the table.
+        fosterParenting = current.name in tableParts && t.any { !isSpace(it) }
+        reconstruct()
+        insertNode(Text(t))
+        fosterParenting = false
     }
 
     /** At '<': a start tag, end tag, comment or bogus comment. False when it's just a '<'. */
     private fun tag(): Boolean {
         val next = input.getOrNull(pos + 1) ?: return false
+        // Only a line feed straight after <pre>/<textarea> is dropped; any other token cancels that
+        // (an empty code block's `<pre><code></code></pre>` keeps the newline after it).
+        val emitsToken = next.isAsciiLetter() || next == '!' || next == '?' ||
+            (next == '/' && input.getOrNull(pos + 2).let { it != null && it != '>' })
+        if (emitsToken) ignoreNextLineFeed = false
         when {
             next.isAsciiLetter() -> {
                 startTag()
@@ -270,7 +332,11 @@ internal class HtmlParser(private val input: String) {
                 return true
             }
             next == '!' -> {
-                if (input.startsWith("<!--", pos)) comment() else bogusComment(pos + 2)
+                when {
+                    input.startsWith("<!--", pos) -> comment()
+                    input.regionMatches(pos + 2, "DOCTYPE", 0, 7, ignoreCase = true) -> doctype()
+                    else -> bogusComment(pos + 2)
+                }
                 return true
             }
             next == '?' -> {
@@ -285,22 +351,22 @@ internal class HtmlParser(private val input: String) {
         val p = pos + 4
         if (input.startsWith(">", p)) {
             pos = p + 1
-            current.append(Comment(""))
+            addComment("")
             return
         }
         if (input.startsWith("->", p)) {
             pos = p + 2
-            current.append(Comment(""))
+            addComment("")
             return
         }
         val end = input.indexOf("-->", p)
         val endBang = input.indexOf("--!>", p)
         val stop = listOf(end, endBang).filter { it >= 0 }.minOrNull()
         if (stop == null) {
-            current.append(Comment(input.substring(p)))
+            addComment(input.substring(p))
             pos = input.length
         } else {
-            current.append(Comment(input.substring(p, stop)))
+            addComment(input.substring(p, stop))
             pos = stop + if (stop == endBang) 4 else 3
         }
     }
@@ -308,8 +374,26 @@ internal class HtmlParser(private val input: String) {
     private fun bogusComment(from: Int) {
         val end = input.indexOf('>', from)
         val data = if (end < 0) input.substring(from) else input.substring(from, end)
-        current.append(Comment(data))
+        addComment(data)
         pos = if (end < 0) input.length else end + 1
+    }
+
+    /** `<!DOCTYPE …>`: only as the document's first token does it count, and only "html" means no quirks. */
+    private fun doctype() {
+        val end = input.indexOf('>', pos)
+        val data = (if (end < 0) input.substring(pos + 9) else input.substring(pos + 9, end)).trim { isSpace(it) }
+        pos = if (end < 0) input.length else end + 1
+        if (initialMode) quirks = !data.equals("html", ignoreCase = true)
+        initialMode = false
+    }
+
+    private fun addComment(data: String) {
+        if (bodyStarted) current.append(Comment(data))
+    }
+
+    private fun startBody() {
+        bodyStarted = true
+        initialMode = false
     }
 
     private fun isSpace(c: Char) = c == '\t' || c == '\n' || c == '\u000C' || c == '\r' || c == ' '
@@ -408,6 +492,27 @@ internal class HtmlParser(private val input: String) {
             return
         }
         if (name == "image") name = "img"
+        if (!bodyStarted) {
+            initialMode = false
+            when (name) {
+                "html", "head" -> return
+                "body" -> {
+                    startBody()
+                    return
+                }
+                in headElements -> {
+                    // Parsed into <head>, which the sanitizer never returns.
+                    stack.add(Element("head"))
+                    when (name) {
+                        "script", "style", "noframes" -> rawText(name, decode = false)
+                        "title" -> rawText(name, decode = true)
+                    }
+                    stack.removeAt(stack.size - 1)
+                    return
+                }
+                else -> startBody()
+            }
+        }
         handleStart(name, attrs)
         // Text-only elements: their content is read raw up to the matching end tag.
         when (name) {
@@ -421,20 +526,7 @@ internal class HtmlParser(private val input: String) {
     }
 
     private fun rawText(name: String, decode: Boolean) {
-        var p = pos
-        var end = -1
-        while (true) {
-            val i = input.indexOf("</", p)
-            if (i < 0) break
-            if (input.regionMatches(i + 2, name, 0, name.length, ignoreCase = true)) {
-                val after = input.getOrNull(i + 2 + name.length)
-                if (after == null || isSpace(after) || after == '/' || after == '>') {
-                    end = i
-                    break
-                }
-            }
-            p = i + 2
-        }
+        val end = if (name == "script") scriptDataEnd() else rawTextEnd(name)
         val content = if (end < 0) input.substring(pos) else input.substring(pos, end)
         var data = if (decode) decodeAll(content) else content
         if (ignoreNextLineFeed) {
@@ -444,6 +536,131 @@ internal class HtmlParser(private val input: String) {
         if (data.isNotEmpty()) current.append(Text(data))
         pos = if (end < 0) input.length else end
         if (end >= 0) endTag()
+    }
+
+    private fun isTagDelimiter(c: Char) = isSpace(c) || c == '/' || c == '>'
+
+    /** ASCII letters from [from], lower-cased, and the index after them (the tokenizer's tag-name buffer). */
+    private fun letters(from: Int): Pair<String, Int> {
+        var i = from
+        val sb = StringBuilder()
+        while (i < input.length && input[i].isAsciiLetter()) {
+            sb.append(input[i].lowercaseChar())
+            i++
+        }
+        return sb.toString() to i
+    }
+
+    /** At [i]: `</` + [name] (ASCII case-insensitive) + a space, `/` or `>`: the end tag that closes raw text. */
+    private fun endTagAt(i: Int, name: String): Boolean {
+        if (!input.startsWith("</", i)) return false
+        val (tag, after) = letters(i + 2)
+        return tag == name && after < input.length && isTagDelimiter(input[after])
+    }
+
+    /** Where the text of a <style>, <title>, <textarea>… ends: its end tag, or -1. */
+    private fun rawTextEnd(name: String): Int {
+        var p = pos
+        while (true) {
+            val i = input.indexOf("</", p)
+            if (i < 0) return -1
+            if (endTagAt(i, name)) return i
+            p = i + 2
+        }
+    }
+
+    /**
+     * Where a <script>'s text ends, following the tokenizer's script data states: after `<!--` the text
+     * is "escaped", and there `<script` (then a space, `/` or `>`) starts a "double escaped" part that
+     * `</script` ends; `-->` returns to plain script data. Only `</script` in plain or escaped data ends it.
+     */
+    private fun scriptDataEnd(): Int {
+        val data = 0
+        val escaped = 1
+        val escapedDash = 2
+        val escapedDashDash = 3
+        val double = 4
+        val doubleDash = 5
+        val doubleDashDash = 6
+        var state = data
+        var i = pos
+        val n = input.length
+        while (i < n) {
+            val c = input[i]
+            when (state) {
+                data -> {
+                    if (c == '<') {
+                        if (endTagAt(i, "script")) return i
+                        if (input.startsWith("<!--", i)) {
+                            state = escapedDashDash
+                            i += 4
+                            continue
+                        }
+                    }
+                    i++
+                }
+                escaped, escapedDash, escapedDashDash -> when {
+                    c == '-' -> {
+                        state = if (state == escaped) escapedDash else escapedDashDash
+                        i++
+                    }
+                    c == '<' -> {
+                        if (endTagAt(i, "script")) return i
+                        if (i + 1 < n && input[i + 1].isAsciiLetter()) {
+                            val (tag, after) = letters(i + 1)
+                            if (after < n && isTagDelimiter(input[after])) {
+                                state = if (tag == "script") double else escaped
+                                i = after + 1
+                            } else {
+                                state = escaped
+                                i = after
+                            }
+                        } else {
+                            state = escaped
+                            i++
+                        }
+                    }
+                    c == '>' && state == escapedDashDash -> {
+                        state = data
+                        i++
+                    }
+                    else -> {
+                        state = escaped
+                        i++
+                    }
+                }
+                else -> when {
+                    c == '-' -> {
+                        state = if (state == double) doubleDash else doubleDashDash
+                        i++
+                    }
+                    c == '<' -> {
+                        if (i + 1 < n && input[i + 1] == '/') {
+                            val (tag, after) = letters(i + 2)
+                            if (after < n && isTagDelimiter(input[after]) && tag == "script") {
+                                state = escaped
+                                i = after + 1
+                            } else {
+                                state = double
+                                i = after
+                            }
+                        } else {
+                            state = double
+                            i++
+                        }
+                    }
+                    c == '>' && state == doubleDashDash -> {
+                        state = data
+                        i++
+                    }
+                    else -> {
+                        state = double
+                        i++
+                    }
+                }
+            }
+        }
+        return -1
     }
 
     private fun decodeAll(s: String): String {
@@ -469,10 +686,25 @@ internal class HtmlParser(private val input: String) {
             pos = input.length
             return
         }
+        if (!bodyStarted) {
+            initialMode = false
+            when (name) {
+                "br" -> startBody()
+                "body", "html" -> {
+                    startBody()
+                    return
+                }
+                else -> return
+            }
+        }
         handleEnd(name)
     }
 
     // ---- tree construction (in body) ----
+    // The "in body" rules of the HTML standard, with its list of active formatting elements (so an
+    // unclosed <b> or <a> reopens in the blocks that follow) and the adoption agency algorithm.
+    // Not reproduced: foster parenting and the other table insertion modes (marked's own tables are
+    // always well formed).
 
     private val closesParagraph = setOf(
         "address", "article", "aside", "blockquote", "center", "details", "dialog", "dir", "div", "dl", "fieldset", "figcaption", "figure",
@@ -480,6 +712,9 @@ internal class HtmlParser(private val input: String) {
     )
     private val headings = setOf("h1", "h2", "h3", "h4", "h5", "h6")
     private val voids = setOf("area", "br", "embed", "img", "keygen", "wbr", "input", "param", "source", "track", "hr", "base", "basefont", "bgsound", "link", "meta", "col")
+
+    /** Void elements whose start tag first reopens formatting elements. */
+    private val reconstructingVoids = setOf("area", "br", "embed", "img", "keygen", "wbr", "input")
     private val impliedEnd = setOf("dd", "dt", "li", "optgroup", "option", "p", "rb", "rp", "rt", "rtc")
     private val scopeBoundary = setOf("applet", "caption", "html", "table", "td", "th", "marquee", "object", "template")
     private val special = setOf(
@@ -490,6 +725,64 @@ internal class HtmlParser(private val input: String) {
         "plaintext", "pre", "script", "search", "section", "select", "source", "style", "summary", "table", "tbody", "td", "template",
         "textarea", "tfoot", "th", "thead", "title", "tr", "track", "ul", "wbr", "xmp",
     )
+    private val formatting = setOf("a", "b", "big", "code", "em", "font", "i", "nobr", "s", "small", "strike", "strong", "tt", "u")
+    private val blockEnds = setOf(
+        "address", "article", "aside", "blockquote", "button", "center", "details", "dialog", "dir", "div", "dl", "fieldset", "figcaption",
+        "figure", "footer", "header", "hgroup", "listing", "main", "menu", "nav", "ol", "pre", "search", "section", "summary", "ul",
+    )
+
+    /** Elements that put a marker on the list of active formatting elements; closing one clears back to it. */
+    private val markerElements = setOf("applet", "marquee", "object", "td", "th", "caption")
+
+    /** The list of active formatting elements; null is a marker. */
+    private val active = mutableListOf<Element?>()
+
+    private fun pop(): Element {
+        val e = stack.removeAt(stack.size - 1)
+        if (e.name in markerElements) clearToLastMarker()
+        return e
+    }
+
+    private fun clearToLastMarker() {
+        while (active.isNotEmpty()) {
+            if (active.removeAt(active.size - 1) == null) return
+        }
+    }
+
+    private fun sameToken(a: Element, b: Element): Boolean =
+        a.name == b.name && a.attributes.size == b.attributes.size && a.attributes.toSet() == b.attributes.toSet()
+
+    /** Adds a formatting element, keeping at most three identical ones after the last marker ("Noah's Ark"). */
+    private fun pushActive(el: Element) {
+        var count = 0
+        var earliest = -1
+        for (i in active.size - 1 downTo 0) {
+            val e = active[i] ?: break
+            if (sameToken(e, el)) {
+                count++
+                earliest = i
+            }
+        }
+        if (count >= 3) active.removeAt(earliest)
+        active.add(el)
+    }
+
+    /** Reopens formatting elements that were closed implicitly (an unclosed <b> carries into the next block). */
+    private fun reconstruct() {
+        val last = active.lastOrNull() ?: return
+        if (stack.contains(last)) return
+        var i = active.size - 1
+        while (i > 0) {
+            val e = active[i - 1]
+            if (e == null || stack.contains(e)) break
+            i--
+        }
+        while (i < active.size) {
+            val e = active[i]!!
+            active[i] = insert(e.name, e.attributes.toMutableList())
+            i++
+        }
+    }
 
     private fun inScope(name: String, extra: Set<String> = emptySet()): Boolean {
         for (i in stack.size - 1 downTo 1) {
@@ -511,20 +804,18 @@ internal class HtmlParser(private val input: String) {
 
     private fun popUntil(name: String) {
         while (stack.size > 1) {
-            val e = stack.removeAt(stack.size - 1)
-            if (e.name == name) return
+            if (pop().name == name) return
         }
     }
 
     private fun popUntilAny(names: Set<String>) {
         while (stack.size > 1) {
-            val e = stack.removeAt(stack.size - 1)
-            if (e.name in names) return
+            if (pop().name in names) return
         }
     }
 
     private fun generateImpliedEndTags(except: String? = null) {
-        while (stack.size > 1 && current.name in impliedEnd && current.name != except) stack.removeAt(stack.size - 1)
+        while (stack.size > 1 && current.name in impliedEnd && current.name != except) pop()
     }
 
     private fun closeParagraph() {
@@ -536,21 +827,65 @@ internal class HtmlParser(private val input: String) {
 
     private fun insert(name: String, attrs: MutableList<Pair<String, String>>, push: Boolean = true): Element {
         val el = Element(name, attrs)
-        current.append(el)
+        insertNode(el)
         if (push) stack.add(el)
         return el
+    }
+
+    /** Table elements whose content model has no room for text or ordinary elements. */
+    private val tableParts = setOf("table", "tbody", "tfoot", "thead", "tr")
+
+    /** Start tags a table handles itself; anything else met directly in a table is foster-parented. */
+    private val tableTags = setOf("caption", "colgroup", "col", "tbody", "tfoot", "thead", "td", "th", "tr", "table", "style", "script", "template", "form")
+    private var fosterParenting = false
+
+    /** Inserts at the appropriate place: the current node, or with foster parenting, just before the table. */
+    private fun insertNode(node: Node) {
+        val target = current
+        if (fosterParenting && target.name in tableParts) {
+            val tableIndex = stack.indexOfLast { it.name == "table" }
+            val table = stack[tableIndex]
+            val parent = table.parent
+            if (parent != null) {
+                val at = parent.children.indexOf(table)
+                val before = parent.children.getOrNull(at - 1)
+                if (node is Text && before is Text) {
+                    before.data += node.data
+                } else {
+                    node.parent = parent
+                    parent.children.add(at, node)
+                }
+                return
+            }
+            stack[tableIndex - 1].append(node)
+            return
+        }
+        target.append(node)
     }
 
     private fun handleStart(name: String, attrs: MutableList<Pair<String, String>>) {
         when (name) {
             "html", "body", "head", "frameset", "frame" -> return
+            // Table parts outside a table are parse errors that browsers drop.
+            "caption", "col", "colgroup", "tbody", "td", "tfoot", "th", "thead", "tr" -> if (!inTable()) return
+        }
+        fosterParenting = current.name in tableParts && name !in tableTags
+        try {
+            startInBody(name, attrs)
+        } finally {
+            fosterParenting = false
+        }
+    }
+
+    private fun startInBody(name: String, attrs: MutableList<Pair<String, String>>) {
+        when (name) {
             in closesParagraph -> {
                 closeParagraph()
                 insert(name, attrs)
             }
             in headings -> {
                 closeParagraph()
-                if (current.name in headings) stack.removeAt(stack.size - 1)
+                if (current.name in headings) pop()
                 insert(name, attrs)
             }
             "pre", "listing" -> {
@@ -589,8 +924,13 @@ internal class HtmlParser(private val input: String) {
                 closeParagraph()
                 insert(name, attrs)
             }
-            "plaintext", "xmp" -> {
+            "plaintext" -> {
                 closeParagraph()
+                insert(name, attrs)
+            }
+            "xmp" -> {
+                closeParagraph()
+                reconstruct()
                 insert(name, attrs)
             }
             "button" -> {
@@ -598,15 +938,35 @@ internal class HtmlParser(private val input: String) {
                     generateImpliedEndTags()
                     popUntil("button")
                 }
+                reconstruct()
                 insert(name, attrs)
             }
             "a" -> {
-                if (stack.any { it.name == "a" }) popUntil("a")
-                insert(name, attrs)
+                val open = active.asReversed().takeWhile { it != null }.firstOrNull { it!!.name == "a" }
+                if (open != null) {
+                    if (!adoptionAgency("a")) anyOtherEndTag("a")
+                    active.remove(open)
+                    stack.remove(open)
+                }
+                reconstruct()
+                pushActive(insert(name, attrs))
             }
             "nobr" -> {
-                if (inScope("nobr")) popUntil("nobr")
+                reconstruct()
+                if (inScope("nobr")) {
+                    if (!adoptionAgency("nobr")) anyOtherEndTag("nobr")
+                    reconstruct()
+                }
+                pushActive(insert(name, attrs))
+            }
+            in formatting -> {
+                reconstruct()
+                pushActive(insert(name, attrs))
+            }
+            "applet", "marquee", "object" -> {
+                reconstruct()
                 insert(name, attrs)
+                active.add(null)
             }
             "hr" -> {
                 closeParagraph()
@@ -616,12 +976,13 @@ internal class HtmlParser(private val input: String) {
                 insert(name, attrs)
                 ignoreNextLineFeed = true
             }
-            "option" -> {
-                if (current.name == "option") stack.removeAt(stack.size - 1)
+            "select" -> {
+                reconstruct()
                 insert(name, attrs)
             }
-            "optgroup" -> {
-                if (current.name == "option") stack.removeAt(stack.size - 1)
+            "option", "optgroup" -> {
+                if (current.name == "option") pop()
+                reconstruct()
                 insert(name, attrs)
             }
             "rb", "rtc" -> {
@@ -632,44 +993,58 @@ internal class HtmlParser(private val input: String) {
                 if (inScope("ruby")) generateImpliedEndTags("rtc")
                 insert(name, attrs)
             }
-            "table" -> insert(name, attrs) // quirks mode (no doctype): a table doesn't close an open <p>
-            "caption", "colgroup", "tbody", "thead", "tfoot" -> {
-                if (inTable()) clearToTableContext()
+            "table" -> {
+                if (!quirks) closeParagraph() // in quirks mode (no doctype) a table doesn't close an open <p>
                 insert(name, attrs)
             }
+            "caption", "colgroup", "tbody", "thead", "tfoot" -> {
+                clearToTableContext()
+                insert(name, attrs)
+                if (name == "caption") active.add(null)
+            }
             "tr" -> {
-                if (inTable()) {
-                    if (current.name == "table") insert("tbody", mutableListOf())
-                    else if (current.name in setOf("tr", "td", "th")) clearToSectionContext()
-                }
+                if (current.name == "table") insert("tbody", mutableListOf())
+                else if (current.name in setOf("tr", "td", "th")) clearToSectionContext()
                 insert(name, attrs)
             }
             "td", "th" -> {
-                if (inTable()) {
-                    if (current.name in setOf("td", "th")) popUntilAny(setOf("td", "th"))
-                    if (current.name == "table") insert("tbody", mutableListOf())
-                    if (current.name in setOf("tbody", "thead", "tfoot")) insert("tr", mutableListOf())
-                }
+                if (current.name in setOf("td", "th")) popUntilAny(setOf("td", "th"))
+                if (current.name == "table") insert("tbody", mutableListOf())
+                if (current.name in setOf("tbody", "thead", "tfoot")) insert("tr", mutableListOf())
                 insert(name, attrs)
+                active.add(null)
+            }
+            in reconstructingVoids -> {
+                reconstruct()
+                insert(name, attrs, push = false)
             }
             in voids -> insert(name, attrs, push = false)
-            else -> insert(name, attrs)
+            "iframe", "noembed", "noframes", "script", "style", "title" -> insert(name, attrs)
+            else -> {
+                reconstruct()
+                insert(name, attrs)
+            }
         }
     }
 
     private fun inTable(): Boolean = stack.any { it.name == "table" }
 
     private fun clearToTableContext() {
-        while (stack.size > 1 && current.name != "table") stack.removeAt(stack.size - 1)
+        while (stack.size > 1 && current.name != "table") pop()
     }
 
     private fun clearToSectionContext() {
-        while (stack.size > 1 && current.name !in setOf("tbody", "thead", "tfoot", "table")) stack.removeAt(stack.size - 1)
+        while (stack.size > 1 && current.name !in setOf("tbody", "thead", "tfoot", "table")) pop()
     }
 
     private fun handleEnd(name: String) {
         when (name) {
             "body", "html", "head" -> return
+            in blockEnds -> if (inScope(name)) {
+                // Closes everything opened inside it, special elements included.
+                generateImpliedEndTags()
+                popUntil(name)
+            }
             "p" -> {
                 if (!inScope("p", setOf("button"))) {
                     insert("p", mutableListOf())
@@ -689,35 +1064,132 @@ internal class HtmlParser(private val input: String) {
                 generateImpliedEndTags()
                 popUntilAny(headings)
             }
-            "br" -> insert("br", mutableListOf(), push = false)
+            "br" -> {
+                reconstruct()
+                insert("br", mutableListOf(), push = false)
+            }
             "form" -> {
                 val f = formOpen
                 formOpen = null
                 if (f != null && stack.contains(f)) {
                     generateImpliedEndTags()
                     while (stack.size > 1) {
-                        val e = stack.removeAt(stack.size - 1)
-                        if (e === f) break
+                        if (pop() === f) break
                     }
                 }
             }
-            else -> {
-                // "Any other end tag": close the nearest open element with this name unless a special
-                // element sits above it.
-                for (i in stack.size - 1 downTo 1) {
-                    val n = stack[i].name
-                    if (n == name) {
-                        generateImpliedEndTags(name)
-                        while (stack.size > i) stack.removeAt(stack.size - 1)
-                        return
-                    }
-                    if (n in special && name !in formatting) return
-                }
+            "applet", "marquee", "object" -> if (inScope(name)) {
+                generateImpliedEndTags()
+                popUntil(name) // and back to the marker
             }
+            // Closing a table or one of its parts also closes any cell or row still open inside it.
+            "table", "caption", "tbody", "tfoot", "thead", "tr", "td", "th" -> {
+                val table = stack.indexOfLast { it.name == "table" }
+                if (table >= 0 && stack.subList(table, stack.size).any { it.name == name }) popUntil(name)
+            }
+            in formatting -> if (!adoptionAgency(name)) anyOtherEndTag(name)
+            else -> anyOtherEndTag(name)
         }
     }
 
-    private val formatting = setOf("a", "b", "big", "code", "em", "font", "i", "nobr", "s", "small", "strike", "strong", "tt", "u")
+    /** "Any other end tag": close the nearest open element with this name unless a special element sits above it. */
+    private fun anyOtherEndTag(name: String) {
+        for (i in stack.size - 1 downTo 1) {
+            val n = stack[i].name
+            if (n == name) {
+                generateImpliedEndTags(name)
+                while (stack.size > i) pop()
+                return
+            }
+            if (n in special) return
+        }
+    }
+
+    /**
+     * The adoption agency algorithm for a formatting end tag (or a nested <a>/<nobr> start tag):
+     * mis-nested formatting is closed and re-created around the blocks it overlaps. Returns false when
+     * the token should be handled as "any other end tag" instead.
+     */
+    private fun adoptionAgency(subject: String): Boolean {
+        val cur = current
+        if (cur.name == subject && !active.contains(cur)) {
+            pop()
+            return true
+        }
+        repeat(8) {
+            var fi = -1
+            for (i in active.size - 1 downTo 0) {
+                val e = active[i] ?: break
+                if (e.name == subject) {
+                    fi = i
+                    break
+                }
+            }
+            if (fi < 0) return false
+            val formattingElement = active[fi]!!
+            val si = stack.indexOf(formattingElement)
+            if (si < 0) {
+                active.removeAt(fi)
+                return true
+            }
+            if (!inScope(subject)) return true
+            var furthestIndex = -1
+            for (k in si + 1 until stack.size) {
+                if (stack[k].name in special) {
+                    furthestIndex = k
+                    break
+                }
+            }
+            if (furthestIndex < 0) {
+                while (stack.size > si) stack.removeAt(stack.size - 1)
+                active.removeAt(fi)
+                return true
+            }
+            val furthestBlock = stack[furthestIndex]
+            val commonAncestor = stack[si - 1]
+            var bookmark: Element = formattingElement
+            var lastNode = furthestBlock
+            var nodeIndex = furthestIndex
+            var inner = 0
+            while (true) {
+                inner++
+                nodeIndex--
+                var node = stack[nodeIndex]
+                if (node === formattingElement) break
+                var ai = active.indexOf(node)
+                if (inner > 3 && ai >= 0) {
+                    active.removeAt(ai)
+                    ai = -1
+                }
+                if (ai < 0) {
+                    stack.removeAt(nodeIndex)
+                    continue
+                }
+                val clone = Element(node.name, node.attributes.toMutableList())
+                active[ai] = clone
+                stack[nodeIndex] = clone
+                node = clone
+                if (lastNode === furthestBlock) bookmark = clone
+                lastNode.detach()
+                node.adopt(lastNode)
+                lastNode = node
+            }
+            lastNode.detach()
+            commonAncestor.adopt(lastNode)
+            val replacement = Element(formattingElement.name, formattingElement.attributes.toMutableList())
+            for (child in furthestBlock.children) {
+                child.parent = replacement
+                replacement.children.add(child)
+            }
+            furthestBlock.children.clear()
+            furthestBlock.adopt(replacement)
+            active.add(active.indexOf(bookmark) + 1, replacement)
+            active.remove(formattingElement)
+            stack.remove(formattingElement)
+            stack.add(stack.indexOf(furthestBlock) + 1, replacement)
+        }
+        return true
+    }
 }
 
 /** HTML character references, as the tokenizer decodes them in text and attribute values. */

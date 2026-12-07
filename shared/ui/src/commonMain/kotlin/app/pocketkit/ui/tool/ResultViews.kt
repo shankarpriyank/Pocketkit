@@ -148,9 +148,12 @@ fun ResultView(result: ToolResult, colors: CategoryColors, showSummary: Boolean 
 
 @Composable
 fun TextResultCard(value: String, format: TextFormat, colors: CategoryColors, title: String? = "Result") {
+    val hints = LocalResultHints.current
     when (format) {
+        TextFormat.Json -> if (hints.jsonTree) JsonTreeCard(value, colors) else CodeView(value, format, colors)
+        TextFormat.Csv -> if (hints.csvTable) CsvTableCard(value, hints.csvHeader, colors) else CodeView(value, format, colors)
         TextFormat.Html -> HtmlResult(value, colors)
-        TextFormat.Json, TextFormat.Xml, TextFormat.Yaml, TextFormat.Sql, TextFormat.Csv, TextFormat.Markdown -> CodeView(value, format, colors)
+        TextFormat.Xml, TextFormat.Yaml, TextFormat.Sql, TextFormat.Markdown -> CodeView(value, format, colors)
         TextFormat.Mono, TextFormat.Plain -> PkCard(spacing = 10.dp) {
             if (title != null) Overline(title)
             SelectionContainer {
@@ -305,6 +308,18 @@ private fun shortForScreen(value: String): String =
 @Composable
 fun SectionView(section: ReportSection, colors: CategoryColors) {
     val section = section.copy(items = section.items.map { it.copy(value = shortForScreen(it.value)) })
+    // CSV Charts: line, area and pie charts come as bar sections, scatter as x, y rows; draw them.
+    val chart = LocalResultHints.current.chart
+    if (chart != null && section.items.isNotEmpty()) {
+        when {
+            section.style == SectionStyle.Bars && (chart == "line" || chart == "area") -> LineChartCard(section, area = chart == "area", colors)
+            section.style == SectionStyle.Bars && chart == "pie" -> {
+                PieChartCard(section, colors)
+                return
+            }
+            section.style == SectionStyle.Rows && chart == "scatter" -> ScatterChartCard(section, colors)
+        }
+    }
     when (section.style) {
         SectionStyle.Metrics -> MetricsGrid(section, colors)
         SectionStyle.Bars -> PkCard(padding = androidx.compose.foundation.layout.PaddingValues(16.dp), spacing = 10.dp) {

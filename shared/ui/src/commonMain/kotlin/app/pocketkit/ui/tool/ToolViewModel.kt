@@ -409,13 +409,13 @@ class ToolViewModel(
                     var last: SavedLocation? = null
                     many.forEach { f ->
                         last = graph.files.save(f, target, f.name)
-                        graph.store.addSavedFile(SavedFile(f.name, f.sizeBytes, tool.id, locationLabel = last!!.label, uri = last!!.uri))
+                        graph.store.addSavedFile(SavedFile(last!!.name ?: f.name, f.sizeBytes, tool.id, locationLabel = last!!.label, uri = last!!.uri))
                     }
                     last!!
                 } else {
                     val name = fileName?.takeIf { it.isNotBlank() } ?: file.name
                     graph.files.save(file, target, name).also {
-                        graph.store.addSavedFile(SavedFile(name, file.sizeBytes, tool.id, locationLabel = it.label, uri = it.uri))
+                        graph.store.addSavedFile(SavedFile(it.name ?: name, file.sizeBytes, tool.id, locationLabel = it.label, uri = it.uri))
                     }
                 }
                 _state.update { it.copy(saved = location, saveProblem = null) }

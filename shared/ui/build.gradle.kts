@@ -27,6 +27,7 @@ kotlin {
             api(projects.core.storage)
             api(projects.core.files)
             implementation(projects.engines.text)
+            implementation(projects.engines.textPlatform)
             implementation(projects.engines.developer)
             implementation(projects.engines.data)
             implementation(projects.engines.security)
